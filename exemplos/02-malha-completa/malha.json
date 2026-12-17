@@ -1,0 +1,209 @@
+{
+  "titulo": "Malha completa: equipe de software com 4 projetos",
+  "descricao": "Exemplo para empresa de médio a grande porte. Uma equipe de software com 10 pessoas, 4 projetos e 100 tarefas por mês, acompanhada por 8 indicadores de mercado (métricas DORA, ISO/IEC 25010 e ITIL) que se abrem por projeto e, no caso de lead time e revisão de código, por pessoa. A malha chega até a operação: abaixo do último nível estão as tarefas, os deploys, os incidentes e os chamados. É isso que permite achar um problema pequeno só pelos indicadores.",
+  "periodos": [
+    "jan",
+    "fev",
+    "mar",
+    "abr",
+    "mai",
+    "jun",
+    "jul",
+    "ago",
+    "set",
+    "out",
+    "nov",
+    "dez"
+  ],
+  "coluna_periodo": "mes",
+  "rotulos": {
+    "responsavel": "responsável"
+  },
+  "tabelas": {
+    "tarefas": {
+      "id": "tarefa",
+      "aponta_para": "depende_de",
+      "descricao": "Uma linha por tarefa: projeto, responsável, lead time, se passou por revisão de código e de qual tarefa dependia."
+    },
+    "deploys": {
+      "id": "deploy",
+      "descricao": "Uma linha por deploy, com 1 se falhou em produção."
+    },
+    "incidentes": {
+      "id": "incidente",
+      "descricao": "Uma linha por incidente, com as horas até recuperar."
+    },
+    "chamados": {
+      "id": "chamado",
+      "descricao": "Uma linha por chamado de cliente: SLA cumprido e satisfação (nota 4 ou 5)."
+    }
+  },
+  "arvore": {
+    "nome": "Qualidade geral",
+    "filhos": [
+      {
+        "nome": "Qualidade da entrega",
+        "filhos": [
+          {
+            "nome": "Fluxo",
+            "filhos": [
+              "frequencia_deploy",
+              "lead_time"
+            ]
+          },
+          {
+            "nome": "Produto",
+            "filhos": [
+              "falha_mudancas",
+              "revisao_codigo"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Qualidade do serviço",
+        "filhos": [
+          {
+            "nome": "Estabilidade",
+            "filhos": [
+              "disponibilidade",
+              "recuperacao"
+            ]
+          },
+          {
+            "nome": "Atendimento",
+            "filhos": [
+              "sla",
+              "satisfacao"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "indicadores": {
+    "frequencia_deploy": {
+      "nome": "Frequência de deploy",
+      "tipo": "numerico",
+      "vo": 2.5,
+      "vp": 0.5,
+      "unidade": "deploys por semana",
+      "tabela": "deploys",
+      "calculo": "contagem",
+      "fator": 0.23076923076923078,
+      "abrir_por": [
+        "projeto"
+      ]
+    },
+    "lead_time": {
+      "nome": "Lead time",
+      "tipo": "numerico",
+      "vo": 2,
+      "vp": 8,
+      "unidade": "dias por tarefa",
+      "tabela": "tarefas",
+      "calculo": "media",
+      "campo": "lead_time_dias",
+      "abrir_por": [
+        "projeto",
+        "responsavel"
+      ]
+    },
+    "falha_mudancas": {
+      "nome": "Taxa de falha de mudanças",
+      "tipo": "percentual",
+      "vo": 5,
+      "vp": 30,
+      "unidade": "% dos deploys",
+      "tabela": "deploys",
+      "calculo": "percentual",
+      "campo": "falhou",
+      "abrir_por": [
+        "projeto"
+      ]
+    },
+    "revisao_codigo": {
+      "nome": "Revisão de código",
+      "tipo": "situacional",
+      "vo": 1,
+      "vp": 0,
+      "unidade": "todas as tarefas revisadas?",
+      "tabela": "tarefas",
+      "calculo": "todos",
+      "campo": "revisada",
+      "abrir_por": [
+        "projeto",
+        "responsavel"
+      ]
+    },
+    "disponibilidade": {
+      "nome": "Disponibilidade",
+      "tipo": "percentual",
+      "vo": 99.9,
+      "vp": 99.0,
+      "unidade": "% do mês no ar",
+      "tabela": "incidentes",
+      "calculo": "soma",
+      "campo": "horas_para_recuperar",
+      "fator": -0.1388888888888889,
+      "mais": 100,
+      "abrir_por": [
+        "projeto"
+      ]
+    },
+    "recuperacao": {
+      "nome": "Tempo de recuperação",
+      "tipo": "numerico",
+      "vo": 1,
+      "vp": 12,
+      "unidade": "horas por incidente",
+      "tabela": "incidentes",
+      "calculo": "media",
+      "campo": "horas_para_recuperar",
+      "abrir_por": [
+        "projeto"
+      ]
+    },
+    "sla": {
+      "nome": "SLA cumprido",
+      "tipo": "percentual",
+      "vo": 95,
+      "vp": 80,
+      "unidade": "% dos chamados",
+      "tabela": "chamados",
+      "calculo": "percentual",
+      "campo": "sla_cumprido",
+      "abrir_por": [
+        "projeto"
+      ]
+    },
+    "satisfacao": {
+      "nome": "Satisfação do cliente",
+      "tipo": "percentual",
+      "vo": 90,
+      "vp": 70,
+      "unidade": "% de notas 4 ou 5",
+      "tabela": "chamados",
+      "calculo": "percentual",
+      "campo": "satisfeito",
+      "abrir_por": [
+        "projeto"
+      ]
+    }
+  },
+  "analisar": [
+    {
+      "periodo": "set",
+      "titulo": "uma tarefa travada",
+      "espera_chegar_em": "Pessoa 08",
+      "texto": "Uma tarefa da Pessoa 07 no Projeto C trava por 24 dias, e 10 tarefas de colegas que dependem dela esperam junto. No topo, a queda fica dentro da variação normal do ano: quem olha só a Qualidade geral não vê nada. Dois níveis abaixo, o Fluxo já caiu."
+    },
+    {
+      "periodo": "out",
+      "titulo": "a consequência",
+      "espera_chegar_em": "Projeto C",
+      "texto": "O Projeto C solta o atraso de uma vez, com pressa: deploys falham, 4 tarefas saem sem revisão de código, um incidente deixa o sistema 9 horas fora e os chamados dobram. Agora a queda chega ao topo."
+    }
+  ],
+  "leitura": "Em setembro, o caminho termina numa pessoa, mas ela não é a origem: é onde o atraso aparece. As 3 tarefas mais lentas dela dependem da mesma tarefa, e o campo `depende_de` leva à tarefa travada da Pessoa 07. Foram 6 leituras de indicador e uma consulta à lista de tarefas, sem reunião.\n\nEm outubro, o `rastrear` segue um caminho só (Qualidade do serviço). O `impacto_no_topo` mostra todos os indicadores da ponta de uma vez, e os que mais puxaram são do mesmo projeto: o que parece problema de serviço em outubro começou como atraso de entrega em setembro.\n\nCuidado com taxas de poucos eventos: com 6 deploys no mês, uma falha já vira 17% de taxa de falha. Antes de agir sobre uma taxa, veja quantos eventos estão por trás dela."
+}

@@ -1,0 +1,96 @@
+{
+  "titulo": "Real estate agency",
+  "descricao": "A rental real estate agency with 3 branches, 9 agents and 300 managed properties. The tree brings together the sales side (listings, viewings, offers) and the property management side (vacancy, rent arrears, maintenance, owner satisfaction), and breaks down by branch and, on the sales side, by agent.",
+  "tabelas": {
+    "anuncios": {
+      "descricao": "One row per property taken on and listed: branch, agent, whether the listing was complete (photos, floor plan, description) and how many days it took to publish."
+    },
+    "visitas": {
+      "descricao": "One row per viewing: branch, agent and whether it turned into an offer."
+    },
+    "carteira": {
+      "descricao": "One row per managed property per month: whether it was vacant and whether rent was more than 30 days late."
+    },
+    "manutencoes": {
+      "descricao": "One row per maintenance order: whether it was resolved on time and in how many days."
+    },
+    "pesquisas": {
+      "descricao": "One row per answer to the monthly owner survey."
+    }
+  },
+  "grupos": {
+    "Desempenho da imobiliária": "Agency performance",
+    "Comercial": "Sales",
+    "Captação": "Listings",
+    "Negócios": "Deals",
+    "Administração": "Management",
+    "Carteira": "Portfolio",
+    "Relacionamento": "Relationship"
+  },
+  "indicadores": {
+    "ficha_completa": {
+      "nome": "Complete listing",
+      "unidade": "all of this month's listings complete?"
+    },
+    "tempo_publicacao": {
+      "nome": "Time to publish",
+      "unidade": "days from intake to listing"
+    },
+    "conversao_visitas": {
+      "nome": "Viewings that become offers",
+      "unidade": "% of viewings"
+    },
+    "vacancia": {
+      "nome": "Vacancy",
+      "unidade": "% of the portfolio vacant"
+    },
+    "inadimplencia": {
+      "nome": "Rent arrears",
+      "unidade": "% of the portfolio over 30 days late"
+    },
+    "manutencao": {
+      "nome": "Maintenance on time",
+      "unidade": "% of orders"
+    },
+    "satisfacao_proprietario": {
+      "nome": "Owner satisfaction",
+      "unidade": "% satisfied"
+    },
+    "manutencao_resposta": {
+      "nome": "Maintenance time",
+      "unidade": "days to resolve"
+    }
+  },
+  "rotulos": {
+    "unidade": "branch",
+    "corretor": "agent"
+  },
+  "colunas": {
+    "mes": "month",
+    "imovel": "property",
+    "unidade": "branch",
+    "corretor": "agent",
+    "ficha_completa": "complete_listing",
+    "dias_para_publicar": "days_to_publish",
+    "visita": "viewing",
+    "virou_proposta": "became_offer",
+    "vago": "vacant"
+  },
+  "valores": {
+    "Corretor": "Agent",
+    "Centro": "Downtown",
+    "Zona Norte": "North Side",
+    "Zona Sul": "South Side"
+  },
+  "analisar": [
+    {
+      "titulo": "listings without photos",
+      "texto": "Agent 05, from the North Side branch, publishes 4 of the month's 6 new properties without photos and with an incomplete listing. Viewings of those properties already turn into fewer offers. It is 1 agent out of 9."
+    },
+    {
+      "titulo": "North Side vacancy",
+      "texto": "The weak listings bring viewings that do not turn into offers, and North Side properties stay vacant longer. The branch's owners complain."
+    }
+  ],
+  "leitura": "In March the problem is one agent's yes/no, 1 out of 9, and the drop at the top fits within the year's normal variation. The tree leads to that agent, and the listings table shows which properties went out incomplete: fixing it costs an afternoon of photos.\n\nIn April the effect shows where management usually looks, vacancy and owner satisfaction, and it already covers the whole branch. The March path says where to start."
+}

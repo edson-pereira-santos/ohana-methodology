@@ -1,0 +1,91 @@
+{
+  "titulo": "Full tree: a software team with 4 projects",
+  "descricao": "An example for mid-size to large companies. A software team with 10 people, 4 projects and 100 tasks a month, tracked by 8 market-standard indicators (DORA metrics, ISO/IEC 25010 and ITIL) that break down by project and, for lead time and code review, by person. The tree reaches down to the operation: below the last level are the tasks, deployments, incidents and tickets. That is what makes it possible to find a small problem from the indicators alone.",
+  "tabelas": {
+    "tarefas": {
+      "descricao": "One row per task: project, owner, lead time, whether it went through code review and which task it depended on."
+    },
+    "deploys": {
+      "descricao": "One row per deployment, with 1 if it failed in production."
+    },
+    "incidentes": {
+      "descricao": "One row per incident, with the hours to recover."
+    },
+    "chamados": {
+      "descricao": "One row per customer ticket: SLA met and satisfaction (rating 4 or 5)."
+    }
+  },
+  "grupos": {
+    "Qualidade geral": "Overall quality",
+    "Qualidade da entrega": "Delivery quality",
+    "Fluxo": "Flow",
+    "Produto": "Product",
+    "Qualidade do serviço": "Service quality",
+    "Estabilidade": "Stability",
+    "Atendimento": "Support"
+  },
+  "indicadores": {
+    "frequencia_deploy": {
+      "nome": "Deployment frequency",
+      "unidade": "deployments per week"
+    },
+    "lead_time": {
+      "nome": "Lead time",
+      "unidade": "days per task"
+    },
+    "falha_mudancas": {
+      "nome": "Change failure rate",
+      "unidade": "% of deployments"
+    },
+    "revisao_codigo": {
+      "nome": "Code review",
+      "unidade": "all tasks reviewed?"
+    },
+    "disponibilidade": {
+      "nome": "Availability",
+      "unidade": "% of the month up"
+    },
+    "recuperacao": {
+      "nome": "Recovery time",
+      "unidade": "hours per incident"
+    },
+    "sla": {
+      "nome": "SLA met",
+      "unidade": "% of tickets"
+    },
+    "satisfacao": {
+      "nome": "Customer satisfaction",
+      "unidade": "% of 4 or 5 ratings"
+    }
+  },
+  "colunas": {
+    "mes": "month",
+    "tarefa": "task",
+    "projeto": "project",
+    "responsavel": "owner",
+    "lead_time_dias": "lead_time_days",
+    "revisada": "reviewed",
+    "depende_de": "depends_on",
+    "incidente": "incident",
+    "horas_para_recuperar": "hours_to_recover"
+  },
+  "rotulos": {
+    "projeto": "project",
+    "responsavel": "owner"
+  },
+  "valores": {
+    "Projeto": "Project",
+    "Pessoa": "Person"
+  },
+  "analisar": [
+    {
+      "titulo": "a blocked task",
+      "texto": "A task owned by Person 07 in Project C is blocked for 24 days, and 10 teammates' tasks that depend on it wait too. At the top, the drop stays within the year's normal variation: someone watching only Overall quality sees nothing. Two levels down, Flow has already dropped."
+    },
+    {
+      "titulo": "the consequence",
+      "texto": "Project C releases the backlog at once, in a hurry: deployments fail, 4 tasks ship without code review, an incident takes the system down for 9 hours and tickets double. Now the drop reaches the top."
+    }
+  ],
+  "leitura": "In September the path ends at a person, but that person is not the source: it is where the delay shows. Their 3 slowest tasks depend on the same task, and the `depende_de` (depends on) field leads to the blocked task of Person 07. It took 6 indicator readings and one look at the task list, with no meeting.\n\nIn October, `rastrear` follows a single path (Service quality). `impacto_no_topo` shows every leaf indicator at once, and the ones that pulled hardest are from the same project: what looks like a service problem in October started as a delivery delay in September.\n\nBeware of rates built on few events: with 6 deployments in the month, one failure already means a 17% failure rate. Before acting on a rate, check how many events are behind it."
+}

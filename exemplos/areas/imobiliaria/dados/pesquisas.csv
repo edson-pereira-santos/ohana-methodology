@@ -1,0 +1,1081 @@
+mes,resposta,unidade,satisfeito
+1,P-C-01-01,Centro,1
+1,P-C-01-02,Centro,1
+1,P-C-01-03,Centro,1
+1,P-C-01-04,Centro,1
+1,P-C-01-05,Centro,0
+1,P-C-01-06,Centro,1
+1,P-C-01-07,Centro,1
+1,P-C-01-08,Centro,1
+1,P-C-01-09,Centro,1
+1,P-C-01-10,Centro,1
+1,P-C-01-11,Centro,0
+1,P-C-01-12,Centro,1
+1,P-C-01-13,Centro,0
+1,P-C-01-14,Centro,1
+1,P-C-01-15,Centro,1
+1,P-C-01-16,Centro,1
+1,P-C-01-17,Centro,1
+1,P-C-01-18,Centro,0
+1,P-C-01-19,Centro,1
+1,P-C-01-20,Centro,1
+1,P-C-01-21,Centro,1
+1,P-C-01-22,Centro,1
+1,P-C-01-23,Centro,1
+1,P-C-01-24,Centro,1
+1,P-C-01-25,Centro,1
+1,P-C-01-26,Centro,1
+1,P-C-01-27,Centro,1
+1,P-C-01-28,Centro,1
+1,P-C-01-29,Centro,1
+1,P-C-01-30,Centro,1
+1,P-Z-01-01,Zona Norte,1
+1,P-Z-01-02,Zona Norte,1
+1,P-Z-01-03,Zona Norte,1
+1,P-Z-01-04,Zona Norte,1
+1,P-Z-01-05,Zona Norte,1
+1,P-Z-01-06,Zona Norte,0
+1,P-Z-01-07,Zona Norte,1
+1,P-Z-01-08,Zona Norte,1
+1,P-Z-01-09,Zona Norte,1
+1,P-Z-01-10,Zona Norte,1
+1,P-Z-01-11,Zona Norte,1
+1,P-Z-01-12,Zona Norte,0
+1,P-Z-01-13,Zona Norte,0
+1,P-Z-01-14,Zona Norte,1
+1,P-Z-01-15,Zona Norte,1
+1,P-Z-01-16,Zona Norte,1
+1,P-Z-01-17,Zona Norte,1
+1,P-Z-01-18,Zona Norte,1
+1,P-Z-01-19,Zona Norte,1
+1,P-Z-01-20,Zona Norte,1
+1,P-Z-01-21,Zona Norte,1
+1,P-Z-01-22,Zona Norte,1
+1,P-Z-01-23,Zona Norte,1
+1,P-Z-01-24,Zona Norte,0
+1,P-Z-01-25,Zona Norte,0
+1,P-Z-01-26,Zona Norte,1
+1,P-Z-01-27,Zona Norte,1
+1,P-Z-01-28,Zona Norte,1
+1,P-Z-01-29,Zona Norte,1
+1,P-Z-01-30,Zona Norte,1
+1,P-Z-01-01,Zona Sul,1
+1,P-Z-01-02,Zona Sul,0
+1,P-Z-01-03,Zona Sul,0
+1,P-Z-01-04,Zona Sul,1
+1,P-Z-01-05,Zona Sul,0
+1,P-Z-01-06,Zona Sul,1
+1,P-Z-01-07,Zona Sul,1
+1,P-Z-01-08,Zona Sul,1
+1,P-Z-01-09,Zona Sul,1
+1,P-Z-01-10,Zona Sul,1
+1,P-Z-01-11,Zona Sul,1
+1,P-Z-01-12,Zona Sul,1
+1,P-Z-01-13,Zona Sul,1
+1,P-Z-01-14,Zona Sul,1
+1,P-Z-01-15,Zona Sul,1
+1,P-Z-01-16,Zona Sul,1
+1,P-Z-01-17,Zona Sul,0
+1,P-Z-01-18,Zona Sul,1
+1,P-Z-01-19,Zona Sul,1
+1,P-Z-01-20,Zona Sul,1
+1,P-Z-01-21,Zona Sul,1
+1,P-Z-01-22,Zona Sul,1
+1,P-Z-01-23,Zona Sul,1
+1,P-Z-01-24,Zona Sul,1
+1,P-Z-01-25,Zona Sul,1
+1,P-Z-01-26,Zona Sul,1
+1,P-Z-01-27,Zona Sul,1
+1,P-Z-01-28,Zona Sul,1
+1,P-Z-01-29,Zona Sul,1
+1,P-Z-01-30,Zona Sul,1
+2,P-C-02-01,Centro,1
+2,P-C-02-02,Centro,1
+2,P-C-02-03,Centro,0
+2,P-C-02-04,Centro,1
+2,P-C-02-05,Centro,1
+2,P-C-02-06,Centro,1
+2,P-C-02-07,Centro,1
+2,P-C-02-08,Centro,1
+2,P-C-02-09,Centro,1
+2,P-C-02-10,Centro,1
+2,P-C-02-11,Centro,1
+2,P-C-02-12,Centro,0
+2,P-C-02-13,Centro,1
+2,P-C-02-14,Centro,1
+2,P-C-02-15,Centro,1
+2,P-C-02-16,Centro,0
+2,P-C-02-17,Centro,1
+2,P-C-02-18,Centro,1
+2,P-C-02-19,Centro,1
+2,P-C-02-20,Centro,1
+2,P-C-02-21,Centro,1
+2,P-C-02-22,Centro,1
+2,P-C-02-23,Centro,1
+2,P-C-02-24,Centro,1
+2,P-C-02-25,Centro,1
+2,P-C-02-26,Centro,1
+2,P-C-02-27,Centro,1
+2,P-C-02-28,Centro,1
+2,P-C-02-29,Centro,0
+2,P-C-02-30,Centro,1
+2,P-Z-02-01,Zona Norte,1
+2,P-Z-02-02,Zona Norte,1
+2,P-Z-02-03,Zona Norte,1
+2,P-Z-02-04,Zona Norte,1
+2,P-Z-02-05,Zona Norte,0
+2,P-Z-02-06,Zona Norte,1
+2,P-Z-02-07,Zona Norte,1
+2,P-Z-02-08,Zona Norte,0
+2,P-Z-02-09,Zona Norte,1
+2,P-Z-02-10,Zona Norte,1
+2,P-Z-02-11,Zona Norte,1
+2,P-Z-02-12,Zona Norte,0
+2,P-Z-02-13,Zona Norte,1
+2,P-Z-02-14,Zona Norte,1
+2,P-Z-02-15,Zona Norte,1
+2,P-Z-02-16,Zona Norte,1
+2,P-Z-02-17,Zona Norte,1
+2,P-Z-02-18,Zona Norte,1
+2,P-Z-02-19,Zona Norte,1
+2,P-Z-02-20,Zona Norte,1
+2,P-Z-02-21,Zona Norte,1
+2,P-Z-02-22,Zona Norte,0
+2,P-Z-02-23,Zona Norte,1
+2,P-Z-02-24,Zona Norte,1
+2,P-Z-02-25,Zona Norte,1
+2,P-Z-02-26,Zona Norte,1
+2,P-Z-02-27,Zona Norte,1
+2,P-Z-02-28,Zona Norte,1
+2,P-Z-02-29,Zona Norte,0
+2,P-Z-02-30,Zona Norte,1
+2,P-Z-02-01,Zona Sul,1
+2,P-Z-02-02,Zona Sul,1
+2,P-Z-02-03,Zona Sul,1
+2,P-Z-02-04,Zona Sul,1
+2,P-Z-02-05,Zona Sul,1
+2,P-Z-02-06,Zona Sul,1
+2,P-Z-02-07,Zona Sul,1
+2,P-Z-02-08,Zona Sul,1
+2,P-Z-02-09,Zona Sul,1
+2,P-Z-02-10,Zona Sul,0
+2,P-Z-02-11,Zona Sul,1
+2,P-Z-02-12,Zona Sul,1
+2,P-Z-02-13,Zona Sul,1
+2,P-Z-02-14,Zona Sul,1
+2,P-Z-02-15,Zona Sul,1
+2,P-Z-02-16,Zona Sul,1
+2,P-Z-02-17,Zona Sul,1
+2,P-Z-02-18,Zona Sul,1
+2,P-Z-02-19,Zona Sul,1
+2,P-Z-02-20,Zona Sul,1
+2,P-Z-02-21,Zona Sul,1
+2,P-Z-02-22,Zona Sul,0
+2,P-Z-02-23,Zona Sul,1
+2,P-Z-02-24,Zona Sul,1
+2,P-Z-02-25,Zona Sul,1
+2,P-Z-02-26,Zona Sul,1
+2,P-Z-02-27,Zona Sul,0
+2,P-Z-02-28,Zona Sul,1
+2,P-Z-02-29,Zona Sul,0
+2,P-Z-02-30,Zona Sul,1
+3,P-C-03-01,Centro,1
+3,P-C-03-02,Centro,1
+3,P-C-03-03,Centro,1
+3,P-C-03-04,Centro,1
+3,P-C-03-05,Centro,0
+3,P-C-03-06,Centro,1
+3,P-C-03-07,Centro,1
+3,P-C-03-08,Centro,1
+3,P-C-03-09,Centro,1
+3,P-C-03-10,Centro,1
+3,P-C-03-11,Centro,1
+3,P-C-03-12,Centro,1
+3,P-C-03-13,Centro,1
+3,P-C-03-14,Centro,1
+3,P-C-03-15,Centro,1
+3,P-C-03-16,Centro,0
+3,P-C-03-17,Centro,1
+3,P-C-03-18,Centro,1
+3,P-C-03-19,Centro,1
+3,P-C-03-20,Centro,1
+3,P-C-03-21,Centro,1
+3,P-C-03-22,Centro,1
+3,P-C-03-23,Centro,1
+3,P-C-03-24,Centro,1
+3,P-C-03-25,Centro,1
+3,P-C-03-26,Centro,0
+3,P-C-03-27,Centro,1
+3,P-C-03-28,Centro,1
+3,P-C-03-29,Centro,1
+3,P-C-03-30,Centro,0
+3,P-Z-03-01,Zona Norte,1
+3,P-Z-03-02,Zona Norte,0
+3,P-Z-03-03,Zona Norte,1
+3,P-Z-03-04,Zona Norte,1
+3,P-Z-03-05,Zona Norte,0
+3,P-Z-03-06,Zona Norte,1
+3,P-Z-03-07,Zona Norte,1
+3,P-Z-03-08,Zona Norte,1
+3,P-Z-03-09,Zona Norte,1
+3,P-Z-03-10,Zona Norte,0
+3,P-Z-03-11,Zona Norte,0
+3,P-Z-03-12,Zona Norte,1
+3,P-Z-03-13,Zona Norte,1
+3,P-Z-03-14,Zona Norte,1
+3,P-Z-03-15,Zona Norte,1
+3,P-Z-03-16,Zona Norte,1
+3,P-Z-03-17,Zona Norte,1
+3,P-Z-03-18,Zona Norte,1
+3,P-Z-03-19,Zona Norte,1
+3,P-Z-03-20,Zona Norte,1
+3,P-Z-03-21,Zona Norte,1
+3,P-Z-03-22,Zona Norte,1
+3,P-Z-03-23,Zona Norte,1
+3,P-Z-03-24,Zona Norte,1
+3,P-Z-03-25,Zona Norte,1
+3,P-Z-03-26,Zona Norte,1
+3,P-Z-03-27,Zona Norte,1
+3,P-Z-03-28,Zona Norte,1
+3,P-Z-03-29,Zona Norte,1
+3,P-Z-03-30,Zona Norte,1
+3,P-Z-03-01,Zona Sul,1
+3,P-Z-03-02,Zona Sul,0
+3,P-Z-03-03,Zona Sul,1
+3,P-Z-03-04,Zona Sul,1
+3,P-Z-03-05,Zona Sul,1
+3,P-Z-03-06,Zona Sul,1
+3,P-Z-03-07,Zona Sul,1
+3,P-Z-03-08,Zona Sul,1
+3,P-Z-03-09,Zona Sul,1
+3,P-Z-03-10,Zona Sul,0
+3,P-Z-03-11,Zona Sul,1
+3,P-Z-03-12,Zona Sul,1
+3,P-Z-03-13,Zona Sul,1
+3,P-Z-03-14,Zona Sul,1
+3,P-Z-03-15,Zona Sul,1
+3,P-Z-03-16,Zona Sul,1
+3,P-Z-03-17,Zona Sul,1
+3,P-Z-03-18,Zona Sul,1
+3,P-Z-03-19,Zona Sul,1
+3,P-Z-03-20,Zona Sul,1
+3,P-Z-03-21,Zona Sul,1
+3,P-Z-03-22,Zona Sul,0
+3,P-Z-03-23,Zona Sul,1
+3,P-Z-03-24,Zona Sul,1
+3,P-Z-03-25,Zona Sul,0
+3,P-Z-03-26,Zona Sul,1
+3,P-Z-03-27,Zona Sul,1
+3,P-Z-03-28,Zona Sul,1
+3,P-Z-03-29,Zona Sul,1
+3,P-Z-03-30,Zona Sul,1
+4,P-C-04-01,Centro,1
+4,P-C-04-02,Centro,1
+4,P-C-04-03,Centro,1
+4,P-C-04-04,Centro,1
+4,P-C-04-05,Centro,0
+4,P-C-04-06,Centro,1
+4,P-C-04-07,Centro,1
+4,P-C-04-08,Centro,1
+4,P-C-04-09,Centro,1
+4,P-C-04-10,Centro,1
+4,P-C-04-11,Centro,1
+4,P-C-04-12,Centro,1
+4,P-C-04-13,Centro,1
+4,P-C-04-14,Centro,1
+4,P-C-04-15,Centro,1
+4,P-C-04-16,Centro,1
+4,P-C-04-17,Centro,1
+4,P-C-04-18,Centro,1
+4,P-C-04-19,Centro,1
+4,P-C-04-20,Centro,1
+4,P-C-04-21,Centro,1
+4,P-C-04-22,Centro,1
+4,P-C-04-23,Centro,1
+4,P-C-04-24,Centro,0
+4,P-C-04-25,Centro,0
+4,P-C-04-26,Centro,1
+4,P-C-04-27,Centro,1
+4,P-C-04-28,Centro,1
+4,P-C-04-29,Centro,1
+4,P-C-04-30,Centro,1
+4,P-Z-04-01,Zona Norte,0
+4,P-Z-04-02,Zona Norte,1
+4,P-Z-04-03,Zona Norte,1
+4,P-Z-04-04,Zona Norte,0
+4,P-Z-04-05,Zona Norte,1
+4,P-Z-04-06,Zona Norte,1
+4,P-Z-04-07,Zona Norte,1
+4,P-Z-04-08,Zona Norte,1
+4,P-Z-04-09,Zona Norte,1
+4,P-Z-04-10,Zona Norte,1
+4,P-Z-04-11,Zona Norte,0
+4,P-Z-04-12,Zona Norte,1
+4,P-Z-04-13,Zona Norte,0
+4,P-Z-04-14,Zona Norte,0
+4,P-Z-04-15,Zona Norte,1
+4,P-Z-04-16,Zona Norte,1
+4,P-Z-04-17,Zona Norte,1
+4,P-Z-04-18,Zona Norte,1
+4,P-Z-04-19,Zona Norte,1
+4,P-Z-04-20,Zona Norte,0
+4,P-Z-04-21,Zona Norte,1
+4,P-Z-04-22,Zona Norte,1
+4,P-Z-04-23,Zona Norte,0
+4,P-Z-04-24,Zona Norte,0
+4,P-Z-04-25,Zona Norte,0
+4,P-Z-04-26,Zona Norte,1
+4,P-Z-04-27,Zona Norte,1
+4,P-Z-04-28,Zona Norte,1
+4,P-Z-04-29,Zona Norte,1
+4,P-Z-04-30,Zona Norte,1
+4,P-Z-04-01,Zona Sul,1
+4,P-Z-04-02,Zona Sul,1
+4,P-Z-04-03,Zona Sul,0
+4,P-Z-04-04,Zona Sul,1
+4,P-Z-04-05,Zona Sul,1
+4,P-Z-04-06,Zona Sul,1
+4,P-Z-04-07,Zona Sul,1
+4,P-Z-04-08,Zona Sul,1
+4,P-Z-04-09,Zona Sul,1
+4,P-Z-04-10,Zona Sul,0
+4,P-Z-04-11,Zona Sul,1
+4,P-Z-04-12,Zona Sul,1
+4,P-Z-04-13,Zona Sul,1
+4,P-Z-04-14,Zona Sul,0
+4,P-Z-04-15,Zona Sul,1
+4,P-Z-04-16,Zona Sul,1
+4,P-Z-04-17,Zona Sul,0
+4,P-Z-04-18,Zona Sul,1
+4,P-Z-04-19,Zona Sul,1
+4,P-Z-04-20,Zona Sul,1
+4,P-Z-04-21,Zona Sul,1
+4,P-Z-04-22,Zona Sul,1
+4,P-Z-04-23,Zona Sul,1
+4,P-Z-04-24,Zona Sul,1
+4,P-Z-04-25,Zona Sul,1
+4,P-Z-04-26,Zona Sul,1
+4,P-Z-04-27,Zona Sul,1
+4,P-Z-04-28,Zona Sul,1
+4,P-Z-04-29,Zona Sul,1
+4,P-Z-04-30,Zona Sul,1
+5,P-C-05-01,Centro,1
+5,P-C-05-02,Centro,1
+5,P-C-05-03,Centro,1
+5,P-C-05-04,Centro,1
+5,P-C-05-05,Centro,1
+5,P-C-05-06,Centro,0
+5,P-C-05-07,Centro,1
+5,P-C-05-08,Centro,1
+5,P-C-05-09,Centro,1
+5,P-C-05-10,Centro,1
+5,P-C-05-11,Centro,1
+5,P-C-05-12,Centro,1
+5,P-C-05-13,Centro,1
+5,P-C-05-14,Centro,1
+5,P-C-05-15,Centro,1
+5,P-C-05-16,Centro,1
+5,P-C-05-17,Centro,0
+5,P-C-05-18,Centro,0
+5,P-C-05-19,Centro,1
+5,P-C-05-20,Centro,1
+5,P-C-05-21,Centro,1
+5,P-C-05-22,Centro,1
+5,P-C-05-23,Centro,1
+5,P-C-05-24,Centro,1
+5,P-C-05-25,Centro,1
+5,P-C-05-26,Centro,0
+5,P-C-05-27,Centro,1
+5,P-C-05-28,Centro,1
+5,P-C-05-29,Centro,1
+5,P-C-05-30,Centro,1
+5,P-Z-05-01,Zona Norte,1
+5,P-Z-05-02,Zona Norte,1
+5,P-Z-05-03,Zona Norte,1
+5,P-Z-05-04,Zona Norte,1
+5,P-Z-05-05,Zona Norte,1
+5,P-Z-05-06,Zona Norte,1
+5,P-Z-05-07,Zona Norte,0
+5,P-Z-05-08,Zona Norte,1
+5,P-Z-05-09,Zona Norte,1
+5,P-Z-05-10,Zona Norte,0
+5,P-Z-05-11,Zona Norte,1
+5,P-Z-05-12,Zona Norte,1
+5,P-Z-05-13,Zona Norte,1
+5,P-Z-05-14,Zona Norte,1
+5,P-Z-05-15,Zona Norte,1
+5,P-Z-05-16,Zona Norte,1
+5,P-Z-05-17,Zona Norte,1
+5,P-Z-05-18,Zona Norte,1
+5,P-Z-05-19,Zona Norte,0
+5,P-Z-05-20,Zona Norte,1
+5,P-Z-05-21,Zona Norte,1
+5,P-Z-05-22,Zona Norte,1
+5,P-Z-05-23,Zona Norte,1
+5,P-Z-05-24,Zona Norte,1
+5,P-Z-05-25,Zona Norte,1
+5,P-Z-05-26,Zona Norte,1
+5,P-Z-05-27,Zona Norte,1
+5,P-Z-05-28,Zona Norte,1
+5,P-Z-05-29,Zona Norte,0
+5,P-Z-05-30,Zona Norte,1
+5,P-Z-05-01,Zona Sul,1
+5,P-Z-05-02,Zona Sul,1
+5,P-Z-05-03,Zona Sul,0
+5,P-Z-05-04,Zona Sul,1
+5,P-Z-05-05,Zona Sul,1
+5,P-Z-05-06,Zona Sul,1
+5,P-Z-05-07,Zona Sul,1
+5,P-Z-05-08,Zona Sul,1
+5,P-Z-05-09,Zona Sul,1
+5,P-Z-05-10,Zona Sul,1
+5,P-Z-05-11,Zona Sul,1
+5,P-Z-05-12,Zona Sul,1
+5,P-Z-05-13,Zona Sul,0
+5,P-Z-05-14,Zona Sul,1
+5,P-Z-05-15,Zona Sul,1
+5,P-Z-05-16,Zona Sul,1
+5,P-Z-05-17,Zona Sul,1
+5,P-Z-05-18,Zona Sul,1
+5,P-Z-05-19,Zona Sul,0
+5,P-Z-05-20,Zona Sul,1
+5,P-Z-05-21,Zona Sul,1
+5,P-Z-05-22,Zona Sul,0
+5,P-Z-05-23,Zona Sul,1
+5,P-Z-05-24,Zona Sul,1
+5,P-Z-05-25,Zona Sul,1
+5,P-Z-05-26,Zona Sul,1
+5,P-Z-05-27,Zona Sul,1
+5,P-Z-05-28,Zona Sul,1
+5,P-Z-05-29,Zona Sul,1
+5,P-Z-05-30,Zona Sul,1
+6,P-C-06-01,Centro,1
+6,P-C-06-02,Centro,1
+6,P-C-06-03,Centro,1
+6,P-C-06-04,Centro,0
+6,P-C-06-05,Centro,1
+6,P-C-06-06,Centro,0
+6,P-C-06-07,Centro,1
+6,P-C-06-08,Centro,1
+6,P-C-06-09,Centro,1
+6,P-C-06-10,Centro,1
+6,P-C-06-11,Centro,1
+6,P-C-06-12,Centro,1
+6,P-C-06-13,Centro,1
+6,P-C-06-14,Centro,1
+6,P-C-06-15,Centro,1
+6,P-C-06-16,Centro,0
+6,P-C-06-17,Centro,1
+6,P-C-06-18,Centro,1
+6,P-C-06-19,Centro,1
+6,P-C-06-20,Centro,1
+6,P-C-06-21,Centro,1
+6,P-C-06-22,Centro,1
+6,P-C-06-23,Centro,1
+6,P-C-06-24,Centro,1
+6,P-C-06-25,Centro,1
+6,P-C-06-26,Centro,1
+6,P-C-06-27,Centro,1
+6,P-C-06-28,Centro,1
+6,P-C-06-29,Centro,1
+6,P-C-06-30,Centro,1
+6,P-Z-06-01,Zona Norte,1
+6,P-Z-06-02,Zona Norte,0
+6,P-Z-06-03,Zona Norte,1
+6,P-Z-06-04,Zona Norte,1
+6,P-Z-06-05,Zona Norte,1
+6,P-Z-06-06,Zona Norte,1
+6,P-Z-06-07,Zona Norte,1
+6,P-Z-06-08,Zona Norte,1
+6,P-Z-06-09,Zona Norte,1
+6,P-Z-06-10,Zona Norte,1
+6,P-Z-06-11,Zona Norte,1
+6,P-Z-06-12,Zona Norte,1
+6,P-Z-06-13,Zona Norte,1
+6,P-Z-06-14,Zona Norte,1
+6,P-Z-06-15,Zona Norte,0
+6,P-Z-06-16,Zona Norte,0
+6,P-Z-06-17,Zona Norte,1
+6,P-Z-06-18,Zona Norte,1
+6,P-Z-06-19,Zona Norte,1
+6,P-Z-06-20,Zona Norte,1
+6,P-Z-06-21,Zona Norte,0
+6,P-Z-06-22,Zona Norte,1
+6,P-Z-06-23,Zona Norte,1
+6,P-Z-06-24,Zona Norte,1
+6,P-Z-06-25,Zona Norte,1
+6,P-Z-06-26,Zona Norte,1
+6,P-Z-06-27,Zona Norte,1
+6,P-Z-06-28,Zona Norte,1
+6,P-Z-06-29,Zona Norte,1
+6,P-Z-06-30,Zona Norte,1
+6,P-Z-06-01,Zona Sul,1
+6,P-Z-06-02,Zona Sul,1
+6,P-Z-06-03,Zona Sul,1
+6,P-Z-06-04,Zona Sul,0
+6,P-Z-06-05,Zona Sul,1
+6,P-Z-06-06,Zona Sul,1
+6,P-Z-06-07,Zona Sul,0
+6,P-Z-06-08,Zona Sul,1
+6,P-Z-06-09,Zona Sul,1
+6,P-Z-06-10,Zona Sul,0
+6,P-Z-06-11,Zona Sul,1
+6,P-Z-06-12,Zona Sul,1
+6,P-Z-06-13,Zona Sul,1
+6,P-Z-06-14,Zona Sul,1
+6,P-Z-06-15,Zona Sul,1
+6,P-Z-06-16,Zona Sul,1
+6,P-Z-06-17,Zona Sul,1
+6,P-Z-06-18,Zona Sul,1
+6,P-Z-06-19,Zona Sul,1
+6,P-Z-06-20,Zona Sul,1
+6,P-Z-06-21,Zona Sul,1
+6,P-Z-06-22,Zona Sul,1
+6,P-Z-06-23,Zona Sul,1
+6,P-Z-06-24,Zona Sul,1
+6,P-Z-06-25,Zona Sul,1
+6,P-Z-06-26,Zona Sul,1
+6,P-Z-06-27,Zona Sul,0
+6,P-Z-06-28,Zona Sul,1
+6,P-Z-06-29,Zona Sul,1
+6,P-Z-06-30,Zona Sul,0
+7,P-C-07-01,Centro,1
+7,P-C-07-02,Centro,1
+7,P-C-07-03,Centro,0
+7,P-C-07-04,Centro,0
+7,P-C-07-05,Centro,1
+7,P-C-07-06,Centro,1
+7,P-C-07-07,Centro,1
+7,P-C-07-08,Centro,1
+7,P-C-07-09,Centro,1
+7,P-C-07-10,Centro,1
+7,P-C-07-11,Centro,1
+7,P-C-07-12,Centro,1
+7,P-C-07-13,Centro,1
+7,P-C-07-14,Centro,1
+7,P-C-07-15,Centro,1
+7,P-C-07-16,Centro,1
+7,P-C-07-17,Centro,1
+7,P-C-07-18,Centro,1
+7,P-C-07-19,Centro,1
+7,P-C-07-20,Centro,1
+7,P-C-07-21,Centro,0
+7,P-C-07-22,Centro,1
+7,P-C-07-23,Centro,1
+7,P-C-07-24,Centro,1
+7,P-C-07-25,Centro,1
+7,P-C-07-26,Centro,1
+7,P-C-07-27,Centro,1
+7,P-C-07-28,Centro,1
+7,P-C-07-29,Centro,1
+7,P-C-07-30,Centro,1
+7,P-Z-07-01,Zona Norte,1
+7,P-Z-07-02,Zona Norte,1
+7,P-Z-07-03,Zona Norte,1
+7,P-Z-07-04,Zona Norte,1
+7,P-Z-07-05,Zona Norte,1
+7,P-Z-07-06,Zona Norte,0
+7,P-Z-07-07,Zona Norte,1
+7,P-Z-07-08,Zona Norte,1
+7,P-Z-07-09,Zona Norte,1
+7,P-Z-07-10,Zona Norte,1
+7,P-Z-07-11,Zona Norte,1
+7,P-Z-07-12,Zona Norte,1
+7,P-Z-07-13,Zona Norte,1
+7,P-Z-07-14,Zona Norte,1
+7,P-Z-07-15,Zona Norte,1
+7,P-Z-07-16,Zona Norte,1
+7,P-Z-07-17,Zona Norte,1
+7,P-Z-07-18,Zona Norte,1
+7,P-Z-07-19,Zona Norte,1
+7,P-Z-07-20,Zona Norte,1
+7,P-Z-07-21,Zona Norte,1
+7,P-Z-07-22,Zona Norte,1
+7,P-Z-07-23,Zona Norte,1
+7,P-Z-07-24,Zona Norte,1
+7,P-Z-07-25,Zona Norte,0
+7,P-Z-07-26,Zona Norte,1
+7,P-Z-07-27,Zona Norte,1
+7,P-Z-07-28,Zona Norte,0
+7,P-Z-07-29,Zona Norte,1
+7,P-Z-07-30,Zona Norte,0
+7,P-Z-07-01,Zona Sul,1
+7,P-Z-07-02,Zona Sul,1
+7,P-Z-07-03,Zona Sul,1
+7,P-Z-07-04,Zona Sul,1
+7,P-Z-07-05,Zona Sul,1
+7,P-Z-07-06,Zona Sul,1
+7,P-Z-07-07,Zona Sul,0
+7,P-Z-07-08,Zona Sul,0
+7,P-Z-07-09,Zona Sul,1
+7,P-Z-07-10,Zona Sul,1
+7,P-Z-07-11,Zona Sul,1
+7,P-Z-07-12,Zona Sul,0
+7,P-Z-07-13,Zona Sul,0
+7,P-Z-07-14,Zona Sul,1
+7,P-Z-07-15,Zona Sul,1
+7,P-Z-07-16,Zona Sul,1
+7,P-Z-07-17,Zona Sul,1
+7,P-Z-07-18,Zona Sul,0
+7,P-Z-07-19,Zona Sul,1
+7,P-Z-07-20,Zona Sul,1
+7,P-Z-07-21,Zona Sul,1
+7,P-Z-07-22,Zona Sul,1
+7,P-Z-07-23,Zona Sul,1
+7,P-Z-07-24,Zona Sul,1
+7,P-Z-07-25,Zona Sul,1
+7,P-Z-07-26,Zona Sul,1
+7,P-Z-07-27,Zona Sul,1
+7,P-Z-07-28,Zona Sul,1
+7,P-Z-07-29,Zona Sul,1
+7,P-Z-07-30,Zona Sul,1
+8,P-C-08-01,Centro,1
+8,P-C-08-02,Centro,1
+8,P-C-08-03,Centro,1
+8,P-C-08-04,Centro,1
+8,P-C-08-05,Centro,1
+8,P-C-08-06,Centro,0
+8,P-C-08-07,Centro,1
+8,P-C-08-08,Centro,1
+8,P-C-08-09,Centro,1
+8,P-C-08-10,Centro,1
+8,P-C-08-11,Centro,1
+8,P-C-08-12,Centro,1
+8,P-C-08-13,Centro,1
+8,P-C-08-14,Centro,1
+8,P-C-08-15,Centro,1
+8,P-C-08-16,Centro,1
+8,P-C-08-17,Centro,1
+8,P-C-08-18,Centro,1
+8,P-C-08-19,Centro,1
+8,P-C-08-20,Centro,1
+8,P-C-08-21,Centro,0
+8,P-C-08-22,Centro,1
+8,P-C-08-23,Centro,0
+8,P-C-08-24,Centro,1
+8,P-C-08-25,Centro,1
+8,P-C-08-26,Centro,0
+8,P-C-08-27,Centro,1
+8,P-C-08-28,Centro,1
+8,P-C-08-29,Centro,1
+8,P-C-08-30,Centro,1
+8,P-Z-08-01,Zona Norte,1
+8,P-Z-08-02,Zona Norte,1
+8,P-Z-08-03,Zona Norte,1
+8,P-Z-08-04,Zona Norte,1
+8,P-Z-08-05,Zona Norte,1
+8,P-Z-08-06,Zona Norte,1
+8,P-Z-08-07,Zona Norte,1
+8,P-Z-08-08,Zona Norte,1
+8,P-Z-08-09,Zona Norte,1
+8,P-Z-08-10,Zona Norte,0
+8,P-Z-08-11,Zona Norte,1
+8,P-Z-08-12,Zona Norte,0
+8,P-Z-08-13,Zona Norte,1
+8,P-Z-08-14,Zona Norte,1
+8,P-Z-08-15,Zona Norte,0
+8,P-Z-08-16,Zona Norte,1
+8,P-Z-08-17,Zona Norte,1
+8,P-Z-08-18,Zona Norte,1
+8,P-Z-08-19,Zona Norte,1
+8,P-Z-08-20,Zona Norte,1
+8,P-Z-08-21,Zona Norte,1
+8,P-Z-08-22,Zona Norte,1
+8,P-Z-08-23,Zona Norte,1
+8,P-Z-08-24,Zona Norte,0
+8,P-Z-08-25,Zona Norte,1
+8,P-Z-08-26,Zona Norte,1
+8,P-Z-08-27,Zona Norte,1
+8,P-Z-08-28,Zona Norte,1
+8,P-Z-08-29,Zona Norte,1
+8,P-Z-08-30,Zona Norte,1
+8,P-Z-08-01,Zona Sul,1
+8,P-Z-08-02,Zona Sul,1
+8,P-Z-08-03,Zona Sul,1
+8,P-Z-08-04,Zona Sul,1
+8,P-Z-08-05,Zona Sul,1
+8,P-Z-08-06,Zona Sul,1
+8,P-Z-08-07,Zona Sul,1
+8,P-Z-08-08,Zona Sul,1
+8,P-Z-08-09,Zona Sul,1
+8,P-Z-08-10,Zona Sul,0
+8,P-Z-08-11,Zona Sul,1
+8,P-Z-08-12,Zona Sul,0
+8,P-Z-08-13,Zona Sul,1
+8,P-Z-08-14,Zona Sul,1
+8,P-Z-08-15,Zona Sul,1
+8,P-Z-08-16,Zona Sul,1
+8,P-Z-08-17,Zona Sul,1
+8,P-Z-08-18,Zona Sul,1
+8,P-Z-08-19,Zona Sul,1
+8,P-Z-08-20,Zona Sul,1
+8,P-Z-08-21,Zona Sul,1
+8,P-Z-08-22,Zona Sul,1
+8,P-Z-08-23,Zona Sul,1
+8,P-Z-08-24,Zona Sul,0
+8,P-Z-08-25,Zona Sul,0
+8,P-Z-08-26,Zona Sul,1
+8,P-Z-08-27,Zona Sul,1
+8,P-Z-08-28,Zona Sul,1
+8,P-Z-08-29,Zona Sul,1
+8,P-Z-08-30,Zona Sul,1
+9,P-C-09-01,Centro,1
+9,P-C-09-02,Centro,1
+9,P-C-09-03,Centro,1
+9,P-C-09-04,Centro,1
+9,P-C-09-05,Centro,1
+9,P-C-09-06,Centro,1
+9,P-C-09-07,Centro,1
+9,P-C-09-08,Centro,1
+9,P-C-09-09,Centro,1
+9,P-C-09-10,Centro,1
+9,P-C-09-11,Centro,1
+9,P-C-09-12,Centro,1
+9,P-C-09-13,Centro,1
+9,P-C-09-14,Centro,1
+9,P-C-09-15,Centro,1
+9,P-C-09-16,Centro,1
+9,P-C-09-17,Centro,0
+9,P-C-09-18,Centro,1
+9,P-C-09-19,Centro,0
+9,P-C-09-20,Centro,1
+9,P-C-09-21,Centro,1
+9,P-C-09-22,Centro,1
+9,P-C-09-23,Centro,1
+9,P-C-09-24,Centro,0
+9,P-C-09-25,Centro,1
+9,P-C-09-26,Centro,1
+9,P-C-09-27,Centro,1
+9,P-C-09-28,Centro,1
+9,P-C-09-29,Centro,0
+9,P-C-09-30,Centro,1
+9,P-Z-09-01,Zona Norte,1
+9,P-Z-09-02,Zona Norte,1
+9,P-Z-09-03,Zona Norte,1
+9,P-Z-09-04,Zona Norte,1
+9,P-Z-09-05,Zona Norte,1
+9,P-Z-09-06,Zona Norte,0
+9,P-Z-09-07,Zona Norte,0
+9,P-Z-09-08,Zona Norte,1
+9,P-Z-09-09,Zona Norte,1
+9,P-Z-09-10,Zona Norte,1
+9,P-Z-09-11,Zona Norte,1
+9,P-Z-09-12,Zona Norte,1
+9,P-Z-09-13,Zona Norte,1
+9,P-Z-09-14,Zona Norte,0
+9,P-Z-09-15,Zona Norte,1
+9,P-Z-09-16,Zona Norte,1
+9,P-Z-09-17,Zona Norte,1
+9,P-Z-09-18,Zona Norte,1
+9,P-Z-09-19,Zona Norte,1
+9,P-Z-09-20,Zona Norte,1
+9,P-Z-09-21,Zona Norte,1
+9,P-Z-09-22,Zona Norte,1
+9,P-Z-09-23,Zona Norte,1
+9,P-Z-09-24,Zona Norte,1
+9,P-Z-09-25,Zona Norte,1
+9,P-Z-09-26,Zona Norte,1
+9,P-Z-09-27,Zona Norte,1
+9,P-Z-09-28,Zona Norte,0
+9,P-Z-09-29,Zona Norte,1
+9,P-Z-09-30,Zona Norte,1
+9,P-Z-09-01,Zona Sul,1
+9,P-Z-09-02,Zona Sul,1
+9,P-Z-09-03,Zona Sul,0
+9,P-Z-09-04,Zona Sul,1
+9,P-Z-09-05,Zona Sul,1
+9,P-Z-09-06,Zona Sul,0
+9,P-Z-09-07,Zona Sul,1
+9,P-Z-09-08,Zona Sul,1
+9,P-Z-09-09,Zona Sul,1
+9,P-Z-09-10,Zona Sul,1
+9,P-Z-09-11,Zona Sul,1
+9,P-Z-09-12,Zona Sul,1
+9,P-Z-09-13,Zona Sul,1
+9,P-Z-09-14,Zona Sul,1
+9,P-Z-09-15,Zona Sul,1
+9,P-Z-09-16,Zona Sul,1
+9,P-Z-09-17,Zona Sul,1
+9,P-Z-09-18,Zona Sul,0
+9,P-Z-09-19,Zona Sul,1
+9,P-Z-09-20,Zona Sul,1
+9,P-Z-09-21,Zona Sul,1
+9,P-Z-09-22,Zona Sul,0
+9,P-Z-09-23,Zona Sul,1
+9,P-Z-09-24,Zona Sul,1
+9,P-Z-09-25,Zona Sul,1
+9,P-Z-09-26,Zona Sul,1
+9,P-Z-09-27,Zona Sul,1
+9,P-Z-09-28,Zona Sul,1
+9,P-Z-09-29,Zona Sul,1
+9,P-Z-09-30,Zona Sul,1
+10,P-C-10-01,Centro,1
+10,P-C-10-02,Centro,1
+10,P-C-10-03,Centro,1
+10,P-C-10-04,Centro,0
+10,P-C-10-05,Centro,1
+10,P-C-10-06,Centro,1
+10,P-C-10-07,Centro,1
+10,P-C-10-08,Centro,1
+10,P-C-10-09,Centro,0
+10,P-C-10-10,Centro,1
+10,P-C-10-11,Centro,0
+10,P-C-10-12,Centro,1
+10,P-C-10-13,Centro,1
+10,P-C-10-14,Centro,0
+10,P-C-10-15,Centro,0
+10,P-C-10-16,Centro,1
+10,P-C-10-17,Centro,1
+10,P-C-10-18,Centro,1
+10,P-C-10-19,Centro,1
+10,P-C-10-20,Centro,1
+10,P-C-10-21,Centro,1
+10,P-C-10-22,Centro,1
+10,P-C-10-23,Centro,1
+10,P-C-10-24,Centro,0
+10,P-C-10-25,Centro,1
+10,P-C-10-26,Centro,1
+10,P-C-10-27,Centro,1
+10,P-C-10-28,Centro,1
+10,P-C-10-29,Centro,1
+10,P-C-10-30,Centro,1
+10,P-Z-10-01,Zona Norte,1
+10,P-Z-10-02,Zona Norte,1
+10,P-Z-10-03,Zona Norte,1
+10,P-Z-10-04,Zona Norte,0
+10,P-Z-10-05,Zona Norte,1
+10,P-Z-10-06,Zona Norte,1
+10,P-Z-10-07,Zona Norte,0
+10,P-Z-10-08,Zona Norte,1
+10,P-Z-10-09,Zona Norte,1
+10,P-Z-10-10,Zona Norte,1
+10,P-Z-10-11,Zona Norte,1
+10,P-Z-10-12,Zona Norte,0
+10,P-Z-10-13,Zona Norte,1
+10,P-Z-10-14,Zona Norte,1
+10,P-Z-10-15,Zona Norte,1
+10,P-Z-10-16,Zona Norte,1
+10,P-Z-10-17,Zona Norte,1
+10,P-Z-10-18,Zona Norte,1
+10,P-Z-10-19,Zona Norte,1
+10,P-Z-10-20,Zona Norte,1
+10,P-Z-10-21,Zona Norte,1
+10,P-Z-10-22,Zona Norte,1
+10,P-Z-10-23,Zona Norte,1
+10,P-Z-10-24,Zona Norte,1
+10,P-Z-10-25,Zona Norte,1
+10,P-Z-10-26,Zona Norte,1
+10,P-Z-10-27,Zona Norte,1
+10,P-Z-10-28,Zona Norte,1
+10,P-Z-10-29,Zona Norte,0
+10,P-Z-10-30,Zona Norte,1
+10,P-Z-10-01,Zona Sul,1
+10,P-Z-10-02,Zona Sul,1
+10,P-Z-10-03,Zona Sul,1
+10,P-Z-10-04,Zona Sul,1
+10,P-Z-10-05,Zona Sul,0
+10,P-Z-10-06,Zona Sul,1
+10,P-Z-10-07,Zona Sul,0
+10,P-Z-10-08,Zona Sul,1
+10,P-Z-10-09,Zona Sul,1
+10,P-Z-10-10,Zona Sul,1
+10,P-Z-10-11,Zona Sul,1
+10,P-Z-10-12,Zona Sul,1
+10,P-Z-10-13,Zona Sul,1
+10,P-Z-10-14,Zona Sul,1
+10,P-Z-10-15,Zona Sul,1
+10,P-Z-10-16,Zona Sul,0
+10,P-Z-10-17,Zona Sul,1
+10,P-Z-10-18,Zona Sul,1
+10,P-Z-10-19,Zona Sul,1
+10,P-Z-10-20,Zona Sul,0
+10,P-Z-10-21,Zona Sul,1
+10,P-Z-10-22,Zona Sul,1
+10,P-Z-10-23,Zona Sul,1
+10,P-Z-10-24,Zona Sul,1
+10,P-Z-10-25,Zona Sul,1
+10,P-Z-10-26,Zona Sul,1
+10,P-Z-10-27,Zona Sul,1
+10,P-Z-10-28,Zona Sul,1
+10,P-Z-10-29,Zona Sul,1
+10,P-Z-10-30,Zona Sul,1
+11,P-C-11-01,Centro,1
+11,P-C-11-02,Centro,1
+11,P-C-11-03,Centro,1
+11,P-C-11-04,Centro,1
+11,P-C-11-05,Centro,1
+11,P-C-11-06,Centro,0
+11,P-C-11-07,Centro,1
+11,P-C-11-08,Centro,1
+11,P-C-11-09,Centro,1
+11,P-C-11-10,Centro,1
+11,P-C-11-11,Centro,1
+11,P-C-11-12,Centro,0
+11,P-C-11-13,Centro,1
+11,P-C-11-14,Centro,1
+11,P-C-11-15,Centro,1
+11,P-C-11-16,Centro,0
+11,P-C-11-17,Centro,1
+11,P-C-11-18,Centro,1
+11,P-C-11-19,Centro,0
+11,P-C-11-20,Centro,1
+11,P-C-11-21,Centro,1
+11,P-C-11-22,Centro,1
+11,P-C-11-23,Centro,1
+11,P-C-11-24,Centro,1
+11,P-C-11-25,Centro,1
+11,P-C-11-26,Centro,1
+11,P-C-11-27,Centro,1
+11,P-C-11-28,Centro,1
+11,P-C-11-29,Centro,1
+11,P-C-11-30,Centro,1
+11,P-Z-11-01,Zona Norte,1
+11,P-Z-11-02,Zona Norte,1
+11,P-Z-11-03,Zona Norte,1
+11,P-Z-11-04,Zona Norte,1
+11,P-Z-11-05,Zona Norte,0
+11,P-Z-11-06,Zona Norte,0
+11,P-Z-11-07,Zona Norte,1
+11,P-Z-11-08,Zona Norte,1
+11,P-Z-11-09,Zona Norte,1
+11,P-Z-11-10,Zona Norte,1
+11,P-Z-11-11,Zona Norte,0
+11,P-Z-11-12,Zona Norte,1
+11,P-Z-11-13,Zona Norte,1
+11,P-Z-11-14,Zona Norte,1
+11,P-Z-11-15,Zona Norte,1
+11,P-Z-11-16,Zona Norte,1
+11,P-Z-11-17,Zona Norte,1
+11,P-Z-11-18,Zona Norte,1
+11,P-Z-11-19,Zona Norte,1
+11,P-Z-11-20,Zona Norte,1
+11,P-Z-11-21,Zona Norte,1
+11,P-Z-11-22,Zona Norte,1
+11,P-Z-11-23,Zona Norte,1
+11,P-Z-11-24,Zona Norte,1
+11,P-Z-11-25,Zona Norte,1
+11,P-Z-11-26,Zona Norte,0
+11,P-Z-11-27,Zona Norte,1
+11,P-Z-11-28,Zona Norte,1
+11,P-Z-11-29,Zona Norte,1
+11,P-Z-11-30,Zona Norte,1
+11,P-Z-11-01,Zona Sul,1
+11,P-Z-11-02,Zona Sul,1
+11,P-Z-11-03,Zona Sul,1
+11,P-Z-11-04,Zona Sul,1
+11,P-Z-11-05,Zona Sul,1
+11,P-Z-11-06,Zona Sul,0
+11,P-Z-11-07,Zona Sul,0
+11,P-Z-11-08,Zona Sul,1
+11,P-Z-11-09,Zona Sul,0
+11,P-Z-11-10,Zona Sul,1
+11,P-Z-11-11,Zona Sul,1
+11,P-Z-11-12,Zona Sul,1
+11,P-Z-11-13,Zona Sul,1
+11,P-Z-11-14,Zona Sul,1
+11,P-Z-11-15,Zona Sul,1
+11,P-Z-11-16,Zona Sul,1
+11,P-Z-11-17,Zona Sul,1
+11,P-Z-11-18,Zona Sul,1
+11,P-Z-11-19,Zona Sul,1
+11,P-Z-11-20,Zona Sul,0
+11,P-Z-11-21,Zona Sul,1
+11,P-Z-11-22,Zona Sul,1
+11,P-Z-11-23,Zona Sul,1
+11,P-Z-11-24,Zona Sul,1
+11,P-Z-11-25,Zona Sul,1
+11,P-Z-11-26,Zona Sul,1
+11,P-Z-11-27,Zona Sul,1
+11,P-Z-11-28,Zona Sul,1
+11,P-Z-11-29,Zona Sul,1
+11,P-Z-11-30,Zona Sul,1
+12,P-C-12-01,Centro,1
+12,P-C-12-02,Centro,0
+12,P-C-12-03,Centro,1
+12,P-C-12-04,Centro,1
+12,P-C-12-05,Centro,1
+12,P-C-12-06,Centro,1
+12,P-C-12-07,Centro,1
+12,P-C-12-08,Centro,1
+12,P-C-12-09,Centro,1
+12,P-C-12-10,Centro,1
+12,P-C-12-11,Centro,1
+12,P-C-12-12,Centro,1
+12,P-C-12-13,Centro,1
+12,P-C-12-14,Centro,1
+12,P-C-12-15,Centro,1
+12,P-C-12-16,Centro,1
+12,P-C-12-17,Centro,1
+12,P-C-12-18,Centro,1
+12,P-C-12-19,Centro,1
+12,P-C-12-20,Centro,1
+12,P-C-12-21,Centro,1
+12,P-C-12-22,Centro,1
+12,P-C-12-23,Centro,0
+12,P-C-12-24,Centro,1
+12,P-C-12-25,Centro,1
+12,P-C-12-26,Centro,0
+12,P-C-12-27,Centro,1
+12,P-C-12-28,Centro,1
+12,P-C-12-29,Centro,0
+12,P-C-12-30,Centro,1
+12,P-Z-12-01,Zona Norte,1
+12,P-Z-12-02,Zona Norte,1
+12,P-Z-12-03,Zona Norte,1
+12,P-Z-12-04,Zona Norte,1
+12,P-Z-12-05,Zona Norte,1
+12,P-Z-12-06,Zona Norte,1
+12,P-Z-12-07,Zona Norte,1
+12,P-Z-12-08,Zona Norte,1
+12,P-Z-12-09,Zona Norte,1
+12,P-Z-12-10,Zona Norte,1
+12,P-Z-12-11,Zona Norte,1
+12,P-Z-12-12,Zona Norte,1
+12,P-Z-12-13,Zona Norte,0
+12,P-Z-12-14,Zona Norte,1
+12,P-Z-12-15,Zona Norte,1
+12,P-Z-12-16,Zona Norte,1
+12,P-Z-12-17,Zona Norte,1
+12,P-Z-12-18,Zona Norte,0
+12,P-Z-12-19,Zona Norte,1
+12,P-Z-12-20,Zona Norte,1
+12,P-Z-12-21,Zona Norte,1
+12,P-Z-12-22,Zona Norte,1
+12,P-Z-12-23,Zona Norte,1
+12,P-Z-12-24,Zona Norte,0
+12,P-Z-12-25,Zona Norte,1
+12,P-Z-12-26,Zona Norte,1
+12,P-Z-12-27,Zona Norte,1
+12,P-Z-12-28,Zona Norte,1
+12,P-Z-12-29,Zona Norte,0
+12,P-Z-12-30,Zona Norte,1
+12,P-Z-12-01,Zona Sul,1
+12,P-Z-12-02,Zona Sul,0
+12,P-Z-12-03,Zona Sul,0
+12,P-Z-12-04,Zona Sul,1
+12,P-Z-12-05,Zona Sul,1
+12,P-Z-12-06,Zona Sul,1
+12,P-Z-12-07,Zona Sul,1
+12,P-Z-12-08,Zona Sul,1
+12,P-Z-12-09,Zona Sul,0
+12,P-Z-12-10,Zona Sul,1
+12,P-Z-12-11,Zona Sul,1
+12,P-Z-12-12,Zona Sul,1
+12,P-Z-12-13,Zona Sul,1
+12,P-Z-12-14,Zona Sul,1
+12,P-Z-12-15,Zona Sul,1
+12,P-Z-12-16,Zona Sul,1
+12,P-Z-12-17,Zona Sul,1
+12,P-Z-12-18,Zona Sul,1
+12,P-Z-12-19,Zona Sul,1
+12,P-Z-12-20,Zona Sul,1
+12,P-Z-12-21,Zona Sul,1
+12,P-Z-12-22,Zona Sul,1
+12,P-Z-12-23,Zona Sul,1
+12,P-Z-12-24,Zona Sul,1
+12,P-Z-12-25,Zona Sul,1
+12,P-Z-12-26,Zona Sul,1
+12,P-Z-12-27,Zona Sul,1
+12,P-Z-12-28,Zona Sul,1
+12,P-Z-12-29,Zona Sul,1
+12,P-Z-12-30,Zona Sul,0

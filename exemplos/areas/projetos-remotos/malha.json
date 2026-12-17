@@ -1,0 +1,210 @@
+{
+  "titulo": "Gestão de projetos remotos",
+  "descricao": "Uma carteira de 4 projetos tocados por 12 pessoas que trabalham remotamente, em fusos diferentes. A malha junta a entrega (marcos no prazo, atraso, aceite, bugs) e a colaboração à distância (atualização assíncrona diária, tempo de resposta a bloqueios, bem-estar, horas de reunião), e se abre por projeto e, onde o dado é de cada pessoa, por pessoa.",
+  "periodos": [
+    "jan",
+    "fev",
+    "mar",
+    "abr",
+    "mai",
+    "jun",
+    "jul",
+    "ago",
+    "set",
+    "out",
+    "nov",
+    "dez"
+  ],
+  "coluna_periodo": "mes",
+  "rotulos": {
+    "resolvido_por": "pessoa"
+  },
+  "tabelas": {
+    "bloqueios": {
+      "id": "bloqueio",
+      "descricao": "Uma linha por bloqueio registrado: projeto, quem precisava resolver e em quantas horas respondeu."
+    },
+    "atualizacoes": {
+      "id": "pessoa",
+      "descricao": "Uma linha por pessoa por projeto por mês: escreveu a atualização assíncrona em todos os dias de trabalho?"
+    },
+    "marcos": {
+      "id": "marco",
+      "descricao": "Uma linha por marco do cronograma: se saiu no prazo e quantos dias atrasou."
+    },
+    "entregas": {
+      "id": "entrega",
+      "descricao": "Uma linha por entrega: se foi aceita na primeira revisão e quantos bugs apareceram na homologação."
+    },
+    "pulso": {
+      "id": "pessoa",
+      "descricao": "Uma linha por pessoa por projeto por mês: pesquisa rápida de bem-estar e horas de reunião por semana."
+    }
+  },
+  "arvore": {
+    "nome": "Saúde da carteira remota",
+    "filhos": [
+      {
+        "nome": "Entrega",
+        "filhos": [
+          {
+            "nome": "Prazo",
+            "filhos": [
+              "marcos_prazo",
+              "atraso"
+            ]
+          },
+          {
+            "nome": "Qualidade",
+            "filhos": [
+              "aceite",
+              "bugs"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Colaboração",
+        "filhos": [
+          {
+            "nome": "Comunicação",
+            "filhos": [
+              "atualizacao",
+              "resposta_bloqueio"
+            ]
+          },
+          {
+            "nome": "Pessoas",
+            "filhos": [
+              "bem_estar",
+              "reunioes"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "indicadores": {
+    "marcos_prazo": {
+      "nome": "Marcos no prazo",
+      "tipo": "percentual",
+      "vo": 95,
+      "vp": 60,
+      "unidade": "% dos marcos",
+      "tabela": "marcos",
+      "calculo": "percentual",
+      "campo": "no_prazo",
+      "abrir_por": [
+        "projeto"
+      ]
+    },
+    "atraso": {
+      "nome": "Atraso dos marcos",
+      "tipo": "numerico",
+      "vo": 0,
+      "vp": 5,
+      "unidade": "dias por marco",
+      "tabela": "marcos",
+      "calculo": "media",
+      "campo": "atraso_dias",
+      "abrir_por": [
+        "projeto"
+      ]
+    },
+    "aceite": {
+      "nome": "Aceite na primeira revisão",
+      "tipo": "percentual",
+      "vo": 90,
+      "vp": 60,
+      "unidade": "% das entregas",
+      "tabela": "entregas",
+      "calculo": "percentual",
+      "campo": "aceita_na_1a_revisao",
+      "abrir_por": [
+        "projeto"
+      ]
+    },
+    "bugs": {
+      "nome": "Bugs na homologação",
+      "tipo": "numerico",
+      "vo": 0.5,
+      "vp": 4,
+      "unidade": "bugs por entrega",
+      "tabela": "entregas",
+      "calculo": "media",
+      "campo": "bugs_na_homologacao",
+      "abrir_por": [
+        "projeto"
+      ]
+    },
+    "atualizacao": {
+      "nome": "Atualização assíncrona",
+      "tipo": "situacional",
+      "vo": 1,
+      "vp": 0,
+      "unidade": "atualizou todos os dias?",
+      "tabela": "atualizacoes",
+      "calculo": "todos",
+      "campo": "atualizou_todo_dia",
+      "abrir_por": [
+        "projeto",
+        "pessoa"
+      ]
+    },
+    "resposta_bloqueio": {
+      "nome": "Resposta a bloqueio",
+      "tipo": "numerico",
+      "vo": 2,
+      "vp": 24,
+      "unidade": "horas até responder",
+      "tabela": "bloqueios",
+      "calculo": "media",
+      "campo": "horas_para_resposta",
+      "abrir_por": [
+        "projeto",
+        "resolvido_por"
+      ]
+    },
+    "bem_estar": {
+      "nome": "Bem-estar",
+      "tipo": "percentual",
+      "vo": 90,
+      "vp": 60,
+      "unidade": "% de respostas positivas",
+      "tabela": "pulso",
+      "calculo": "percentual",
+      "campo": "bem_estar",
+      "abrir_por": [
+        "projeto"
+      ]
+    },
+    "reunioes": {
+      "nome": "Horas de reunião",
+      "tipo": "numerico",
+      "vo": 4,
+      "vp": 12,
+      "unidade": "horas por pessoa por semana",
+      "tabela": "pulso",
+      "calculo": "media",
+      "campo": "horas_reuniao_semana",
+      "abrir_por": [
+        "projeto"
+      ]
+    }
+  },
+  "analisar": [
+    {
+      "periodo": "mar",
+      "titulo": "uma pessoa em outro fuso",
+      "espera_chegar_em": "Pessoa 07",
+      "texto": "A Pessoa 07, a única do Projeto Beta que conhece a integração de pagamentos, passa a trabalhar num fuso 5 horas à frente. Ela para de escrever a atualização assíncrona do dia, e os bloqueios que só ela resolve passam a esperar mais de um dia. Os marcos do mês ainda saem."
+    },
+    {
+      "periodo": "abr",
+      "titulo": "o projeto escorrega",
+      "espera_chegar_em": "Projeto Beta",
+      "texto": "O Projeto Beta perde marcos, as entregas voltam da revisão com bugs e a equipe faz o dobro de reuniões para compensar."
+    }
+  ],
+  "leitura": "Em equipes remotas, ninguém vê a mesa vazia. A malha vê: em março, a atualização que não foi escrita e as horas de espera nos bloqueios apontam a mesma pessoa, antes de qualquer marco atrasar.\n\nA saída de abril não é cobrar a pessoa, é desenhar o trabalho: horário de sobreposição combinado e uma segunda pessoa que conheça a integração. Os dados de maio em diante mostram o efeito."
+}

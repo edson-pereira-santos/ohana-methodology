@@ -1,0 +1,208 @@
+{
+  "titulo": "CRM comercial",
+  "descricao": "Um time comercial com 3 regiões e 9 vendedores, acompanhado no CRM. A malha junta a geração de demanda (tempo até o primeiro contato, leads que viram oportunidade) e o fechamento (taxa de ganho, ciclo de venda, desconto, meta atingida), e se abre por região e, onde o número é de cada pessoa, por vendedor.",
+  "periodos": [
+    "jan",
+    "fev",
+    "mar",
+    "abr",
+    "mai",
+    "jun",
+    "jul",
+    "ago",
+    "set",
+    "out",
+    "nov",
+    "dez"
+  ],
+  "coluna_periodo": "mes",
+  "rotulos": {
+    "regiao": "região"
+  },
+  "tabelas": {
+    "leads": {
+      "id": "lead",
+      "descricao": "Uma linha por lead recebido: região, vendedor, horas até o primeiro contato e se virou oportunidade."
+    },
+    "oportunidades": {
+      "id": "oportunidade",
+      "descricao": "Uma linha por oportunidade encerrada no mês: se foi ganha, ciclo de venda em dias e desconto dado."
+    },
+    "metas": {
+      "id": "vendedor",
+      "descricao": "Uma linha por vendedor por mês: meta e realizado, em reais, e se chegou a 90% da meta."
+    }
+  },
+  "arvore": {
+    "nome": "Desempenho comercial",
+    "filhos": [
+      {
+        "nome": "Geração de demanda",
+        "filhos": [
+          {
+            "nome": "Velocidade",
+            "filhos": [
+              "primeiro_contato",
+              "ciclo"
+            ]
+          },
+          {
+            "nome": "Funil",
+            "filhos": [
+              "lead_oportunidade",
+              "taxa_ganho"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Resultado",
+        "filhos": [
+          {
+            "nome": "Receita",
+            "filhos": [
+              "meta",
+              "meta_vendedores"
+            ]
+          },
+          {
+            "nome": "Margem",
+            "filhos": [
+              "desconto",
+              "ganhas_sem_desconto"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "indicadores": {
+    "primeiro_contato": {
+      "nome": "Tempo até o primeiro contato",
+      "tipo": "numerico",
+      "vo": 1,
+      "vp": 24,
+      "unidade": "horas",
+      "tabela": "leads",
+      "calculo": "media",
+      "campo": "horas_1o_contato",
+      "abrir_por": [
+        "regiao",
+        "vendedor"
+      ]
+    },
+    "ciclo": {
+      "nome": "Ciclo de venda",
+      "tipo": "numerico",
+      "vo": 30,
+      "vp": 90,
+      "unidade": "dias",
+      "tabela": "oportunidades",
+      "calculo": "media",
+      "campo": "ciclo_dias",
+      "abrir_por": [
+        "regiao"
+      ]
+    },
+    "lead_oportunidade": {
+      "nome": "Leads que viram oportunidade",
+      "tipo": "percentual",
+      "vo": 35,
+      "vp": 10,
+      "unidade": "% dos leads",
+      "tabela": "leads",
+      "calculo": "percentual",
+      "campo": "virou_oportunidade",
+      "abrir_por": [
+        "regiao",
+        "vendedor"
+      ]
+    },
+    "taxa_ganho": {
+      "nome": "Taxa de ganho",
+      "tipo": "percentual",
+      "vo": 35,
+      "vp": 10,
+      "unidade": "% das oportunidades",
+      "tabela": "oportunidades",
+      "calculo": "percentual",
+      "campo": "ganha",
+      "abrir_por": [
+        "regiao",
+        "vendedor"
+      ]
+    },
+    "meta": {
+      "nome": "Meta atingida",
+      "tipo": "percentual",
+      "vo": 100,
+      "vp": 70,
+      "unidade": "% da meta em reais",
+      "tabela": "metas",
+      "calculo": "razao",
+      "campo": "realizado",
+      "campo_base": "meta",
+      "abrir_por": [
+        "regiao",
+        "vendedor"
+      ]
+    },
+    "meta_vendedores": {
+      "nome": "Vendedores na meta",
+      "tipo": "situacional",
+      "vo": 1,
+      "vp": 0,
+      "unidade": "todos com 90% da meta ou mais?",
+      "tabela": "metas",
+      "calculo": "todos",
+      "campo": "bateu_90",
+      "abrir_por": [
+        "regiao"
+      ]
+    },
+    "desconto": {
+      "nome": "Desconto médio",
+      "tipo": "numerico",
+      "vo": 5,
+      "vp": 20,
+      "unidade": "% do preço de tabela",
+      "tabela": "oportunidades",
+      "calculo": "media",
+      "campo": "desconto_pct",
+      "abrir_por": [
+        "regiao"
+      ]
+    },
+    "ganhas_sem_desconto": {
+      "nome": "Ganhas com desconto até 10%",
+      "tipo": "percentual",
+      "vo": 100,
+      "vp": 50,
+      "unidade": "% das ganhas",
+      "tabela": "oportunidades",
+      "filtro": {
+        "ganha": 1
+      },
+      "calculo": "percentual",
+      "campo": "desconto_ate_10",
+      "abrir_por": [
+        "regiao"
+      ]
+    }
+  },
+  "analisar": [
+    {
+      "periodo": "abr",
+      "titulo": "leads esperando",
+      "espera_chegar_em": "Vendedor 07",
+      "texto": "O Vendedor 07, da Região Sul, herda a carteira de um colega que saiu. Ocupado com os clientes herdados, ele passa a responder os leads novos em quase 2 dias, em vez de 2 horas. As vendas do mês ainda saem."
+    },
+    {
+      "periodo": "jun",
+      "titulo": "a meta da Região Sul",
+      "espera_chegar_em": "Região Sul",
+      "texto": "Em maio, os leads que esfriaram não viram oportunidade. Em junho, sem oportunidades novas, a Região Sul fica longe da meta e dá mais desconto para fechar o que tem."
+    }
+  ],
+  "leitura": "Em abril, a receita está normal e o relatório de vendas não mostra nada. O tempo até o primeiro contato de 1 vendedor em 9 é o sinal, e a malha o encontra.\n\nMaio e junho mostram o caminho do efeito: primeiro o funil afina, depois a meta e a margem caem. Quem age em abril, redistribuindo a carteira herdada, evita junho."
+}

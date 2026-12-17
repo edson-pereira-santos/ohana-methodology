@@ -1,0 +1,97 @@
+{
+  "titulo": "Call center",
+  "descricao": "A call center with 15 agents in 3 shifts, about 650 calls a month. The tree brings together the classic indicators of the area (service level, abandonment, average handling time, first contact resolution, satisfaction) and breaks down by shift and, where the data belongs to a person, by agent.",
+  "tabelas": {
+    "ligacoes": {
+      "descricao": "One row per call: shift, agent, subject, whether it was abandoned in the queue, whether it was answered within 20 seconds, duration, whether it was resolved, whether the customer called back within 7 days and whether they were satisfied."
+    },
+    "escala": {
+      "descricao": "One row per agent per month, with schedule adherence."
+    },
+    "monitorias": {
+      "descricao": "One row per agent per month: did the quality monitoring pass?"
+    }
+  },
+  "grupos": {
+    "Qualidade do atendimento": "Service quality",
+    "Operação": "Operation",
+    "Acesso": "Access",
+    "Eficiência": "Efficiency",
+    "Cliente": "Customer",
+    "Resolução": "Resolution",
+    "Experiência": "Experience"
+  },
+  "indicadores": {
+    "nivel_servico": {
+      "nome": "Service level",
+      "unidade": "% answered within 20 s"
+    },
+    "abandono": {
+      "nome": "Abandonment rate",
+      "unidade": "% of calls"
+    },
+    "tma": {
+      "nome": "Average handling time",
+      "unidade": "minutes"
+    },
+    "aderencia": {
+      "nome": "Schedule adherence",
+      "unidade": "% of scheduled time"
+    },
+    "fcr": {
+      "nome": "First contact resolution",
+      "unidade": "% of answered calls"
+    },
+    "rechamada": {
+      "nome": "Repeat call within 7 days",
+      "unidade": "% of answered calls"
+    },
+    "csat": {
+      "nome": "Customer satisfaction",
+      "unidade": "% of 4 or 5 ratings"
+    },
+    "monitoria": {
+      "nome": "Quality monitoring passed",
+      "unidade": "this month's monitoring passed?"
+    }
+  },
+  "rotulos": {
+    "turno": "shift",
+    "atendente": "agent"
+  },
+  "colunas": {
+    "mes": "month",
+    "ligacao": "call",
+    "turno": "shift",
+    "atendente": "agent",
+    "assunto": "subject",
+    "abandonada": "abandoned",
+    "atendida_20s": "answered_20s",
+    "duracao_min": "duration_min",
+    "resolvida": "resolved",
+    "rechamou_7d": "called_back_7d",
+    "satisfeito": "satisfied",
+    "aprovada": "passed"
+  },
+  "valores": {
+    "Atendente": "Agent",
+    "Manhã": "Morning",
+    "Tarde": "Afternoon",
+    "Noite": "Night",
+    "Fatura": "Billing",
+    "Suporte": "Support",
+    "Cancelamento": "Cancellation",
+    "Oferta nova": "New offer"
+  },
+  "analisar": [
+    {
+      "titulo": "an agent without training",
+      "texto": "The company launches a new offer. Agent 12, on the night shift, joined in April and did not take the training. Their calls about the offer take longer, do not get resolved and the customer calls again. It is 1 agent out of 15."
+    },
+    {
+      "titulo": "the night queue",
+      "texto": "The repeat calls come back to the night shift queue, which cannot keep up: abandonment rises, service level drops and satisfaction drops."
+    }
+  ],
+  "leitura": "In May, supervisors would look at the whole night shift, or monitor everyone. The tree points to 1 agent, and their calls that month show the subject: the new offer. The action is one training session, not a campaign for the whole shift.\n\nIn June the problem no longer belongs to one person: the whole night shift suffers from May's repeat calls. `impacto_no_topo` shows it: the 2 indicators that weigh most, abandonment and service level, are from the night shift, and satisfaction drops for several agents on that shift."
+}

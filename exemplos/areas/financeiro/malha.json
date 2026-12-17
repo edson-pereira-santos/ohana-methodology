@@ -1,0 +1,208 @@
+{
+  "titulo": "Financeiro",
+  "descricao": "Um departamento financeiro com 3 filiais e 6 analistas. A malha junta o lado das receitas (inadimplência, prazo de recebimento, notas fiscais) e o das despesas e do controle (pagamentos no prazo, conciliação bancária, fechamento, desvio do orçamento), e se abre por filial e, onde o trabalho é de cada pessoa, por analista.",
+  "periodos": [
+    "jan",
+    "fev",
+    "mar",
+    "abr",
+    "mai",
+    "jun",
+    "jul",
+    "ago",
+    "set",
+    "out",
+    "nov",
+    "dez"
+  ],
+  "coluna_periodo": "mes",
+  "tabelas": {
+    "titulos": {
+      "id": "titulo",
+      "descricao": "Uma linha por título a receber: se venceu há mais de 30 dias e em quantos dias foi recebido."
+    },
+    "notas": {
+      "id": "nota",
+      "descricao": "Uma linha por nota fiscal emitida: analista, se saiu sem erro e se saiu no prazo."
+    },
+    "pagamentos": {
+      "id": "pagamento",
+      "descricao": "Uma linha por pagamento a fornecedor: analista, se foi pago no prazo e se saiu em duplicidade."
+    },
+    "conciliacoes": {
+      "id": "analista",
+      "descricao": "Uma linha por analista por mês: a conciliação bancária ficou em dia todos os dias?"
+    },
+    "fechamentos": {
+      "id": "filial",
+      "descricao": "Uma linha por filial por mês: dias úteis até fechar o mês e desvio do realizado contra o orçamento, em %."
+    }
+  },
+  "arvore": {
+    "nome": "Saúde financeira da operação",
+    "filhos": [
+      {
+        "nome": "Receitas",
+        "filhos": [
+          {
+            "nome": "Cobrança",
+            "filhos": [
+              "inadimplencia",
+              "prazo_recebimento"
+            ]
+          },
+          {
+            "nome": "Faturamento",
+            "filhos": [
+              "notas_sem_erro",
+              "notas_no_prazo"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Despesas e controle",
+        "filhos": [
+          {
+            "nome": "Pagamentos",
+            "filhos": [
+              "pagos_no_prazo",
+              "conciliacao"
+            ]
+          },
+          {
+            "nome": "Controle",
+            "filhos": [
+              "fechamento",
+              "desvio_orcamento"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "indicadores": {
+    "inadimplencia": {
+      "nome": "Inadimplência",
+      "tipo": "percentual",
+      "vo": 2,
+      "vp": 10,
+      "unidade": "% dos títulos vencidos há mais de 30 dias",
+      "tabela": "titulos",
+      "calculo": "percentual",
+      "campo": "vencido_30d",
+      "abrir_por": [
+        "filial"
+      ]
+    },
+    "prazo_recebimento": {
+      "nome": "Prazo médio de recebimento",
+      "tipo": "numerico",
+      "vo": 30,
+      "vp": 60,
+      "unidade": "dias",
+      "tabela": "titulos",
+      "calculo": "media",
+      "campo": "dias_para_receber",
+      "abrir_por": [
+        "filial"
+      ]
+    },
+    "notas_sem_erro": {
+      "nome": "Notas sem erro",
+      "tipo": "percentual",
+      "vo": 99.5,
+      "vp": 95,
+      "unidade": "% das notas",
+      "tabela": "notas",
+      "calculo": "percentual",
+      "campo": "sem_erro",
+      "abrir_por": [
+        "filial",
+        "analista"
+      ]
+    },
+    "notas_no_prazo": {
+      "nome": "Notas no prazo",
+      "tipo": "percentual",
+      "vo": 99,
+      "vp": 90,
+      "unidade": "% das notas",
+      "tabela": "notas",
+      "calculo": "percentual",
+      "campo": "emitida_no_prazo",
+      "abrir_por": [
+        "filial"
+      ]
+    },
+    "pagos_no_prazo": {
+      "nome": "Pagamentos no prazo",
+      "tipo": "percentual",
+      "vo": 99,
+      "vp": 90,
+      "unidade": "% dos pagamentos",
+      "tabela": "pagamentos",
+      "calculo": "percentual",
+      "campo": "pago_no_prazo",
+      "abrir_por": [
+        "filial",
+        "analista"
+      ]
+    },
+    "conciliacao": {
+      "nome": "Conciliação bancária em dia",
+      "tipo": "situacional",
+      "vo": 1,
+      "vp": 0,
+      "unidade": "em dia todos os dias do mês?",
+      "tabela": "conciliacoes",
+      "calculo": "todos",
+      "campo": "conciliacao_em_dia",
+      "abrir_por": [
+        "filial",
+        "analista"
+      ]
+    },
+    "fechamento": {
+      "nome": "Prazo de fechamento",
+      "tipo": "numerico",
+      "vo": 3,
+      "vp": 10,
+      "unidade": "dias úteis",
+      "tabela": "fechamentos",
+      "calculo": "media",
+      "campo": "dias_uteis_fechamento",
+      "abrir_por": [
+        "filial"
+      ]
+    },
+    "desvio_orcamento": {
+      "nome": "Desvio do orçamento",
+      "tipo": "percentual",
+      "vo": 2,
+      "vp": 15,
+      "unidade": "% do previsto",
+      "tabela": "fechamentos",
+      "calculo": "media",
+      "campo": "desvio_orcamento_pct",
+      "abrir_por": [
+        "filial"
+      ]
+    }
+  },
+  "analisar": [
+    {
+      "periodo": "jul",
+      "titulo": "uma conciliação parada",
+      "espera_chegar_em": "Analista 04",
+      "texto": "O Analista 04, da Filial Sul, sai de férias sem cobertura. A conciliação bancária da filial fica parada no mês, e um pagamento a fornecedor sai em duplicidade sem ninguém notar. Todos os pagamentos saem no prazo."
+    },
+    {
+      "periodo": "ago",
+      "titulo": "o fechamento da Filial Sul",
+      "espera_chegar_em": "Filial Sul",
+      "texto": "O fechamento da Filial Sul leva mais que o dobro de dias, porque a conciliação precisa ser refeita, e o pagamento duplicado estoura o orçamento do mês."
+    }
+  ],
+  "leitura": "Em julho, o indicador que o diretor financeiro mais olha, pagamentos no prazo, está perfeito. O sim/não da conciliação é o único sinal, e ele aponta a filial e o analista. Uma consulta à tabela de pagamentos do analista no mês acha o pagamento em duplicidade (PG-4-07-08), que poderia ter sido estornado ainda em julho.\n\nEm agosto, o custo aparece no fechamento e no orçamento. Quem olha só agosto procura o erro no fechamento; o caminho de julho mostra que ele começou na conciliação parada."
+}

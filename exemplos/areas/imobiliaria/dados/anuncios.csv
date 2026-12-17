@@ -1,0 +1,649 @@
+mes,imovel,unidade,corretor,ficha_completa,dias_para_publicar
+1,IM-C1-011,Centro,Corretor 01,1,3.3
+1,IM-C1-012,Centro,Corretor 01,1,3.1
+1,IM-C1-013,Centro,Corretor 01,1,2.3
+1,IM-C1-014,Centro,Corretor 01,1,2.3
+1,IM-C1-015,Centro,Corretor 01,1,3.6
+1,IM-C1-016,Centro,Corretor 01,1,3.1
+1,IM-C2-011,Centro,Corretor 02,1,3.1
+1,IM-C2-012,Centro,Corretor 02,1,2.7
+1,IM-C2-013,Centro,Corretor 02,1,4.1
+1,IM-C2-014,Centro,Corretor 02,1,3.2
+1,IM-C2-015,Centro,Corretor 02,1,4.7
+1,IM-C2-016,Centro,Corretor 02,1,4.4
+1,IM-C3-011,Centro,Corretor 03,1,3.6
+1,IM-C3-012,Centro,Corretor 03,1,4.4
+1,IM-C3-013,Centro,Corretor 03,1,2.9
+1,IM-C3-014,Centro,Corretor 03,1,2.5
+1,IM-C3-015,Centro,Corretor 03,1,3.1
+1,IM-C3-016,Centro,Corretor 03,1,3.4
+1,IM-Z4-011,Zona Norte,Corretor 04,1,2.8
+1,IM-Z4-012,Zona Norte,Corretor 04,1,2.7
+1,IM-Z4-013,Zona Norte,Corretor 04,1,4.1
+1,IM-Z4-014,Zona Norte,Corretor 04,1,1.8
+1,IM-Z4-015,Zona Norte,Corretor 04,1,1.9
+1,IM-Z4-016,Zona Norte,Corretor 04,1,2.5
+1,IM-Z5-011,Zona Norte,Corretor 05,1,5.7
+1,IM-Z5-012,Zona Norte,Corretor 05,1,3.7
+1,IM-Z5-013,Zona Norte,Corretor 05,1,2.9
+1,IM-Z5-014,Zona Norte,Corretor 05,1,2.0
+1,IM-Z5-015,Zona Norte,Corretor 05,1,3.5
+1,IM-Z5-016,Zona Norte,Corretor 05,1,5.4
+1,IM-Z6-011,Zona Norte,Corretor 06,1,2.6
+1,IM-Z6-012,Zona Norte,Corretor 06,1,2.7
+1,IM-Z6-013,Zona Norte,Corretor 06,1,2.1
+1,IM-Z6-014,Zona Norte,Corretor 06,1,2.6
+1,IM-Z6-015,Zona Norte,Corretor 06,1,1.9
+1,IM-Z6-016,Zona Norte,Corretor 06,1,1.9
+1,IM-Z7-011,Zona Sul,Corretor 07,1,4.3
+1,IM-Z7-012,Zona Sul,Corretor 07,1,2.1
+1,IM-Z7-013,Zona Sul,Corretor 07,1,2.0
+1,IM-Z7-014,Zona Sul,Corretor 07,1,2.0
+1,IM-Z7-015,Zona Sul,Corretor 07,1,4.0
+1,IM-Z7-016,Zona Sul,Corretor 07,1,3.2
+1,IM-Z8-011,Zona Sul,Corretor 08,1,2.0
+1,IM-Z8-012,Zona Sul,Corretor 08,1,2.5
+1,IM-Z8-013,Zona Sul,Corretor 08,1,2.5
+1,IM-Z8-014,Zona Sul,Corretor 08,1,3.0
+1,IM-Z8-015,Zona Sul,Corretor 08,1,2.4
+1,IM-Z8-016,Zona Sul,Corretor 08,1,3.2
+1,IM-Z9-011,Zona Sul,Corretor 09,1,4.3
+1,IM-Z9-012,Zona Sul,Corretor 09,1,4.6
+1,IM-Z9-013,Zona Sul,Corretor 09,1,3.5
+1,IM-Z9-014,Zona Sul,Corretor 09,1,3.4
+1,IM-Z9-015,Zona Sul,Corretor 09,1,2.0
+1,IM-Z9-016,Zona Sul,Corretor 09,1,5.5
+2,IM-C1-021,Centro,Corretor 01,1,3.1
+2,IM-C1-022,Centro,Corretor 01,1,4.1
+2,IM-C1-023,Centro,Corretor 01,1,5.4
+2,IM-C1-024,Centro,Corretor 01,1,2.8
+2,IM-C1-025,Centro,Corretor 01,1,4.6
+2,IM-C1-026,Centro,Corretor 01,1,1.4
+2,IM-C2-021,Centro,Corretor 02,1,2.3
+2,IM-C2-022,Centro,Corretor 02,1,2.5
+2,IM-C2-023,Centro,Corretor 02,1,4.9
+2,IM-C2-024,Centro,Corretor 02,1,2.5
+2,IM-C2-025,Centro,Corretor 02,1,2.0
+2,IM-C2-026,Centro,Corretor 02,1,1.9
+2,IM-C3-021,Centro,Corretor 03,1,2.8
+2,IM-C3-022,Centro,Corretor 03,1,3.0
+2,IM-C3-023,Centro,Corretor 03,1,3.7
+2,IM-C3-024,Centro,Corretor 03,1,2.5
+2,IM-C3-025,Centro,Corretor 03,1,4.2
+2,IM-C3-026,Centro,Corretor 03,1,3.5
+2,IM-Z4-021,Zona Norte,Corretor 04,1,3.2
+2,IM-Z4-022,Zona Norte,Corretor 04,1,2.3
+2,IM-Z4-023,Zona Norte,Corretor 04,1,3.1
+2,IM-Z4-024,Zona Norte,Corretor 04,1,2.0
+2,IM-Z4-025,Zona Norte,Corretor 04,1,3.2
+2,IM-Z4-026,Zona Norte,Corretor 04,1,2.7
+2,IM-Z5-021,Zona Norte,Corretor 05,1,1.8
+2,IM-Z5-022,Zona Norte,Corretor 05,1,4.2
+2,IM-Z5-023,Zona Norte,Corretor 05,1,3.1
+2,IM-Z5-024,Zona Norte,Corretor 05,1,2.9
+2,IM-Z5-025,Zona Norte,Corretor 05,1,5.2
+2,IM-Z5-026,Zona Norte,Corretor 05,1,2.4
+2,IM-Z6-021,Zona Norte,Corretor 06,1,4.3
+2,IM-Z6-022,Zona Norte,Corretor 06,1,4.5
+2,IM-Z6-023,Zona Norte,Corretor 06,1,2.6
+2,IM-Z6-024,Zona Norte,Corretor 06,1,1.9
+2,IM-Z6-025,Zona Norte,Corretor 06,1,2.6
+2,IM-Z6-026,Zona Norte,Corretor 06,1,2.6
+2,IM-Z7-021,Zona Sul,Corretor 07,1,3.9
+2,IM-Z7-022,Zona Sul,Corretor 07,1,2.2
+2,IM-Z7-023,Zona Sul,Corretor 07,1,3.6
+2,IM-Z7-024,Zona Sul,Corretor 07,1,2.8
+2,IM-Z7-025,Zona Sul,Corretor 07,1,2.0
+2,IM-Z7-026,Zona Sul,Corretor 07,1,2.7
+2,IM-Z8-021,Zona Sul,Corretor 08,1,2.4
+2,IM-Z8-022,Zona Sul,Corretor 08,1,3.2
+2,IM-Z8-023,Zona Sul,Corretor 08,1,2.4
+2,IM-Z8-024,Zona Sul,Corretor 08,1,3.6
+2,IM-Z8-025,Zona Sul,Corretor 08,1,4.5
+2,IM-Z8-026,Zona Sul,Corretor 08,1,2.2
+2,IM-Z9-021,Zona Sul,Corretor 09,1,2.7
+2,IM-Z9-022,Zona Sul,Corretor 09,1,3.2
+2,IM-Z9-023,Zona Sul,Corretor 09,1,2.4
+2,IM-Z9-024,Zona Sul,Corretor 09,1,3.3
+2,IM-Z9-025,Zona Sul,Corretor 09,1,3.7
+2,IM-Z9-026,Zona Sul,Corretor 09,1,1.1
+3,IM-C1-031,Centro,Corretor 01,1,2.2
+3,IM-C1-032,Centro,Corretor 01,1,2.5
+3,IM-C1-033,Centro,Corretor 01,1,2.4
+3,IM-C1-034,Centro,Corretor 01,1,7.1
+3,IM-C1-035,Centro,Corretor 01,1,2.9
+3,IM-C1-036,Centro,Corretor 01,1,2.3
+3,IM-C2-031,Centro,Corretor 02,1,4.0
+3,IM-C2-032,Centro,Corretor 02,1,2.0
+3,IM-C2-033,Centro,Corretor 02,1,2.2
+3,IM-C2-034,Centro,Corretor 02,1,4.2
+3,IM-C2-035,Centro,Corretor 02,1,5.1
+3,IM-C2-036,Centro,Corretor 02,1,1.4
+3,IM-C3-031,Centro,Corretor 03,1,2.6
+3,IM-C3-032,Centro,Corretor 03,1,2.8
+3,IM-C3-033,Centro,Corretor 03,1,3.4
+3,IM-C3-034,Centro,Corretor 03,1,2.5
+3,IM-C3-035,Centro,Corretor 03,1,2.7
+3,IM-C3-036,Centro,Corretor 03,1,3.6
+3,IM-Z4-031,Zona Norte,Corretor 04,1,2.4
+3,IM-Z4-032,Zona Norte,Corretor 04,1,3.0
+3,IM-Z4-033,Zona Norte,Corretor 04,1,2.5
+3,IM-Z4-034,Zona Norte,Corretor 04,1,4.4
+3,IM-Z4-035,Zona Norte,Corretor 04,1,2.3
+3,IM-Z4-036,Zona Norte,Corretor 04,1,3.4
+3,IM-Z5-031,Zona Norte,Corretor 05,0,4.1
+3,IM-Z5-032,Zona Norte,Corretor 05,0,4.1
+3,IM-Z5-033,Zona Norte,Corretor 05,0,5.3
+3,IM-Z5-034,Zona Norte,Corretor 05,0,3.0
+3,IM-Z5-035,Zona Norte,Corretor 05,1,2.2
+3,IM-Z5-036,Zona Norte,Corretor 05,1,4.3
+3,IM-Z6-031,Zona Norte,Corretor 06,1,2.3
+3,IM-Z6-032,Zona Norte,Corretor 06,1,2.5
+3,IM-Z6-033,Zona Norte,Corretor 06,1,2.1
+3,IM-Z6-034,Zona Norte,Corretor 06,1,2.5
+3,IM-Z6-035,Zona Norte,Corretor 06,1,2.3
+3,IM-Z6-036,Zona Norte,Corretor 06,1,3.7
+3,IM-Z7-031,Zona Sul,Corretor 07,1,5.2
+3,IM-Z7-032,Zona Sul,Corretor 07,1,3.4
+3,IM-Z7-033,Zona Sul,Corretor 07,1,2.5
+3,IM-Z7-034,Zona Sul,Corretor 07,1,2.4
+3,IM-Z7-035,Zona Sul,Corretor 07,1,1.8
+3,IM-Z7-036,Zona Sul,Corretor 07,1,4.6
+3,IM-Z8-031,Zona Sul,Corretor 08,1,1.9
+3,IM-Z8-032,Zona Sul,Corretor 08,1,3.4
+3,IM-Z8-033,Zona Sul,Corretor 08,1,2.8
+3,IM-Z8-034,Zona Sul,Corretor 08,1,2.7
+3,IM-Z8-035,Zona Sul,Corretor 08,1,2.3
+3,IM-Z8-036,Zona Sul,Corretor 08,1,2.5
+3,IM-Z9-031,Zona Sul,Corretor 09,1,2.4
+3,IM-Z9-032,Zona Sul,Corretor 09,1,2.0
+3,IM-Z9-033,Zona Sul,Corretor 09,1,3.6
+3,IM-Z9-034,Zona Sul,Corretor 09,1,4.9
+3,IM-Z9-035,Zona Sul,Corretor 09,1,3.3
+3,IM-Z9-036,Zona Sul,Corretor 09,1,5.1
+4,IM-C1-041,Centro,Corretor 01,1,3.1
+4,IM-C1-042,Centro,Corretor 01,1,1.6
+4,IM-C1-043,Centro,Corretor 01,1,3.2
+4,IM-C1-044,Centro,Corretor 01,1,1.9
+4,IM-C1-045,Centro,Corretor 01,1,3.6
+4,IM-C1-046,Centro,Corretor 01,1,2.0
+4,IM-C2-041,Centro,Corretor 02,1,4.5
+4,IM-C2-042,Centro,Corretor 02,1,3.7
+4,IM-C2-043,Centro,Corretor 02,1,1.3
+4,IM-C2-044,Centro,Corretor 02,1,3.6
+4,IM-C2-045,Centro,Corretor 02,1,4.9
+4,IM-C2-046,Centro,Corretor 02,1,2.1
+4,IM-C3-041,Centro,Corretor 03,1,2.8
+4,IM-C3-042,Centro,Corretor 03,1,3.1
+4,IM-C3-043,Centro,Corretor 03,1,3.9
+4,IM-C3-044,Centro,Corretor 03,1,3.1
+4,IM-C3-045,Centro,Corretor 03,1,3.6
+4,IM-C3-046,Centro,Corretor 03,1,3.6
+4,IM-Z4-041,Zona Norte,Corretor 04,1,3.5
+4,IM-Z4-042,Zona Norte,Corretor 04,1,3.6
+4,IM-Z4-043,Zona Norte,Corretor 04,1,2.2
+4,IM-Z4-044,Zona Norte,Corretor 04,1,2.7
+4,IM-Z4-045,Zona Norte,Corretor 04,1,1.4
+4,IM-Z4-046,Zona Norte,Corretor 04,1,2.2
+4,IM-Z5-041,Zona Norte,Corretor 05,1,2.7
+4,IM-Z5-042,Zona Norte,Corretor 05,1,4.0
+4,IM-Z5-043,Zona Norte,Corretor 05,1,4.3
+4,IM-Z5-044,Zona Norte,Corretor 05,1,2.5
+4,IM-Z5-045,Zona Norte,Corretor 05,1,3.3
+4,IM-Z5-046,Zona Norte,Corretor 05,1,4.2
+4,IM-Z6-041,Zona Norte,Corretor 06,1,2.6
+4,IM-Z6-042,Zona Norte,Corretor 06,1,3.9
+4,IM-Z6-043,Zona Norte,Corretor 06,1,4.5
+4,IM-Z6-044,Zona Norte,Corretor 06,1,3.6
+4,IM-Z6-045,Zona Norte,Corretor 06,1,3.6
+4,IM-Z6-046,Zona Norte,Corretor 06,1,2.8
+4,IM-Z7-041,Zona Sul,Corretor 07,1,2.2
+4,IM-Z7-042,Zona Sul,Corretor 07,1,2.1
+4,IM-Z7-043,Zona Sul,Corretor 07,1,4.7
+4,IM-Z7-044,Zona Sul,Corretor 07,1,4.3
+4,IM-Z7-045,Zona Sul,Corretor 07,1,1.5
+4,IM-Z7-046,Zona Sul,Corretor 07,1,1.6
+4,IM-Z8-041,Zona Sul,Corretor 08,1,3.2
+4,IM-Z8-042,Zona Sul,Corretor 08,1,3.6
+4,IM-Z8-043,Zona Sul,Corretor 08,1,3.2
+4,IM-Z8-044,Zona Sul,Corretor 08,1,2.1
+4,IM-Z8-045,Zona Sul,Corretor 08,1,1.7
+4,IM-Z8-046,Zona Sul,Corretor 08,1,2.1
+4,IM-Z9-041,Zona Sul,Corretor 09,1,2.7
+4,IM-Z9-042,Zona Sul,Corretor 09,1,2.8
+4,IM-Z9-043,Zona Sul,Corretor 09,1,3.1
+4,IM-Z9-044,Zona Sul,Corretor 09,1,2.2
+4,IM-Z9-045,Zona Sul,Corretor 09,1,3.2
+4,IM-Z9-046,Zona Sul,Corretor 09,1,2.8
+5,IM-C1-051,Centro,Corretor 01,1,4.4
+5,IM-C1-052,Centro,Corretor 01,1,2.3
+5,IM-C1-053,Centro,Corretor 01,1,2.8
+5,IM-C1-054,Centro,Corretor 01,1,4.1
+5,IM-C1-055,Centro,Corretor 01,1,5.4
+5,IM-C1-056,Centro,Corretor 01,1,4.1
+5,IM-C2-051,Centro,Corretor 02,1,2.9
+5,IM-C2-052,Centro,Corretor 02,1,2.6
+5,IM-C2-053,Centro,Corretor 02,1,2.9
+5,IM-C2-054,Centro,Corretor 02,1,2.3
+5,IM-C2-055,Centro,Corretor 02,1,2.6
+5,IM-C2-056,Centro,Corretor 02,1,2.5
+5,IM-C3-051,Centro,Corretor 03,1,2.8
+5,IM-C3-052,Centro,Corretor 03,1,4.2
+5,IM-C3-053,Centro,Corretor 03,1,2.6
+5,IM-C3-054,Centro,Corretor 03,1,3.0
+5,IM-C3-055,Centro,Corretor 03,1,2.0
+5,IM-C3-056,Centro,Corretor 03,1,2.5
+5,IM-Z4-051,Zona Norte,Corretor 04,1,2.8
+5,IM-Z4-052,Zona Norte,Corretor 04,1,1.5
+5,IM-Z4-053,Zona Norte,Corretor 04,1,2.6
+5,IM-Z4-054,Zona Norte,Corretor 04,1,3.4
+5,IM-Z4-055,Zona Norte,Corretor 04,1,2.6
+5,IM-Z4-056,Zona Norte,Corretor 04,1,2.4
+5,IM-Z5-051,Zona Norte,Corretor 05,1,2.2
+5,IM-Z5-052,Zona Norte,Corretor 05,1,3.3
+5,IM-Z5-053,Zona Norte,Corretor 05,1,1.8
+5,IM-Z5-054,Zona Norte,Corretor 05,1,3.1
+5,IM-Z5-055,Zona Norte,Corretor 05,1,2.6
+5,IM-Z5-056,Zona Norte,Corretor 05,1,2.1
+5,IM-Z6-051,Zona Norte,Corretor 06,1,2.7
+5,IM-Z6-052,Zona Norte,Corretor 06,1,2.2
+5,IM-Z6-053,Zona Norte,Corretor 06,1,3.8
+5,IM-Z6-054,Zona Norte,Corretor 06,1,4.8
+5,IM-Z6-055,Zona Norte,Corretor 06,1,3.9
+5,IM-Z6-056,Zona Norte,Corretor 06,1,2.2
+5,IM-Z7-051,Zona Sul,Corretor 07,1,2.5
+5,IM-Z7-052,Zona Sul,Corretor 07,1,1.8
+5,IM-Z7-053,Zona Sul,Corretor 07,1,3.2
+5,IM-Z7-054,Zona Sul,Corretor 07,1,2.4
+5,IM-Z7-055,Zona Sul,Corretor 07,1,2.5
+5,IM-Z7-056,Zona Sul,Corretor 07,1,3.8
+5,IM-Z8-051,Zona Sul,Corretor 08,1,2.4
+5,IM-Z8-052,Zona Sul,Corretor 08,1,2.2
+5,IM-Z8-053,Zona Sul,Corretor 08,1,2.4
+5,IM-Z8-054,Zona Sul,Corretor 08,1,3.9
+5,IM-Z8-055,Zona Sul,Corretor 08,1,2.1
+5,IM-Z8-056,Zona Sul,Corretor 08,1,3.0
+5,IM-Z9-051,Zona Sul,Corretor 09,1,3.6
+5,IM-Z9-052,Zona Sul,Corretor 09,1,2.3
+5,IM-Z9-053,Zona Sul,Corretor 09,1,3.9
+5,IM-Z9-054,Zona Sul,Corretor 09,1,3.2
+5,IM-Z9-055,Zona Sul,Corretor 09,1,3.3
+5,IM-Z9-056,Zona Sul,Corretor 09,1,4.4
+6,IM-C1-061,Centro,Corretor 01,1,3.4
+6,IM-C1-062,Centro,Corretor 01,1,5.4
+6,IM-C1-063,Centro,Corretor 01,1,3.4
+6,IM-C1-064,Centro,Corretor 01,1,2.3
+6,IM-C1-065,Centro,Corretor 01,1,3.0
+6,IM-C1-066,Centro,Corretor 01,1,1.9
+6,IM-C2-061,Centro,Corretor 02,1,3.7
+6,IM-C2-062,Centro,Corretor 02,1,2.3
+6,IM-C2-063,Centro,Corretor 02,1,4.0
+6,IM-C2-064,Centro,Corretor 02,1,2.2
+6,IM-C2-065,Centro,Corretor 02,1,3.3
+6,IM-C2-066,Centro,Corretor 02,1,2.2
+6,IM-C3-061,Centro,Corretor 03,1,1.8
+6,IM-C3-062,Centro,Corretor 03,1,1.9
+6,IM-C3-063,Centro,Corretor 03,1,3.0
+6,IM-C3-064,Centro,Corretor 03,1,1.7
+6,IM-C3-065,Centro,Corretor 03,1,3.9
+6,IM-C3-066,Centro,Corretor 03,1,2.2
+6,IM-Z4-061,Zona Norte,Corretor 04,1,3.2
+6,IM-Z4-062,Zona Norte,Corretor 04,1,2.4
+6,IM-Z4-063,Zona Norte,Corretor 04,1,2.9
+6,IM-Z4-064,Zona Norte,Corretor 04,1,3.8
+6,IM-Z4-065,Zona Norte,Corretor 04,1,2.6
+6,IM-Z4-066,Zona Norte,Corretor 04,1,3.6
+6,IM-Z5-061,Zona Norte,Corretor 05,1,4.9
+6,IM-Z5-062,Zona Norte,Corretor 05,1,4.4
+6,IM-Z5-063,Zona Norte,Corretor 05,1,5.8
+6,IM-Z5-064,Zona Norte,Corretor 05,1,3.3
+6,IM-Z5-065,Zona Norte,Corretor 05,1,4.2
+6,IM-Z5-066,Zona Norte,Corretor 05,1,2.0
+6,IM-Z6-061,Zona Norte,Corretor 06,1,3.1
+6,IM-Z6-062,Zona Norte,Corretor 06,1,3.4
+6,IM-Z6-063,Zona Norte,Corretor 06,1,2.0
+6,IM-Z6-064,Zona Norte,Corretor 06,1,2.6
+6,IM-Z6-065,Zona Norte,Corretor 06,1,2.2
+6,IM-Z6-066,Zona Norte,Corretor 06,1,6.1
+6,IM-Z7-061,Zona Sul,Corretor 07,1,2.7
+6,IM-Z7-062,Zona Sul,Corretor 07,1,2.8
+6,IM-Z7-063,Zona Sul,Corretor 07,1,4.0
+6,IM-Z7-064,Zona Sul,Corretor 07,1,2.7
+6,IM-Z7-065,Zona Sul,Corretor 07,1,4.2
+6,IM-Z7-066,Zona Sul,Corretor 07,1,2.8
+6,IM-Z8-061,Zona Sul,Corretor 08,1,3.4
+6,IM-Z8-062,Zona Sul,Corretor 08,1,2.3
+6,IM-Z8-063,Zona Sul,Corretor 08,1,2.5
+6,IM-Z8-064,Zona Sul,Corretor 08,1,1.3
+6,IM-Z8-065,Zona Sul,Corretor 08,1,3.9
+6,IM-Z8-066,Zona Sul,Corretor 08,1,2.7
+6,IM-Z9-061,Zona Sul,Corretor 09,1,3.6
+6,IM-Z9-062,Zona Sul,Corretor 09,1,3.1
+6,IM-Z9-063,Zona Sul,Corretor 09,1,2.3
+6,IM-Z9-064,Zona Sul,Corretor 09,1,3.2
+6,IM-Z9-065,Zona Sul,Corretor 09,1,2.3
+6,IM-Z9-066,Zona Sul,Corretor 09,1,2.6
+7,IM-C1-071,Centro,Corretor 01,1,3.1
+7,IM-C1-072,Centro,Corretor 01,1,4.3
+7,IM-C1-073,Centro,Corretor 01,1,4.6
+7,IM-C1-074,Centro,Corretor 01,1,4.0
+7,IM-C1-075,Centro,Corretor 01,1,2.9
+7,IM-C1-076,Centro,Corretor 01,1,2.6
+7,IM-C2-071,Centro,Corretor 02,1,3.2
+7,IM-C2-072,Centro,Corretor 02,1,2.2
+7,IM-C2-073,Centro,Corretor 02,1,1.4
+7,IM-C2-074,Centro,Corretor 02,1,3.6
+7,IM-C2-075,Centro,Corretor 02,1,4.0
+7,IM-C2-076,Centro,Corretor 02,1,2.9
+7,IM-C3-071,Centro,Corretor 03,1,7.1
+7,IM-C3-072,Centro,Corretor 03,1,2.2
+7,IM-C3-073,Centro,Corretor 03,1,4.5
+7,IM-C3-074,Centro,Corretor 03,1,2.1
+7,IM-C3-075,Centro,Corretor 03,1,3.4
+7,IM-C3-076,Centro,Corretor 03,1,1.8
+7,IM-Z4-071,Zona Norte,Corretor 04,1,2.9
+7,IM-Z4-072,Zona Norte,Corretor 04,1,2.6
+7,IM-Z4-073,Zona Norte,Corretor 04,1,3.4
+7,IM-Z4-074,Zona Norte,Corretor 04,1,2.3
+7,IM-Z4-075,Zona Norte,Corretor 04,1,2.5
+7,IM-Z4-076,Zona Norte,Corretor 04,1,3.6
+7,IM-Z5-071,Zona Norte,Corretor 05,1,2.0
+7,IM-Z5-072,Zona Norte,Corretor 05,1,4.1
+7,IM-Z5-073,Zona Norte,Corretor 05,1,2.3
+7,IM-Z5-074,Zona Norte,Corretor 05,1,2.6
+7,IM-Z5-075,Zona Norte,Corretor 05,1,4.3
+7,IM-Z5-076,Zona Norte,Corretor 05,1,2.1
+7,IM-Z6-071,Zona Norte,Corretor 06,1,1.7
+7,IM-Z6-072,Zona Norte,Corretor 06,1,3.8
+7,IM-Z6-073,Zona Norte,Corretor 06,1,2.0
+7,IM-Z6-074,Zona Norte,Corretor 06,1,2.2
+7,IM-Z6-075,Zona Norte,Corretor 06,1,4.2
+7,IM-Z6-076,Zona Norte,Corretor 06,1,2.7
+7,IM-Z7-071,Zona Sul,Corretor 07,1,6.1
+7,IM-Z7-072,Zona Sul,Corretor 07,1,3.0
+7,IM-Z7-073,Zona Sul,Corretor 07,1,3.7
+7,IM-Z7-074,Zona Sul,Corretor 07,1,3.7
+7,IM-Z7-075,Zona Sul,Corretor 07,1,2.0
+7,IM-Z7-076,Zona Sul,Corretor 07,1,3.5
+7,IM-Z8-071,Zona Sul,Corretor 08,1,2.8
+7,IM-Z8-072,Zona Sul,Corretor 08,1,3.8
+7,IM-Z8-073,Zona Sul,Corretor 08,1,2.8
+7,IM-Z8-074,Zona Sul,Corretor 08,1,1.7
+7,IM-Z8-075,Zona Sul,Corretor 08,1,4.0
+7,IM-Z8-076,Zona Sul,Corretor 08,1,2.9
+7,IM-Z9-071,Zona Sul,Corretor 09,1,4.2
+7,IM-Z9-072,Zona Sul,Corretor 09,1,1.8
+7,IM-Z9-073,Zona Sul,Corretor 09,1,2.1
+7,IM-Z9-074,Zona Sul,Corretor 09,1,2.4
+7,IM-Z9-075,Zona Sul,Corretor 09,1,1.5
+7,IM-Z9-076,Zona Sul,Corretor 09,1,3.2
+8,IM-C1-081,Centro,Corretor 01,1,3.8
+8,IM-C1-082,Centro,Corretor 01,1,3.7
+8,IM-C1-083,Centro,Corretor 01,1,2.3
+8,IM-C1-084,Centro,Corretor 01,1,3.5
+8,IM-C1-085,Centro,Corretor 01,1,3.6
+8,IM-C1-086,Centro,Corretor 01,1,2.6
+8,IM-C2-081,Centro,Corretor 02,1,2.1
+8,IM-C2-082,Centro,Corretor 02,1,2.8
+8,IM-C2-083,Centro,Corretor 02,1,5.0
+8,IM-C2-084,Centro,Corretor 02,1,3.0
+8,IM-C2-085,Centro,Corretor 02,1,3.8
+8,IM-C2-086,Centro,Corretor 02,1,1.9
+8,IM-C3-081,Centro,Corretor 03,1,2.3
+8,IM-C3-082,Centro,Corretor 03,1,2.0
+8,IM-C3-083,Centro,Corretor 03,1,3.3
+8,IM-C3-084,Centro,Corretor 03,1,4.0
+8,IM-C3-085,Centro,Corretor 03,1,2.5
+8,IM-C3-086,Centro,Corretor 03,1,4.2
+8,IM-Z4-081,Zona Norte,Corretor 04,1,2.6
+8,IM-Z4-082,Zona Norte,Corretor 04,1,1.9
+8,IM-Z4-083,Zona Norte,Corretor 04,1,4.1
+8,IM-Z4-084,Zona Norte,Corretor 04,1,2.5
+8,IM-Z4-085,Zona Norte,Corretor 04,1,2.4
+8,IM-Z4-086,Zona Norte,Corretor 04,1,2.8
+8,IM-Z5-081,Zona Norte,Corretor 05,1,2.9
+8,IM-Z5-082,Zona Norte,Corretor 05,1,2.9
+8,IM-Z5-083,Zona Norte,Corretor 05,1,2.9
+8,IM-Z5-084,Zona Norte,Corretor 05,1,3.3
+8,IM-Z5-085,Zona Norte,Corretor 05,1,3.2
+8,IM-Z5-086,Zona Norte,Corretor 05,1,4.4
+8,IM-Z6-081,Zona Norte,Corretor 06,1,2.2
+8,IM-Z6-082,Zona Norte,Corretor 06,1,3.3
+8,IM-Z6-083,Zona Norte,Corretor 06,1,3.9
+8,IM-Z6-084,Zona Norte,Corretor 06,1,3.3
+8,IM-Z6-085,Zona Norte,Corretor 06,1,3.2
+8,IM-Z6-086,Zona Norte,Corretor 06,1,4.9
+8,IM-Z7-081,Zona Sul,Corretor 07,1,3.0
+8,IM-Z7-082,Zona Sul,Corretor 07,1,2.2
+8,IM-Z7-083,Zona Sul,Corretor 07,1,2.6
+8,IM-Z7-084,Zona Sul,Corretor 07,1,2.5
+8,IM-Z7-085,Zona Sul,Corretor 07,1,2.6
+8,IM-Z7-086,Zona Sul,Corretor 07,1,2.7
+8,IM-Z8-081,Zona Sul,Corretor 08,1,4.5
+8,IM-Z8-082,Zona Sul,Corretor 08,1,3.7
+8,IM-Z8-083,Zona Sul,Corretor 08,1,3.5
+8,IM-Z8-084,Zona Sul,Corretor 08,1,4.8
+8,IM-Z8-085,Zona Sul,Corretor 08,1,3.1
+8,IM-Z8-086,Zona Sul,Corretor 08,1,2.9
+8,IM-Z9-081,Zona Sul,Corretor 09,1,3.9
+8,IM-Z9-082,Zona Sul,Corretor 09,1,2.7
+8,IM-Z9-083,Zona Sul,Corretor 09,1,2.0
+8,IM-Z9-084,Zona Sul,Corretor 09,1,3.9
+8,IM-Z9-085,Zona Sul,Corretor 09,1,2.9
+8,IM-Z9-086,Zona Sul,Corretor 09,1,2.5
+9,IM-C1-091,Centro,Corretor 01,1,4.2
+9,IM-C1-092,Centro,Corretor 01,1,2.9
+9,IM-C1-093,Centro,Corretor 01,1,5.1
+9,IM-C1-094,Centro,Corretor 01,1,3.3
+9,IM-C1-095,Centro,Corretor 01,1,3.7
+9,IM-C1-096,Centro,Corretor 01,1,3.8
+9,IM-C2-091,Centro,Corretor 02,1,1.9
+9,IM-C2-092,Centro,Corretor 02,1,2.8
+9,IM-C2-093,Centro,Corretor 02,1,2.6
+9,IM-C2-094,Centro,Corretor 02,1,2.6
+9,IM-C2-095,Centro,Corretor 02,1,4.5
+9,IM-C2-096,Centro,Corretor 02,1,3.7
+9,IM-C3-091,Centro,Corretor 03,1,3.9
+9,IM-C3-092,Centro,Corretor 03,1,3.8
+9,IM-C3-093,Centro,Corretor 03,1,2.5
+9,IM-C3-094,Centro,Corretor 03,1,4.4
+9,IM-C3-095,Centro,Corretor 03,1,4.5
+9,IM-C3-096,Centro,Corretor 03,1,3.5
+9,IM-Z4-091,Zona Norte,Corretor 04,1,3.6
+9,IM-Z4-092,Zona Norte,Corretor 04,1,3.0
+9,IM-Z4-093,Zona Norte,Corretor 04,1,1.9
+9,IM-Z4-094,Zona Norte,Corretor 04,1,3.7
+9,IM-Z4-095,Zona Norte,Corretor 04,1,4.2
+9,IM-Z4-096,Zona Norte,Corretor 04,1,2.3
+9,IM-Z5-091,Zona Norte,Corretor 05,1,3.7
+9,IM-Z5-092,Zona Norte,Corretor 05,1,4.3
+9,IM-Z5-093,Zona Norte,Corretor 05,1,2.6
+9,IM-Z5-094,Zona Norte,Corretor 05,1,1.5
+9,IM-Z5-095,Zona Norte,Corretor 05,1,1.3
+9,IM-Z5-096,Zona Norte,Corretor 05,1,2.1
+9,IM-Z6-091,Zona Norte,Corretor 06,1,4.9
+9,IM-Z6-092,Zona Norte,Corretor 06,1,4.1
+9,IM-Z6-093,Zona Norte,Corretor 06,1,2.3
+9,IM-Z6-094,Zona Norte,Corretor 06,1,4.0
+9,IM-Z6-095,Zona Norte,Corretor 06,1,2.7
+9,IM-Z6-096,Zona Norte,Corretor 06,1,3.8
+9,IM-Z7-091,Zona Sul,Corretor 07,1,3.2
+9,IM-Z7-092,Zona Sul,Corretor 07,1,4.4
+9,IM-Z7-093,Zona Sul,Corretor 07,1,2.3
+9,IM-Z7-094,Zona Sul,Corretor 07,1,2.6
+9,IM-Z7-095,Zona Sul,Corretor 07,1,2.4
+9,IM-Z7-096,Zona Sul,Corretor 07,1,3.7
+9,IM-Z8-091,Zona Sul,Corretor 08,1,2.3
+9,IM-Z8-092,Zona Sul,Corretor 08,1,4.2
+9,IM-Z8-093,Zona Sul,Corretor 08,1,4.7
+9,IM-Z8-094,Zona Sul,Corretor 08,1,3.4
+9,IM-Z8-095,Zona Sul,Corretor 08,1,1.7
+9,IM-Z8-096,Zona Sul,Corretor 08,1,3.9
+9,IM-Z9-091,Zona Sul,Corretor 09,1,3.4
+9,IM-Z9-092,Zona Sul,Corretor 09,1,4.9
+9,IM-Z9-093,Zona Sul,Corretor 09,1,4.3
+9,IM-Z9-094,Zona Sul,Corretor 09,1,4.2
+9,IM-Z9-095,Zona Sul,Corretor 09,1,3.0
+9,IM-Z9-096,Zona Sul,Corretor 09,1,2.0
+10,IM-C1-101,Centro,Corretor 01,1,2.5
+10,IM-C1-102,Centro,Corretor 01,1,4.0
+10,IM-C1-103,Centro,Corretor 01,1,2.1
+10,IM-C1-104,Centro,Corretor 01,1,3.0
+10,IM-C1-105,Centro,Corretor 01,1,1.4
+10,IM-C1-106,Centro,Corretor 01,1,1.7
+10,IM-C2-101,Centro,Corretor 02,1,2.3
+10,IM-C2-102,Centro,Corretor 02,1,2.1
+10,IM-C2-103,Centro,Corretor 02,1,3.3
+10,IM-C2-104,Centro,Corretor 02,1,3.1
+10,IM-C2-105,Centro,Corretor 02,1,2.6
+10,IM-C2-106,Centro,Corretor 02,1,7.1
+10,IM-C3-101,Centro,Corretor 03,1,3.2
+10,IM-C3-102,Centro,Corretor 03,1,1.9
+10,IM-C3-103,Centro,Corretor 03,1,2.7
+10,IM-C3-104,Centro,Corretor 03,1,2.5
+10,IM-C3-105,Centro,Corretor 03,1,3.5
+10,IM-C3-106,Centro,Corretor 03,1,1.4
+10,IM-Z4-101,Zona Norte,Corretor 04,1,4.2
+10,IM-Z4-102,Zona Norte,Corretor 04,1,2.6
+10,IM-Z4-103,Zona Norte,Corretor 04,1,3.0
+10,IM-Z4-104,Zona Norte,Corretor 04,1,2.6
+10,IM-Z4-105,Zona Norte,Corretor 04,1,3.0
+10,IM-Z4-106,Zona Norte,Corretor 04,1,2.5
+10,IM-Z5-101,Zona Norte,Corretor 05,1,2.7
+10,IM-Z5-102,Zona Norte,Corretor 05,1,3.5
+10,IM-Z5-103,Zona Norte,Corretor 05,1,3.0
+10,IM-Z5-104,Zona Norte,Corretor 05,1,3.6
+10,IM-Z5-105,Zona Norte,Corretor 05,1,4.1
+10,IM-Z5-106,Zona Norte,Corretor 05,1,2.9
+10,IM-Z6-101,Zona Norte,Corretor 06,1,3.2
+10,IM-Z6-102,Zona Norte,Corretor 06,1,2.1
+10,IM-Z6-103,Zona Norte,Corretor 06,1,2.4
+10,IM-Z6-104,Zona Norte,Corretor 06,1,3.7
+10,IM-Z6-105,Zona Norte,Corretor 06,1,2.2
+10,IM-Z6-106,Zona Norte,Corretor 06,1,2.4
+10,IM-Z7-101,Zona Sul,Corretor 07,1,2.8
+10,IM-Z7-102,Zona Sul,Corretor 07,1,2.8
+10,IM-Z7-103,Zona Sul,Corretor 07,1,3.4
+10,IM-Z7-104,Zona Sul,Corretor 07,1,2.1
+10,IM-Z7-105,Zona Sul,Corretor 07,1,1.7
+10,IM-Z7-106,Zona Sul,Corretor 07,1,2.9
+10,IM-Z8-101,Zona Sul,Corretor 08,1,3.1
+10,IM-Z8-102,Zona Sul,Corretor 08,1,4.6
+10,IM-Z8-103,Zona Sul,Corretor 08,1,2.5
+10,IM-Z8-104,Zona Sul,Corretor 08,1,3.1
+10,IM-Z8-105,Zona Sul,Corretor 08,1,3.8
+10,IM-Z8-106,Zona Sul,Corretor 08,1,3.0
+10,IM-Z9-101,Zona Sul,Corretor 09,1,1.3
+10,IM-Z9-102,Zona Sul,Corretor 09,1,4.8
+10,IM-Z9-103,Zona Sul,Corretor 09,1,3.4
+10,IM-Z9-104,Zona Sul,Corretor 09,1,2.9
+10,IM-Z9-105,Zona Sul,Corretor 09,1,2.7
+10,IM-Z9-106,Zona Sul,Corretor 09,1,2.4
+11,IM-C1-111,Centro,Corretor 01,1,2.8
+11,IM-C1-112,Centro,Corretor 01,1,2.6
+11,IM-C1-113,Centro,Corretor 01,1,5.0
+11,IM-C1-114,Centro,Corretor 01,1,3.8
+11,IM-C1-115,Centro,Corretor 01,1,3.5
+11,IM-C1-116,Centro,Corretor 01,1,4.8
+11,IM-C2-111,Centro,Corretor 02,1,3.1
+11,IM-C2-112,Centro,Corretor 02,1,5.1
+11,IM-C2-113,Centro,Corretor 02,1,4.4
+11,IM-C2-114,Centro,Corretor 02,1,3.7
+11,IM-C2-115,Centro,Corretor 02,1,2.6
+11,IM-C2-116,Centro,Corretor 02,1,3.5
+11,IM-C3-111,Centro,Corretor 03,1,2.9
+11,IM-C3-112,Centro,Corretor 03,1,4.3
+11,IM-C3-113,Centro,Corretor 03,1,3.4
+11,IM-C3-114,Centro,Corretor 03,1,2.0
+11,IM-C3-115,Centro,Corretor 03,1,3.7
+11,IM-C3-116,Centro,Corretor 03,1,1.8
+11,IM-Z4-111,Zona Norte,Corretor 04,1,2.6
+11,IM-Z4-112,Zona Norte,Corretor 04,1,2.5
+11,IM-Z4-113,Zona Norte,Corretor 04,1,2.1
+11,IM-Z4-114,Zona Norte,Corretor 04,1,2.4
+11,IM-Z4-115,Zona Norte,Corretor 04,1,3.9
+11,IM-Z4-116,Zona Norte,Corretor 04,1,3.8
+11,IM-Z5-111,Zona Norte,Corretor 05,1,2.7
+11,IM-Z5-112,Zona Norte,Corretor 05,1,2.2
+11,IM-Z5-113,Zona Norte,Corretor 05,1,3.7
+11,IM-Z5-114,Zona Norte,Corretor 05,1,2.3
+11,IM-Z5-115,Zona Norte,Corretor 05,1,3.3
+11,IM-Z5-116,Zona Norte,Corretor 05,1,2.5
+11,IM-Z6-111,Zona Norte,Corretor 06,1,3.3
+11,IM-Z6-112,Zona Norte,Corretor 06,1,3.3
+11,IM-Z6-113,Zona Norte,Corretor 06,1,1.9
+11,IM-Z6-114,Zona Norte,Corretor 06,1,1.9
+11,IM-Z6-115,Zona Norte,Corretor 06,1,2.1
+11,IM-Z6-116,Zona Norte,Corretor 06,1,1.7
+11,IM-Z7-111,Zona Sul,Corretor 07,1,2.7
+11,IM-Z7-112,Zona Sul,Corretor 07,1,4.1
+11,IM-Z7-113,Zona Sul,Corretor 07,1,3.2
+11,IM-Z7-114,Zona Sul,Corretor 07,1,3.8
+11,IM-Z7-115,Zona Sul,Corretor 07,1,3.3
+11,IM-Z7-116,Zona Sul,Corretor 07,1,2.4
+11,IM-Z8-111,Zona Sul,Corretor 08,1,2.2
+11,IM-Z8-112,Zona Sul,Corretor 08,1,2.8
+11,IM-Z8-113,Zona Sul,Corretor 08,1,2.5
+11,IM-Z8-114,Zona Sul,Corretor 08,1,3.7
+11,IM-Z8-115,Zona Sul,Corretor 08,1,2.7
+11,IM-Z8-116,Zona Sul,Corretor 08,1,1.7
+11,IM-Z9-111,Zona Sul,Corretor 09,1,2.1
+11,IM-Z9-112,Zona Sul,Corretor 09,1,2.3
+11,IM-Z9-113,Zona Sul,Corretor 09,1,5.3
+11,IM-Z9-114,Zona Sul,Corretor 09,1,3.4
+11,IM-Z9-115,Zona Sul,Corretor 09,1,2.8
+11,IM-Z9-116,Zona Sul,Corretor 09,1,2.6
+12,IM-C1-121,Centro,Corretor 01,1,3.4
+12,IM-C1-122,Centro,Corretor 01,1,2.5
+12,IM-C1-123,Centro,Corretor 01,1,2.2
+12,IM-C1-124,Centro,Corretor 01,1,1.7
+12,IM-C1-125,Centro,Corretor 01,1,3.2
+12,IM-C1-126,Centro,Corretor 01,1,2.2
+12,IM-C2-121,Centro,Corretor 02,1,2.6
+12,IM-C2-122,Centro,Corretor 02,1,3.5
+12,IM-C2-123,Centro,Corretor 02,1,2.8
+12,IM-C2-124,Centro,Corretor 02,1,2.2
+12,IM-C2-125,Centro,Corretor 02,1,3.6
+12,IM-C2-126,Centro,Corretor 02,1,8.7
+12,IM-C3-121,Centro,Corretor 03,1,2.3
+12,IM-C3-122,Centro,Corretor 03,1,2.1
+12,IM-C3-123,Centro,Corretor 03,1,2.4
+12,IM-C3-124,Centro,Corretor 03,1,1.7
+12,IM-C3-125,Centro,Corretor 03,1,2.5
+12,IM-C3-126,Centro,Corretor 03,1,2.1
+12,IM-Z4-121,Zona Norte,Corretor 04,1,2.6
+12,IM-Z4-122,Zona Norte,Corretor 04,1,2.3
+12,IM-Z4-123,Zona Norte,Corretor 04,1,7.0
+12,IM-Z4-124,Zona Norte,Corretor 04,1,3.1
+12,IM-Z4-125,Zona Norte,Corretor 04,1,2.8
+12,IM-Z4-126,Zona Norte,Corretor 04,1,2.4
+12,IM-Z5-121,Zona Norte,Corretor 05,1,2.8
+12,IM-Z5-122,Zona Norte,Corretor 05,1,1.6
+12,IM-Z5-123,Zona Norte,Corretor 05,1,2.3
+12,IM-Z5-124,Zona Norte,Corretor 05,1,1.6
+12,IM-Z5-125,Zona Norte,Corretor 05,1,3.5
+12,IM-Z5-126,Zona Norte,Corretor 05,1,2.8
+12,IM-Z6-121,Zona Norte,Corretor 06,1,3.6
+12,IM-Z6-122,Zona Norte,Corretor 06,1,2.1
+12,IM-Z6-123,Zona Norte,Corretor 06,1,2.3
+12,IM-Z6-124,Zona Norte,Corretor 06,1,3.5
+12,IM-Z6-125,Zona Norte,Corretor 06,1,2.1
+12,IM-Z6-126,Zona Norte,Corretor 06,1,3.7
+12,IM-Z7-121,Zona Sul,Corretor 07,1,3.5
+12,IM-Z7-122,Zona Sul,Corretor 07,1,1.8
+12,IM-Z7-123,Zona Sul,Corretor 07,1,2.5
+12,IM-Z7-124,Zona Sul,Corretor 07,1,2.9
+12,IM-Z7-125,Zona Sul,Corretor 07,1,5.7
+12,IM-Z7-126,Zona Sul,Corretor 07,1,4.1
+12,IM-Z8-121,Zona Sul,Corretor 08,1,3.6
+12,IM-Z8-122,Zona Sul,Corretor 08,1,5.1
+12,IM-Z8-123,Zona Sul,Corretor 08,1,3.1
+12,IM-Z8-124,Zona Sul,Corretor 08,1,1.6
+12,IM-Z8-125,Zona Sul,Corretor 08,1,4.1
+12,IM-Z8-126,Zona Sul,Corretor 08,1,4.1
+12,IM-Z9-121,Zona Sul,Corretor 09,1,3.7
+12,IM-Z9-122,Zona Sul,Corretor 09,1,3.4
+12,IM-Z9-123,Zona Sul,Corretor 09,1,2.2
+12,IM-Z9-124,Zona Sul,Corretor 09,1,3.2
+12,IM-Z9-125,Zona Sul,Corretor 09,1,2.2
+12,IM-Z9-126,Zona Sul,Corretor 09,1,2.9

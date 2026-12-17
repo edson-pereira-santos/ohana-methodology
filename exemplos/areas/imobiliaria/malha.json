@@ -1,0 +1,208 @@
+{
+  "titulo": "Imobiliária",
+  "descricao": "Uma imobiliária de locação com 3 unidades, 9 corretores e 300 imóveis administrados. A malha junta o lado comercial (anúncios, visitas, propostas) e o lado da administração (vacância, inadimplência, manutenção, satisfação do proprietário), e se abre por unidade e, no comercial, por corretor.",
+  "periodos": [
+    "jan",
+    "fev",
+    "mar",
+    "abr",
+    "mai",
+    "jun",
+    "jul",
+    "ago",
+    "set",
+    "out",
+    "nov",
+    "dez"
+  ],
+  "coluna_periodo": "mes",
+  "tabelas": {
+    "anuncios": {
+      "id": "imovel",
+      "descricao": "Uma linha por imóvel captado e anunciado: unidade, corretor, se a ficha saiu completa (fotos, planta, descrição) e quantos dias levou para publicar."
+    },
+    "visitas": {
+      "id": "visita",
+      "descricao": "Uma linha por visita: unidade, corretor e se virou proposta."
+    },
+    "carteira": {
+      "id": "imovel",
+      "descricao": "Uma linha por imóvel administrado por mês: se ficou vago e se o aluguel atrasou mais de 30 dias."
+    },
+    "manutencoes": {
+      "id": "ordem",
+      "descricao": "Uma linha por ordem de manutenção: se foi resolvida no prazo e em quantos dias."
+    },
+    "pesquisas": {
+      "id": "resposta",
+      "descricao": "Uma linha por resposta da pesquisa mensal com proprietários."
+    }
+  },
+  "arvore": {
+    "nome": "Desempenho da imobiliária",
+    "filhos": [
+      {
+        "nome": "Comercial",
+        "filhos": [
+          {
+            "nome": "Captação",
+            "filhos": [
+              "ficha_completa",
+              "tempo_publicacao"
+            ]
+          },
+          {
+            "nome": "Negócios",
+            "filhos": [
+              "conversao_visitas",
+              "vacancia"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Administração",
+        "filhos": [
+          {
+            "nome": "Carteira",
+            "filhos": [
+              "inadimplencia",
+              "manutencao"
+            ]
+          },
+          {
+            "nome": "Relacionamento",
+            "filhos": [
+              "satisfacao_proprietario",
+              "manutencao_resposta"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "indicadores": {
+    "ficha_completa": {
+      "nome": "Anúncio completo",
+      "tipo": "situacional",
+      "vo": 1,
+      "vp": 0,
+      "unidade": "todos os anúncios do mês com ficha completa?",
+      "tabela": "anuncios",
+      "calculo": "todos",
+      "campo": "ficha_completa",
+      "abrir_por": [
+        "unidade",
+        "corretor"
+      ]
+    },
+    "tempo_publicacao": {
+      "nome": "Tempo até publicar",
+      "tipo": "numerico",
+      "vo": 2,
+      "vp": 7,
+      "unidade": "dias da captação ao anúncio",
+      "tabela": "anuncios",
+      "calculo": "media",
+      "campo": "dias_para_publicar",
+      "abrir_por": [
+        "unidade",
+        "corretor"
+      ]
+    },
+    "conversao_visitas": {
+      "nome": "Visitas que viram proposta",
+      "tipo": "percentual",
+      "vo": 20,
+      "vp": 5,
+      "unidade": "% das visitas",
+      "tabela": "visitas",
+      "calculo": "percentual",
+      "campo": "virou_proposta",
+      "abrir_por": [
+        "unidade",
+        "corretor"
+      ]
+    },
+    "vacancia": {
+      "nome": "Vacância",
+      "tipo": "percentual",
+      "vo": 3,
+      "vp": 15,
+      "unidade": "% da carteira vaga",
+      "tabela": "carteira",
+      "calculo": "percentual",
+      "campo": "vago",
+      "abrir_por": [
+        "unidade"
+      ]
+    },
+    "inadimplencia": {
+      "nome": "Inadimplência",
+      "tipo": "percentual",
+      "vo": 2,
+      "vp": 10,
+      "unidade": "% da carteira com atraso > 30 dias",
+      "tabela": "carteira",
+      "calculo": "percentual",
+      "campo": "aluguel_atrasado",
+      "abrir_por": [
+        "unidade"
+      ]
+    },
+    "manutencao": {
+      "nome": "Manutenção no prazo",
+      "tipo": "percentual",
+      "vo": 95,
+      "vp": 70,
+      "unidade": "% das ordens",
+      "tabela": "manutencoes",
+      "calculo": "percentual",
+      "campo": "no_prazo",
+      "abrir_por": [
+        "unidade"
+      ]
+    },
+    "satisfacao_proprietario": {
+      "nome": "Satisfação do proprietário",
+      "tipo": "percentual",
+      "vo": 90,
+      "vp": 65,
+      "unidade": "% de satisfeitos",
+      "tabela": "pesquisas",
+      "calculo": "percentual",
+      "campo": "satisfeito",
+      "abrir_por": [
+        "unidade"
+      ]
+    },
+    "manutencao_resposta": {
+      "nome": "Tempo de manutenção",
+      "tipo": "numerico",
+      "vo": 3,
+      "vp": 10,
+      "unidade": "dias para resolver",
+      "tabela": "manutencoes",
+      "calculo": "media",
+      "campo": "dias_para_resolver",
+      "abrir_por": [
+        "unidade"
+      ]
+    }
+  },
+  "analisar": [
+    {
+      "periodo": "mar",
+      "titulo": "anúncios sem foto",
+      "espera_chegar_em": "Corretor 05",
+      "texto": "O Corretor 05, da Zona Norte, publica 4 dos 6 imóveis novos do mês sem fotos e com a ficha incompleta. As visitas a esses imóveis já viram menos propostas. É 1 corretor entre 9."
+    },
+    {
+      "periodo": "abr",
+      "titulo": "a vacância da Zona Norte",
+      "espera_chegar_em": "Zona Norte",
+      "texto": "Os anúncios fracos trazem visitas que não viram proposta, e os imóveis da Zona Norte ficam vagos por mais tempo. Os proprietários da unidade reclamam."
+    }
+  ],
+  "leitura": "Em março o problema é um sim/não de um corretor, 1 em 9, e a queda no topo cabe na variação normal do ano. A malha leva até ele, e a tabela de anúncios mostra quais imóveis saíram sem ficha completa: a correção custa uma tarde de fotos.\n\nEm abril o efeito aparece onde a gestão costuma olhar, vacância e satisfação do proprietário, e já é da unidade inteira. O caminho de março diz por onde começar."
+}

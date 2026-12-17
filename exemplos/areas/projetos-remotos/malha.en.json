@@ -1,0 +1,96 @@
+{
+  "titulo": "Remote project management",
+  "descricao": "A portfolio of 4 projects run by 12 people working remotely, in different time zones. The tree brings together delivery (milestones on time, delay, acceptance, bugs) and remote collaboration (daily async update, response time to blockers, well-being, meeting hours), and breaks down by project and, where the data belongs to a person, by person.",
+  "tabelas": {
+    "bloqueios": {
+      "descricao": "One row per logged blocker: project, who had to resolve it and how many hours it took to answer."
+    },
+    "atualizacoes": {
+      "descricao": "One row per person per project per month: did they write the async update on every working day?"
+    },
+    "marcos": {
+      "descricao": "One row per schedule milestone: whether it was on time and how many days late."
+    },
+    "entregas": {
+      "descricao": "One row per deliverable: whether it was accepted at first review and how many bugs showed up in acceptance testing."
+    },
+    "pulso": {
+      "descricao": "One row per person per project per month: quick well-being survey and meeting hours per week."
+    }
+  },
+  "grupos": {
+    "Saúde da carteira remota": "Remote portfolio health",
+    "Entrega": "Delivery",
+    "Prazo": "Schedule",
+    "Qualidade": "Quality",
+    "Colaboração": "Collaboration",
+    "Comunicação": "Communication",
+    "Pessoas": "People"
+  },
+  "indicadores": {
+    "marcos_prazo": {
+      "nome": "Milestones on time",
+      "unidade": "% of milestones"
+    },
+    "atraso": {
+      "nome": "Milestone delay",
+      "unidade": "days per milestone"
+    },
+    "aceite": {
+      "nome": "Accepted at first review",
+      "unidade": "% of deliverables"
+    },
+    "bugs": {
+      "nome": "Bugs in acceptance testing",
+      "unidade": "bugs per deliverable"
+    },
+    "atualizacao": {
+      "nome": "Async update",
+      "unidade": "updated every day?"
+    },
+    "resposta_bloqueio": {
+      "nome": "Blocker response",
+      "unidade": "hours to answer"
+    },
+    "bem_estar": {
+      "nome": "Well-being",
+      "unidade": "% of positive answers"
+    },
+    "reunioes": {
+      "nome": "Meeting hours",
+      "unidade": "hours per person per week"
+    }
+  },
+  "rotulos": {
+    "projeto": "project",
+    "pessoa": "person",
+    "resolvido_por": "person"
+  },
+  "colunas": {
+    "mes": "month",
+    "bloqueio": "blocker",
+    "projeto": "project",
+    "resolvido_por": "resolver",
+    "horas_para_resposta": "hours_to_answer",
+    "marco": "milestone",
+    "no_prazo": "on_time",
+    "atraso_dias": "days_late"
+  },
+  "valores": {
+    "Projeto": "Project",
+    "Pessoa": "Person",
+    "Alfa": "Alpha",
+    "Gama": "Gamma"
+  },
+  "analisar": [
+    {
+      "titulo": "one person in another time zone",
+      "texto": "Person 07, the only one on Project Beta who knows the payments integration, starts working in a time zone 5 hours ahead. They stop writing the daily async update, and the blockers only they can resolve start waiting more than a day. The month's milestones still go out."
+    },
+    {
+      "titulo": "the project slips",
+      "texto": "Project Beta misses milestones, deliverables come back from review with bugs and the team holds twice as many meetings to compensate."
+    }
+  ],
+  "leitura": "In remote teams, nobody sees the empty desk. The tree does: in March, the update that was not written and the hours spent waiting on blockers point to the same person, before any milestone slips.\n\nThe answer in April is not to press the person, it is to design the work: agreed overlap hours and a second person who knows the integration. The data from May on shows the effect."
+}

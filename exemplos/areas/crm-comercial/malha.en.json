@@ -1,0 +1,92 @@
+{
+  "titulo": "Sales CRM",
+  "descricao": "A sales team with 3 regions and 9 salespeople, tracked in the CRM. The tree brings together demand generation (time to first contact, leads that become opportunities) and closing (win rate, sales cycle, discount, target reached), and breaks down by region and, where the number belongs to a person, by salesperson.",
+  "tabelas": {
+    "leads": {
+      "descricao": "One row per lead received: region, salesperson, hours to first contact and whether it became an opportunity."
+    },
+    "oportunidades": {
+      "descricao": "One row per opportunity closed in the month: whether it was won, sales cycle in days and discount given."
+    },
+    "metas": {
+      "descricao": "One row per salesperson per month: target and actual, in reais, and whether they reached 90% of the target."
+    }
+  },
+  "grupos": {
+    "Desempenho comercial": "Sales performance",
+    "Geração de demanda": "Demand generation",
+    "Velocidade": "Speed",
+    "Funil": "Funnel",
+    "Resultado": "Results",
+    "Receita": "Revenue",
+    "Margem": "Margin"
+  },
+  "indicadores": {
+    "primeiro_contato": {
+      "nome": "Time to first contact",
+      "unidade": "hours"
+    },
+    "ciclo": {
+      "nome": "Sales cycle",
+      "unidade": "days"
+    },
+    "lead_oportunidade": {
+      "nome": "Leads that become opportunities",
+      "unidade": "% of leads"
+    },
+    "taxa_ganho": {
+      "nome": "Win rate",
+      "unidade": "% of opportunities"
+    },
+    "meta": {
+      "nome": "Target reached",
+      "unidade": "% of the target in reais"
+    },
+    "meta_vendedores": {
+      "nome": "Salespeople on target",
+      "unidade": "everyone at 90% of target or more?"
+    },
+    "desconto": {
+      "nome": "Average discount",
+      "unidade": "% of list price"
+    },
+    "ganhas_sem_desconto": {
+      "nome": "Won with discount up to 10%",
+      "unidade": "% of won deals"
+    }
+  },
+  "rotulos": {
+    "regiao": "region",
+    "vendedor": "salesperson"
+  },
+  "colunas": {
+    "mes": "month",
+    "lead": "lead",
+    "regiao": "region",
+    "vendedor": "salesperson",
+    "horas_1o_contato": "hours_to_first_contact",
+    "virou_oportunidade": "became_opportunity",
+    "oportunidade": "opportunity",
+    "ganha": "won",
+    "ciclo_dias": "cycle_days",
+    "desconto_pct": "discount_pct",
+    "desconto_ate_10": "discount_up_to_10"
+  },
+  "valores": {
+    "Vendedor": "Salesperson",
+    "Região Norte": "North Region",
+    "Região Sul": "South Region",
+    "Região Centro": "Central Region"
+  },
+  "analisar": [
+    {
+      "titulo": "leads waiting",
+      "texto": "Salesperson 07, in the South Region, inherits the accounts of a colleague who left. Busy with the inherited customers, they start answering new leads in almost 2 days instead of 2 hours. The month's sales still close."
+    },
+    {
+      "titulo": "the South Region target",
+      "texto": "In May, the leads that went cold do not become opportunities. In June, with no new opportunities, the South Region falls far short of its target and gives bigger discounts to close what it has."
+    }
+  ],
+  "leitura": "In April, revenue is normal and the sales report shows nothing. The time to first contact of 1 salesperson out of 9 is the signal, and the tree finds it.\n\nMay and June show how the effect travels: first the funnel thins, then target and margin drop. Acting in April, by redistributing the inherited accounts, prevents June."
+}

@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "Se usar este código, cite o artigo da Metodologia Ohana (preferred-citation)."
+title: "ohana-methodology: cálculos da Metodologia Ohana"
+type: software
+authors:
+  - family-names: Santos
+    given-names: Edson Pereira
+    orcid: "https://orcid.org/0000-0003-2296-396X"
+license: MIT
+repository-code: "https://github.com/edson-pereira-santos/ohana-methodology"
+url: "https://www.ohanamethodology.org"
+keywords:
+  - high-performing teams
+  - performance indicators
+  - KPI
+  - applied probability
+  - Ohana Methodology
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21331238
+    description: "Ohana Methodology Guide v1.0 (2026)"
+  - type: doi
+    value: 10.29327/7887619
+    description: "Artigo, versão revisada (2026)"
+  - type: doi
+    value: 10.29327/764906
+    description: "Artigo, 1ª versão (2022)"
+preferred-citation:
+  type: article
+  title: "Metodologia Ohana - Criando Equipes de Alta Performance"
+  authors:
+    - family-names: Santos
+      given-names: Edson Pereira
+      orcid: "https://orcid.org/0000-0003-2296-396X"
+  doi: 10.29327/7887619
+  year: 2026
+  publisher:
+    name: Even3 Publicações
+  notes: "Preprint. Versão revisada e ampliada do trabalho de 2022 (DOI 10.29327/764906)."
+references:
+  - type: report
+    title: "Ohana Methodology Guide: o guia oficial da Metodologia Ohana"
+    authors:
+      - family-names: Santos
+        given-names: Edson Pereira
+        orcid: "https://orcid.org/0000-0003-2296-396X"
+    doi: 10.5281/zenodo.21331238
+    version: "1.0"
+    year: 2026
+    url: "https://www.ohanamethodology.org"

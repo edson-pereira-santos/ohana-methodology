@@ -1,0 +1,212 @@
+{
+  "titulo": "Gestão de equipes: performance (RH)",
+  "descricao": "Uma empresa com 4 áreas, 8 gestores e 56 pessoas. A malha junta indicadores de pessoas (conversas 1:1, clima, faltas, pedidos de demissão) e de performance (metas, treinamento, retrabalho, avaliação do cliente interno), e se abre por área e por gestor. Indicadores de pessoas são sensíveis: aqui eles param no gestor, nunca chegam ao nome de quem respondeu a pesquisa.",
+  "periodos": [
+    "jan",
+    "fev",
+    "mar",
+    "abr",
+    "mai",
+    "jun",
+    "jul",
+    "ago",
+    "set",
+    "out",
+    "nov",
+    "dez"
+  ],
+  "coluna_periodo": "mes",
+  "rotulos": {
+    "area": "área"
+  },
+  "tabelas": {
+    "colaboradores": {
+      "id": "pessoa",
+      "descricao": "Uma linha por pessoa por mês: área, gestor, se teve conversa 1:1, se respondeu favorável na pesquisa de clima, dias de falta, se cumpriu a meta, horas de treinamento e se pediu demissão. No relatório, as linhas aparecem sem o nome da pessoa e sem as respostas dela.",
+      "mostrar": [
+        "mes",
+        "area",
+        "gestor"
+      ]
+    },
+    "entregas": {
+      "id": "entrega",
+      "descricao": "Uma linha por entrega da área, com 1 se precisou de retrabalho."
+    },
+    "avaliacoes": {
+      "id": "avaliacao",
+      "descricao": "Uma linha por avaliação do cliente interno da área."
+    }
+  },
+  "arvore": {
+    "nome": "Saúde e performance das equipes",
+    "filhos": [
+      {
+        "nome": "Pessoas",
+        "filhos": [
+          {
+            "nome": "Engajamento",
+            "filhos": [
+              "one_a_one",
+              "clima"
+            ]
+          },
+          {
+            "nome": "Permanência",
+            "filhos": [
+              "absenteismo",
+              "demissoes"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Performance",
+        "filhos": [
+          {
+            "nome": "Resultado",
+            "filhos": [
+              "metas",
+              "treinamento"
+            ]
+          },
+          {
+            "nome": "Qualidade",
+            "filhos": [
+              "retrabalho",
+              "cliente_interno"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "indicadores": {
+    "one_a_one": {
+      "nome": "Conversas 1:1 em dia",
+      "tipo": "situacional",
+      "vo": 1,
+      "vp": 0,
+      "unidade": "todos da equipe tiveram 1:1 no mês?",
+      "tabela": "colaboradores",
+      "calculo": "todos",
+      "campo": "teve_1a1",
+      "abrir_por": [
+        "area",
+        "gestor"
+      ]
+    },
+    "clima": {
+      "nome": "Clima favorável",
+      "tipo": "percentual",
+      "vo": 85,
+      "vp": 55,
+      "unidade": "% de respostas favoráveis",
+      "tabela": "colaboradores",
+      "calculo": "percentual",
+      "campo": "clima_favoravel",
+      "abrir_por": [
+        "area",
+        "gestor"
+      ]
+    },
+    "absenteismo": {
+      "nome": "Absenteísmo",
+      "tipo": "percentual",
+      "vo": 1.5,
+      "vp": 6,
+      "unidade": "% dos dias úteis",
+      "tabela": "colaboradores",
+      "calculo": "razao",
+      "campo": "dias_ausente",
+      "campo_base": "dias_uteis",
+      "abrir_por": [
+        "area",
+        "gestor"
+      ]
+    },
+    "demissoes": {
+      "nome": "Pedidos de demissão",
+      "tipo": "numerico",
+      "vo": 0,
+      "vp": 3,
+      "unidade": "pessoas no mês",
+      "tabela": "colaboradores",
+      "filtro": {
+        "pediu_demissao": 1
+      },
+      "calculo": "contagem",
+      "abrir_por": [
+        "area"
+      ]
+    },
+    "metas": {
+      "nome": "Metas cumpridas",
+      "tipo": "percentual",
+      "vo": 90,
+      "vp": 60,
+      "unidade": "% das pessoas",
+      "tabela": "colaboradores",
+      "calculo": "percentual",
+      "campo": "meta_cumprida",
+      "abrir_por": [
+        "area",
+        "gestor"
+      ]
+    },
+    "treinamento": {
+      "nome": "Horas de treinamento",
+      "tipo": "numerico",
+      "vo": 8,
+      "vp": 0,
+      "unidade": "horas por pessoa no mês",
+      "tabela": "colaboradores",
+      "calculo": "media",
+      "campo": "horas_treino",
+      "abrir_por": [
+        "area"
+      ]
+    },
+    "retrabalho": {
+      "nome": "Retrabalho",
+      "tipo": "percentual",
+      "vo": 3,
+      "vp": 15,
+      "unidade": "% das entregas",
+      "tabela": "entregas",
+      "calculo": "percentual",
+      "campo": "retrabalho",
+      "abrir_por": [
+        "area"
+      ]
+    },
+    "cliente_interno": {
+      "nome": "Avaliação do cliente interno",
+      "tipo": "percentual",
+      "vo": 90,
+      "vp": 65,
+      "unidade": "% de satisfeitos",
+      "tabela": "avaliacoes",
+      "calculo": "percentual",
+      "campo": "satisfeito",
+      "abrir_por": [
+        "area"
+      ]
+    }
+  },
+  "analisar": [
+    {
+      "periodo": "mai",
+      "titulo": "um gestor para de fazer 1:1",
+      "espera_chegar_em": "Gestor 05",
+      "texto": "O Gestor 05, do Comercial, assume uma meta extra e cancela as conversas 1:1 com as 7 pessoas da equipe dele. Nada mais muda no mês. É 1 gestor entre 8."
+    },
+    {
+      "periodo": "ago",
+      "titulo": "os pedidos de demissão",
+      "espera_chegar_em": "Comercial",
+      "texto": "Depois de 2 meses de clima em queda e faltas em alta, 2 pessoas da equipe pedem demissão e as metas da equipe caem."
+    }
+  ],
+  "leitura": "Em maio, o único sinal é um sim/não: as conversas 1:1 de uma equipe não aconteceram. O clima de junho, as faltas de julho e os pedidos de demissão de agosto vêm depois, nessa ordem. Quem age em maio tem 3 meses de vantagem.\n\nNo painel macro, o grupo Pessoas cai em junho e só volta em setembro, quando o gestor retoma as conversas.\n\nIndicadores de pessoas pedem cuidado: a malha para no gestor e nunca chega a quem respondeu a pesquisa de clima. Com equipes pequenas, um percentual pode identificar alguém; agrupe ou não abra."
+}

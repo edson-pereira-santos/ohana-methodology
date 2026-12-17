@@ -1,0 +1,93 @@
+{
+  "titulo": "Finance",
+  "descricao": "A finance department with 3 branches and 6 analysts. The tree brings together the revenue side (overdue receivables, collection time, invoices) and the expense and control side (payments on time, bank reconciliation, month-end close, budget variance), and breaks down by branch and, where the work belongs to a person, by analyst.",
+  "tabelas": {
+    "titulos": {
+      "descricao": "One row per receivable: whether it was more than 30 days overdue and in how many days it was collected."
+    },
+    "notas": {
+      "descricao": "One row per invoice issued: analyst, whether it was error-free and whether it was on time."
+    },
+    "pagamentos": {
+      "descricao": "One row per supplier payment: analyst, whether it was paid on time and whether it was paid twice."
+    },
+    "conciliacoes": {
+      "descricao": "One row per analyst per month: was the bank reconciliation up to date every day?"
+    },
+    "fechamentos": {
+      "descricao": "One row per branch per month: working days to close the month and actual-versus-budget variance, in %."
+    }
+  },
+  "grupos": {
+    "Saúde financeira da operação": "Operational financial health",
+    "Receitas": "Revenue",
+    "Cobrança": "Collections",
+    "Faturamento": "Invoicing",
+    "Despesas e controle": "Expenses and control",
+    "Pagamentos": "Payments",
+    "Controle": "Control"
+  },
+  "indicadores": {
+    "inadimplencia": {
+      "nome": "Overdue receivables",
+      "unidade": "% of receivables over 30 days overdue"
+    },
+    "prazo_recebimento": {
+      "nome": "Average collection time",
+      "unidade": "days"
+    },
+    "notas_sem_erro": {
+      "nome": "Error-free invoices",
+      "unidade": "% of invoices"
+    },
+    "notas_no_prazo": {
+      "nome": "Invoices on time",
+      "unidade": "% of invoices"
+    },
+    "pagos_no_prazo": {
+      "nome": "Payments on time",
+      "unidade": "% of payments"
+    },
+    "conciliacao": {
+      "nome": "Bank reconciliation up to date",
+      "unidade": "up to date every day of the month?"
+    },
+    "fechamento": {
+      "nome": "Month-end close time",
+      "unidade": "working days"
+    },
+    "desvio_orcamento": {
+      "nome": "Budget variance",
+      "unidade": "% of budget"
+    }
+  },
+  "rotulos": {
+    "filial": "branch",
+    "analista": "analyst"
+  },
+  "colunas": {
+    "mes": "month",
+    "filial": "branch",
+    "analista": "analyst",
+    "conciliacao_em_dia": "reconciled",
+    "dias_uteis_fechamento": "close_working_days",
+    "desvio_orcamento_pct": "budget_variance_pct"
+  },
+  "valores": {
+    "Analista": "Analyst",
+    "Filial Norte": "North Branch",
+    "Filial Sul": "South Branch",
+    "Filial Leste": "East Branch"
+  },
+  "analisar": [
+    {
+      "titulo": "a stalled reconciliation",
+      "texto": "Analyst 04, at the South Branch, goes on vacation with no cover. The branch's bank reconciliation stalls for the month, and a supplier payment goes out twice without anyone noticing. Every payment goes out on time."
+    },
+    {
+      "titulo": "the South Branch close",
+      "texto": "The South Branch month-end close takes more than twice as many days, because the reconciliation has to be redone, and the duplicate payment breaks the month's budget."
+    }
+  ],
+  "leitura": "In July, the indicator the finance director watches most, payments on time, is perfect. The reconciliation yes/no is the only signal, and it points to the branch and the analyst. A look at the analyst's payments for the month finds the duplicate payment (PG-4-07-08), which could have been reversed while still in July.\n\nIn August the cost shows in the close and in the budget. Someone looking only at August searches for the error in the close; the July path shows it started with the stalled reconciliation."
+}

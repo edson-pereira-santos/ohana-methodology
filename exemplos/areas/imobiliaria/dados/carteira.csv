@@ -1,0 +1,3601 @@
+mes,imovel,unidade,vago,aluguel_atrasado
+1,ADM-C001,Centro,0,0
+1,ADM-C002,Centro,0,0
+1,ADM-C003,Centro,0,0
+1,ADM-C004,Centro,0,0
+1,ADM-C005,Centro,0,0
+1,ADM-C006,Centro,0,0
+1,ADM-C007,Centro,0,0
+1,ADM-C008,Centro,0,0
+1,ADM-C009,Centro,0,0
+1,ADM-C010,Centro,0,0
+1,ADM-C011,Centro,0,0
+1,ADM-C012,Centro,1,0
+1,ADM-C013,Centro,0,0
+1,ADM-C014,Centro,0,0
+1,ADM-C015,Centro,0,0
+1,ADM-C016,Centro,0,0
+1,ADM-C017,Centro,0,0
+1,ADM-C018,Centro,0,0
+1,ADM-C019,Centro,0,0
+1,ADM-C020,Centro,0,0
+1,ADM-C021,Centro,0,1
+1,ADM-C022,Centro,0,0
+1,ADM-C023,Centro,0,0
+1,ADM-C024,Centro,0,0
+1,ADM-C025,Centro,0,0
+1,ADM-C026,Centro,0,0
+1,ADM-C027,Centro,0,0
+1,ADM-C028,Centro,0,0
+1,ADM-C029,Centro,0,0
+1,ADM-C030,Centro,0,0
+1,ADM-C031,Centro,0,1
+1,ADM-C032,Centro,0,0
+1,ADM-C033,Centro,0,0
+1,ADM-C034,Centro,0,0
+1,ADM-C035,Centro,0,0
+1,ADM-C036,Centro,1,0
+1,ADM-C037,Centro,0,0
+1,ADM-C038,Centro,0,0
+1,ADM-C039,Centro,0,0
+1,ADM-C040,Centro,0,0
+1,ADM-C041,Centro,0,0
+1,ADM-C042,Centro,0,0
+1,ADM-C043,Centro,1,0
+1,ADM-C044,Centro,0,0
+1,ADM-C045,Centro,0,0
+1,ADM-C046,Centro,0,0
+1,ADM-C047,Centro,0,0
+1,ADM-C048,Centro,0,0
+1,ADM-C049,Centro,0,0
+1,ADM-C050,Centro,0,0
+1,ADM-C051,Centro,0,0
+1,ADM-C052,Centro,0,0
+1,ADM-C053,Centro,0,0
+1,ADM-C054,Centro,0,0
+1,ADM-C055,Centro,0,0
+1,ADM-C056,Centro,0,0
+1,ADM-C057,Centro,0,0
+1,ADM-C058,Centro,1,0
+1,ADM-C059,Centro,0,0
+1,ADM-C060,Centro,0,0
+1,ADM-C061,Centro,0,0
+1,ADM-C062,Centro,0,0
+1,ADM-C063,Centro,0,0
+1,ADM-C064,Centro,0,0
+1,ADM-C065,Centro,0,0
+1,ADM-C066,Centro,0,0
+1,ADM-C067,Centro,0,0
+1,ADM-C068,Centro,0,0
+1,ADM-C069,Centro,0,0
+1,ADM-C070,Centro,0,0
+1,ADM-C071,Centro,0,0
+1,ADM-C072,Centro,0,0
+1,ADM-C073,Centro,0,0
+1,ADM-C074,Centro,0,0
+1,ADM-C075,Centro,0,0
+1,ADM-C076,Centro,0,0
+1,ADM-C077,Centro,0,0
+1,ADM-C078,Centro,0,1
+1,ADM-C079,Centro,0,0
+1,ADM-C080,Centro,0,0
+1,ADM-C081,Centro,0,0
+1,ADM-C082,Centro,0,0
+1,ADM-C083,Centro,1,0
+1,ADM-C084,Centro,0,0
+1,ADM-C085,Centro,0,0
+1,ADM-C086,Centro,1,0
+1,ADM-C087,Centro,0,0
+1,ADM-C088,Centro,0,0
+1,ADM-C089,Centro,0,0
+1,ADM-C090,Centro,0,0
+1,ADM-C091,Centro,0,0
+1,ADM-C092,Centro,0,0
+1,ADM-C093,Centro,0,1
+1,ADM-C094,Centro,0,0
+1,ADM-C095,Centro,0,0
+1,ADM-C096,Centro,0,0
+1,ADM-C097,Centro,0,0
+1,ADM-C098,Centro,0,0
+1,ADM-C099,Centro,0,0
+1,ADM-C100,Centro,0,0
+1,ADM-Z001,Zona Norte,0,0
+1,ADM-Z002,Zona Norte,0,0
+1,ADM-Z003,Zona Norte,0,0
+1,ADM-Z004,Zona Norte,0,0
+1,ADM-Z005,Zona Norte,0,0
+1,ADM-Z006,Zona Norte,0,0
+1,ADM-Z007,Zona Norte,0,0
+1,ADM-Z008,Zona Norte,0,0
+1,ADM-Z009,Zona Norte,0,0
+1,ADM-Z010,Zona Norte,0,0
+1,ADM-Z011,Zona Norte,0,0
+1,ADM-Z012,Zona Norte,0,1
+1,ADM-Z013,Zona Norte,0,0
+1,ADM-Z014,Zona Norte,0,0
+1,ADM-Z015,Zona Norte,0,0
+1,ADM-Z016,Zona Norte,0,0
+1,ADM-Z017,Zona Norte,0,0
+1,ADM-Z018,Zona Norte,1,0
+1,ADM-Z019,Zona Norte,0,0
+1,ADM-Z020,Zona Norte,0,0
+1,ADM-Z021,Zona Norte,0,0
+1,ADM-Z022,Zona Norte,0,0
+1,ADM-Z023,Zona Norte,0,0
+1,ADM-Z024,Zona Norte,0,0
+1,ADM-Z025,Zona Norte,0,0
+1,ADM-Z026,Zona Norte,0,0
+1,ADM-Z027,Zona Norte,0,1
+1,ADM-Z028,Zona Norte,0,0
+1,ADM-Z029,Zona Norte,0,0
+1,ADM-Z030,Zona Norte,0,0
+1,ADM-Z031,Zona Norte,0,0
+1,ADM-Z032,Zona Norte,0,0
+1,ADM-Z033,Zona Norte,0,0
+1,ADM-Z034,Zona Norte,0,0
+1,ADM-Z035,Zona Norte,0,0
+1,ADM-Z036,Zona Norte,0,0
+1,ADM-Z037,Zona Norte,0,0
+1,ADM-Z038,Zona Norte,0,0
+1,ADM-Z039,Zona Norte,0,0
+1,ADM-Z040,Zona Norte,0,0
+1,ADM-Z041,Zona Norte,0,0
+1,ADM-Z042,Zona Norte,0,0
+1,ADM-Z043,Zona Norte,0,0
+1,ADM-Z044,Zona Norte,0,0
+1,ADM-Z045,Zona Norte,0,0
+1,ADM-Z046,Zona Norte,0,1
+1,ADM-Z047,Zona Norte,0,1
+1,ADM-Z048,Zona Norte,0,0
+1,ADM-Z049,Zona Norte,0,0
+1,ADM-Z050,Zona Norte,0,0
+1,ADM-Z051,Zona Norte,0,0
+1,ADM-Z052,Zona Norte,0,0
+1,ADM-Z053,Zona Norte,0,0
+1,ADM-Z054,Zona Norte,0,0
+1,ADM-Z055,Zona Norte,0,0
+1,ADM-Z056,Zona Norte,0,0
+1,ADM-Z057,Zona Norte,0,0
+1,ADM-Z058,Zona Norte,0,0
+1,ADM-Z059,Zona Norte,0,0
+1,ADM-Z060,Zona Norte,0,0
+1,ADM-Z061,Zona Norte,0,0
+1,ADM-Z062,Zona Norte,0,0
+1,ADM-Z063,Zona Norte,0,0
+1,ADM-Z064,Zona Norte,1,0
+1,ADM-Z065,Zona Norte,1,0
+1,ADM-Z066,Zona Norte,0,0
+1,ADM-Z067,Zona Norte,0,0
+1,ADM-Z068,Zona Norte,0,0
+1,ADM-Z069,Zona Norte,1,0
+1,ADM-Z070,Zona Norte,0,1
+1,ADM-Z071,Zona Norte,0,0
+1,ADM-Z072,Zona Norte,0,0
+1,ADM-Z073,Zona Norte,1,0
+1,ADM-Z074,Zona Norte,0,0
+1,ADM-Z075,Zona Norte,0,0
+1,ADM-Z076,Zona Norte,0,0
+1,ADM-Z077,Zona Norte,0,0
+1,ADM-Z078,Zona Norte,0,0
+1,ADM-Z079,Zona Norte,0,0
+1,ADM-Z080,Zona Norte,0,0
+1,ADM-Z081,Zona Norte,0,0
+1,ADM-Z082,Zona Norte,0,0
+1,ADM-Z083,Zona Norte,0,0
+1,ADM-Z084,Zona Norte,0,0
+1,ADM-Z085,Zona Norte,0,0
+1,ADM-Z086,Zona Norte,0,0
+1,ADM-Z087,Zona Norte,0,0
+1,ADM-Z088,Zona Norte,0,0
+1,ADM-Z089,Zona Norte,0,0
+1,ADM-Z090,Zona Norte,0,0
+1,ADM-Z091,Zona Norte,0,0
+1,ADM-Z092,Zona Norte,0,0
+1,ADM-Z093,Zona Norte,1,0
+1,ADM-Z094,Zona Norte,0,0
+1,ADM-Z095,Zona Norte,0,0
+1,ADM-Z096,Zona Norte,0,0
+1,ADM-Z097,Zona Norte,0,0
+1,ADM-Z098,Zona Norte,0,0
+1,ADM-Z099,Zona Norte,0,0
+1,ADM-Z100,Zona Norte,0,0
+1,ADM-Z001,Zona Sul,0,0
+1,ADM-Z002,Zona Sul,0,0
+1,ADM-Z003,Zona Sul,0,0
+1,ADM-Z004,Zona Sul,1,0
+1,ADM-Z005,Zona Sul,0,0
+1,ADM-Z006,Zona Sul,0,0
+1,ADM-Z007,Zona Sul,0,0
+1,ADM-Z008,Zona Sul,0,0
+1,ADM-Z009,Zona Sul,0,0
+1,ADM-Z010,Zona Sul,0,0
+1,ADM-Z011,Zona Sul,0,0
+1,ADM-Z012,Zona Sul,0,1
+1,ADM-Z013,Zona Sul,0,0
+1,ADM-Z014,Zona Sul,0,0
+1,ADM-Z015,Zona Sul,0,0
+1,ADM-Z016,Zona Sul,0,0
+1,ADM-Z017,Zona Sul,0,0
+1,ADM-Z018,Zona Sul,0,0
+1,ADM-Z019,Zona Sul,0,0
+1,ADM-Z020,Zona Sul,0,0
+1,ADM-Z021,Zona Sul,0,0
+1,ADM-Z022,Zona Sul,0,0
+1,ADM-Z023,Zona Sul,0,0
+1,ADM-Z024,Zona Sul,0,0
+1,ADM-Z025,Zona Sul,0,0
+1,ADM-Z026,Zona Sul,0,0
+1,ADM-Z027,Zona Sul,0,0
+1,ADM-Z028,Zona Sul,0,0
+1,ADM-Z029,Zona Sul,0,0
+1,ADM-Z030,Zona Sul,0,0
+1,ADM-Z031,Zona Sul,0,0
+1,ADM-Z032,Zona Sul,0,0
+1,ADM-Z033,Zona Sul,0,0
+1,ADM-Z034,Zona Sul,0,0
+1,ADM-Z035,Zona Sul,0,0
+1,ADM-Z036,Zona Sul,0,0
+1,ADM-Z037,Zona Sul,0,0
+1,ADM-Z038,Zona Sul,0,0
+1,ADM-Z039,Zona Sul,0,0
+1,ADM-Z040,Zona Sul,0,0
+1,ADM-Z041,Zona Sul,1,0
+1,ADM-Z042,Zona Sul,0,0
+1,ADM-Z043,Zona Sul,0,0
+1,ADM-Z044,Zona Sul,0,0
+1,ADM-Z045,Zona Sul,0,0
+1,ADM-Z046,Zona Sul,0,0
+1,ADM-Z047,Zona Sul,0,0
+1,ADM-Z048,Zona Sul,1,0
+1,ADM-Z049,Zona Sul,0,0
+1,ADM-Z050,Zona Sul,0,0
+1,ADM-Z051,Zona Sul,0,0
+1,ADM-Z052,Zona Sul,0,0
+1,ADM-Z053,Zona Sul,0,0
+1,ADM-Z054,Zona Sul,0,0
+1,ADM-Z055,Zona Sul,0,0
+1,ADM-Z056,Zona Sul,0,0
+1,ADM-Z057,Zona Sul,0,0
+1,ADM-Z058,Zona Sul,0,0
+1,ADM-Z059,Zona Sul,0,0
+1,ADM-Z060,Zona Sul,0,0
+1,ADM-Z061,Zona Sul,0,0
+1,ADM-Z062,Zona Sul,0,0
+1,ADM-Z063,Zona Sul,0,0
+1,ADM-Z064,Zona Sul,0,0
+1,ADM-Z065,Zona Sul,0,0
+1,ADM-Z066,Zona Sul,0,0
+1,ADM-Z067,Zona Sul,0,0
+1,ADM-Z068,Zona Sul,0,0
+1,ADM-Z069,Zona Sul,0,0
+1,ADM-Z070,Zona Sul,0,0
+1,ADM-Z071,Zona Sul,0,0
+1,ADM-Z072,Zona Sul,0,0
+1,ADM-Z073,Zona Sul,0,0
+1,ADM-Z074,Zona Sul,0,0
+1,ADM-Z075,Zona Sul,1,0
+1,ADM-Z076,Zona Sul,0,0
+1,ADM-Z077,Zona Sul,0,0
+1,ADM-Z078,Zona Sul,0,1
+1,ADM-Z079,Zona Sul,0,1
+1,ADM-Z080,Zona Sul,0,0
+1,ADM-Z081,Zona Sul,0,0
+1,ADM-Z082,Zona Sul,0,0
+1,ADM-Z083,Zona Sul,1,0
+1,ADM-Z084,Zona Sul,0,0
+1,ADM-Z085,Zona Sul,0,0
+1,ADM-Z086,Zona Sul,0,0
+1,ADM-Z087,Zona Sul,0,0
+1,ADM-Z088,Zona Sul,0,0
+1,ADM-Z089,Zona Sul,0,0
+1,ADM-Z090,Zona Sul,0,0
+1,ADM-Z091,Zona Sul,1,0
+1,ADM-Z092,Zona Sul,0,0
+1,ADM-Z093,Zona Sul,0,1
+1,ADM-Z094,Zona Sul,0,0
+1,ADM-Z095,Zona Sul,0,0
+1,ADM-Z096,Zona Sul,0,0
+1,ADM-Z097,Zona Sul,0,0
+1,ADM-Z098,Zona Sul,0,0
+1,ADM-Z099,Zona Sul,0,0
+1,ADM-Z100,Zona Sul,0,0
+2,ADM-C001,Centro,0,0
+2,ADM-C002,Centro,0,0
+2,ADM-C003,Centro,0,0
+2,ADM-C004,Centro,0,0
+2,ADM-C005,Centro,0,0
+2,ADM-C006,Centro,1,0
+2,ADM-C007,Centro,0,0
+2,ADM-C008,Centro,0,0
+2,ADM-C009,Centro,0,0
+2,ADM-C010,Centro,0,1
+2,ADM-C011,Centro,0,0
+2,ADM-C012,Centro,0,0
+2,ADM-C013,Centro,0,0
+2,ADM-C014,Centro,0,0
+2,ADM-C015,Centro,0,0
+2,ADM-C016,Centro,0,0
+2,ADM-C017,Centro,0,0
+2,ADM-C018,Centro,0,0
+2,ADM-C019,Centro,0,0
+2,ADM-C020,Centro,0,0
+2,ADM-C021,Centro,0,0
+2,ADM-C022,Centro,0,0
+2,ADM-C023,Centro,0,0
+2,ADM-C024,Centro,0,0
+2,ADM-C025,Centro,0,0
+2,ADM-C026,Centro,0,0
+2,ADM-C027,Centro,0,0
+2,ADM-C028,Centro,0,0
+2,ADM-C029,Centro,0,0
+2,ADM-C030,Centro,0,0
+2,ADM-C031,Centro,0,0
+2,ADM-C032,Centro,0,0
+2,ADM-C033,Centro,0,0
+2,ADM-C034,Centro,0,0
+2,ADM-C035,Centro,0,0
+2,ADM-C036,Centro,0,0
+2,ADM-C037,Centro,0,0
+2,ADM-C038,Centro,0,0
+2,ADM-C039,Centro,0,0
+2,ADM-C040,Centro,0,0
+2,ADM-C041,Centro,0,0
+2,ADM-C042,Centro,0,0
+2,ADM-C043,Centro,0,0
+2,ADM-C044,Centro,0,0
+2,ADM-C045,Centro,0,0
+2,ADM-C046,Centro,0,0
+2,ADM-C047,Centro,0,0
+2,ADM-C048,Centro,0,0
+2,ADM-C049,Centro,0,0
+2,ADM-C050,Centro,0,0
+2,ADM-C051,Centro,0,0
+2,ADM-C052,Centro,0,0
+2,ADM-C053,Centro,0,0
+2,ADM-C054,Centro,0,0
+2,ADM-C055,Centro,0,0
+2,ADM-C056,Centro,0,0
+2,ADM-C057,Centro,0,0
+2,ADM-C058,Centro,0,0
+2,ADM-C059,Centro,0,0
+2,ADM-C060,Centro,0,0
+2,ADM-C061,Centro,0,0
+2,ADM-C062,Centro,0,0
+2,ADM-C063,Centro,1,0
+2,ADM-C064,Centro,0,0
+2,ADM-C065,Centro,0,0
+2,ADM-C066,Centro,0,0
+2,ADM-C067,Centro,0,0
+2,ADM-C068,Centro,1,0
+2,ADM-C069,Centro,0,0
+2,ADM-C070,Centro,0,0
+2,ADM-C071,Centro,0,0
+2,ADM-C072,Centro,0,0
+2,ADM-C073,Centro,0,0
+2,ADM-C074,Centro,0,0
+2,ADM-C075,Centro,0,0
+2,ADM-C076,Centro,0,0
+2,ADM-C077,Centro,1,0
+2,ADM-C078,Centro,0,0
+2,ADM-C079,Centro,0,1
+2,ADM-C080,Centro,0,1
+2,ADM-C081,Centro,0,0
+2,ADM-C082,Centro,0,0
+2,ADM-C083,Centro,0,0
+2,ADM-C084,Centro,0,0
+2,ADM-C085,Centro,0,0
+2,ADM-C086,Centro,0,0
+2,ADM-C087,Centro,0,0
+2,ADM-C088,Centro,0,0
+2,ADM-C089,Centro,0,0
+2,ADM-C090,Centro,0,0
+2,ADM-C091,Centro,0,0
+2,ADM-C092,Centro,0,0
+2,ADM-C093,Centro,0,0
+2,ADM-C094,Centro,0,0
+2,ADM-C095,Centro,0,0
+2,ADM-C096,Centro,0,0
+2,ADM-C097,Centro,0,1
+2,ADM-C098,Centro,0,1
+2,ADM-C099,Centro,0,0
+2,ADM-C100,Centro,0,0
+2,ADM-Z001,Zona Norte,0,0
+2,ADM-Z002,Zona Norte,0,0
+2,ADM-Z003,Zona Norte,0,0
+2,ADM-Z004,Zona Norte,0,0
+2,ADM-Z005,Zona Norte,1,0
+2,ADM-Z006,Zona Norte,0,0
+2,ADM-Z007,Zona Norte,0,0
+2,ADM-Z008,Zona Norte,0,0
+2,ADM-Z009,Zona Norte,0,0
+2,ADM-Z010,Zona Norte,0,0
+2,ADM-Z011,Zona Norte,0,0
+2,ADM-Z012,Zona Norte,0,0
+2,ADM-Z013,Zona Norte,0,0
+2,ADM-Z014,Zona Norte,0,0
+2,ADM-Z015,Zona Norte,0,0
+2,ADM-Z016,Zona Norte,0,0
+2,ADM-Z017,Zona Norte,0,0
+2,ADM-Z018,Zona Norte,0,0
+2,ADM-Z019,Zona Norte,0,0
+2,ADM-Z020,Zona Norte,0,0
+2,ADM-Z021,Zona Norte,0,0
+2,ADM-Z022,Zona Norte,0,0
+2,ADM-Z023,Zona Norte,0,0
+2,ADM-Z024,Zona Norte,0,0
+2,ADM-Z025,Zona Norte,0,0
+2,ADM-Z026,Zona Norte,0,0
+2,ADM-Z027,Zona Norte,0,0
+2,ADM-Z028,Zona Norte,0,0
+2,ADM-Z029,Zona Norte,0,0
+2,ADM-Z030,Zona Norte,0,0
+2,ADM-Z031,Zona Norte,0,1
+2,ADM-Z032,Zona Norte,0,0
+2,ADM-Z033,Zona Norte,0,0
+2,ADM-Z034,Zona Norte,0,0
+2,ADM-Z035,Zona Norte,0,0
+2,ADM-Z036,Zona Norte,0,0
+2,ADM-Z037,Zona Norte,0,0
+2,ADM-Z038,Zona Norte,0,0
+2,ADM-Z039,Zona Norte,0,1
+2,ADM-Z040,Zona Norte,0,0
+2,ADM-Z041,Zona Norte,1,0
+2,ADM-Z042,Zona Norte,0,0
+2,ADM-Z043,Zona Norte,0,0
+2,ADM-Z044,Zona Norte,0,0
+2,ADM-Z045,Zona Norte,0,0
+2,ADM-Z046,Zona Norte,0,0
+2,ADM-Z047,Zona Norte,0,0
+2,ADM-Z048,Zona Norte,0,0
+2,ADM-Z049,Zona Norte,0,0
+2,ADM-Z050,Zona Norte,0,0
+2,ADM-Z051,Zona Norte,0,0
+2,ADM-Z052,Zona Norte,1,0
+2,ADM-Z053,Zona Norte,0,0
+2,ADM-Z054,Zona Norte,0,0
+2,ADM-Z055,Zona Norte,0,0
+2,ADM-Z056,Zona Norte,0,0
+2,ADM-Z057,Zona Norte,0,0
+2,ADM-Z058,Zona Norte,0,0
+2,ADM-Z059,Zona Norte,0,0
+2,ADM-Z060,Zona Norte,0,0
+2,ADM-Z061,Zona Norte,0,0
+2,ADM-Z062,Zona Norte,0,0
+2,ADM-Z063,Zona Norte,0,0
+2,ADM-Z064,Zona Norte,0,0
+2,ADM-Z065,Zona Norte,1,0
+2,ADM-Z066,Zona Norte,0,0
+2,ADM-Z067,Zona Norte,0,0
+2,ADM-Z068,Zona Norte,0,0
+2,ADM-Z069,Zona Norte,0,0
+2,ADM-Z070,Zona Norte,0,0
+2,ADM-Z071,Zona Norte,0,0
+2,ADM-Z072,Zona Norte,0,0
+2,ADM-Z073,Zona Norte,0,0
+2,ADM-Z074,Zona Norte,0,0
+2,ADM-Z075,Zona Norte,0,0
+2,ADM-Z076,Zona Norte,0,0
+2,ADM-Z077,Zona Norte,0,0
+2,ADM-Z078,Zona Norte,0,0
+2,ADM-Z079,Zona Norte,0,0
+2,ADM-Z080,Zona Norte,0,0
+2,ADM-Z081,Zona Norte,0,0
+2,ADM-Z082,Zona Norte,0,0
+2,ADM-Z083,Zona Norte,0,1
+2,ADM-Z084,Zona Norte,0,0
+2,ADM-Z085,Zona Norte,0,0
+2,ADM-Z086,Zona Norte,0,0
+2,ADM-Z087,Zona Norte,1,0
+2,ADM-Z088,Zona Norte,0,0
+2,ADM-Z089,Zona Norte,0,0
+2,ADM-Z090,Zona Norte,0,0
+2,ADM-Z091,Zona Norte,0,0
+2,ADM-Z092,Zona Norte,0,0
+2,ADM-Z093,Zona Norte,0,0
+2,ADM-Z094,Zona Norte,0,0
+2,ADM-Z095,Zona Norte,0,0
+2,ADM-Z096,Zona Norte,0,0
+2,ADM-Z097,Zona Norte,0,0
+2,ADM-Z098,Zona Norte,0,0
+2,ADM-Z099,Zona Norte,0,0
+2,ADM-Z100,Zona Norte,0,0
+2,ADM-Z001,Zona Sul,0,0
+2,ADM-Z002,Zona Sul,0,0
+2,ADM-Z003,Zona Sul,0,0
+2,ADM-Z004,Zona Sul,0,0
+2,ADM-Z005,Zona Sul,0,0
+2,ADM-Z006,Zona Sul,0,0
+2,ADM-Z007,Zona Sul,0,0
+2,ADM-Z008,Zona Sul,0,0
+2,ADM-Z009,Zona Sul,0,0
+2,ADM-Z010,Zona Sul,0,0
+2,ADM-Z011,Zona Sul,0,0
+2,ADM-Z012,Zona Sul,0,0
+2,ADM-Z013,Zona Sul,0,0
+2,ADM-Z014,Zona Sul,0,0
+2,ADM-Z015,Zona Sul,0,0
+2,ADM-Z016,Zona Sul,0,0
+2,ADM-Z017,Zona Sul,0,0
+2,ADM-Z018,Zona Sul,0,0
+2,ADM-Z019,Zona Sul,0,0
+2,ADM-Z020,Zona Sul,0,0
+2,ADM-Z021,Zona Sul,0,0
+2,ADM-Z022,Zona Sul,0,0
+2,ADM-Z023,Zona Sul,0,0
+2,ADM-Z024,Zona Sul,0,0
+2,ADM-Z025,Zona Sul,0,0
+2,ADM-Z026,Zona Sul,0,0
+2,ADM-Z027,Zona Sul,0,0
+2,ADM-Z028,Zona Sul,0,1
+2,ADM-Z029,Zona Sul,0,0
+2,ADM-Z030,Zona Sul,0,0
+2,ADM-Z031,Zona Sul,0,1
+2,ADM-Z032,Zona Sul,0,0
+2,ADM-Z033,Zona Sul,0,0
+2,ADM-Z034,Zona Sul,0,0
+2,ADM-Z035,Zona Sul,0,0
+2,ADM-Z036,Zona Sul,0,0
+2,ADM-Z037,Zona Sul,0,0
+2,ADM-Z038,Zona Sul,0,0
+2,ADM-Z039,Zona Sul,0,0
+2,ADM-Z040,Zona Sul,0,0
+2,ADM-Z041,Zona Sul,0,0
+2,ADM-Z042,Zona Sul,1,0
+2,ADM-Z043,Zona Sul,0,0
+2,ADM-Z044,Zona Sul,0,0
+2,ADM-Z045,Zona Sul,1,0
+2,ADM-Z046,Zona Sul,0,0
+2,ADM-Z047,Zona Sul,0,0
+2,ADM-Z048,Zona Sul,0,0
+2,ADM-Z049,Zona Sul,0,0
+2,ADM-Z050,Zona Sul,0,0
+2,ADM-Z051,Zona Sul,0,0
+2,ADM-Z052,Zona Sul,0,0
+2,ADM-Z053,Zona Sul,0,0
+2,ADM-Z054,Zona Sul,1,0
+2,ADM-Z055,Zona Sul,0,1
+2,ADM-Z056,Zona Sul,0,0
+2,ADM-Z057,Zona Sul,0,0
+2,ADM-Z058,Zona Sul,0,0
+2,ADM-Z059,Zona Sul,0,0
+2,ADM-Z060,Zona Sul,0,0
+2,ADM-Z061,Zona Sul,0,0
+2,ADM-Z062,Zona Sul,0,0
+2,ADM-Z063,Zona Sul,0,0
+2,ADM-Z064,Zona Sul,0,0
+2,ADM-Z065,Zona Sul,0,0
+2,ADM-Z066,Zona Sul,0,0
+2,ADM-Z067,Zona Sul,0,0
+2,ADM-Z068,Zona Sul,0,1
+2,ADM-Z069,Zona Sul,0,0
+2,ADM-Z070,Zona Sul,0,0
+2,ADM-Z071,Zona Sul,1,0
+2,ADM-Z072,Zona Sul,0,0
+2,ADM-Z073,Zona Sul,0,0
+2,ADM-Z074,Zona Sul,0,0
+2,ADM-Z075,Zona Sul,0,0
+2,ADM-Z076,Zona Sul,0,0
+2,ADM-Z077,Zona Sul,0,0
+2,ADM-Z078,Zona Sul,0,0
+2,ADM-Z079,Zona Sul,0,0
+2,ADM-Z080,Zona Sul,0,0
+2,ADM-Z081,Zona Sul,0,0
+2,ADM-Z082,Zona Sul,0,0
+2,ADM-Z083,Zona Sul,0,0
+2,ADM-Z084,Zona Sul,0,0
+2,ADM-Z085,Zona Sul,0,0
+2,ADM-Z086,Zona Sul,0,0
+2,ADM-Z087,Zona Sul,0,0
+2,ADM-Z088,Zona Sul,0,0
+2,ADM-Z089,Zona Sul,0,0
+2,ADM-Z090,Zona Sul,1,0
+2,ADM-Z091,Zona Sul,0,0
+2,ADM-Z092,Zona Sul,0,0
+2,ADM-Z093,Zona Sul,0,0
+2,ADM-Z094,Zona Sul,0,0
+2,ADM-Z095,Zona Sul,0,0
+2,ADM-Z096,Zona Sul,0,0
+2,ADM-Z097,Zona Sul,0,0
+2,ADM-Z098,Zona Sul,0,0
+2,ADM-Z099,Zona Sul,0,0
+2,ADM-Z100,Zona Sul,0,0
+3,ADM-C001,Centro,1,0
+3,ADM-C002,Centro,0,0
+3,ADM-C003,Centro,0,0
+3,ADM-C004,Centro,1,0
+3,ADM-C005,Centro,0,0
+3,ADM-C006,Centro,0,0
+3,ADM-C007,Centro,0,0
+3,ADM-C008,Centro,0,0
+3,ADM-C009,Centro,0,0
+3,ADM-C010,Centro,0,0
+3,ADM-C011,Centro,0,0
+3,ADM-C012,Centro,0,0
+3,ADM-C013,Centro,0,0
+3,ADM-C014,Centro,0,0
+3,ADM-C015,Centro,0,0
+3,ADM-C016,Centro,0,0
+3,ADM-C017,Centro,0,0
+3,ADM-C018,Centro,0,0
+3,ADM-C019,Centro,0,0
+3,ADM-C020,Centro,0,0
+3,ADM-C021,Centro,0,0
+3,ADM-C022,Centro,0,0
+3,ADM-C023,Centro,0,1
+3,ADM-C024,Centro,0,0
+3,ADM-C025,Centro,0,0
+3,ADM-C026,Centro,0,0
+3,ADM-C027,Centro,0,0
+3,ADM-C028,Centro,0,0
+3,ADM-C029,Centro,0,0
+3,ADM-C030,Centro,0,0
+3,ADM-C031,Centro,0,1
+3,ADM-C032,Centro,0,0
+3,ADM-C033,Centro,0,0
+3,ADM-C034,Centro,0,0
+3,ADM-C035,Centro,0,0
+3,ADM-C036,Centro,0,0
+3,ADM-C037,Centro,0,0
+3,ADM-C038,Centro,0,0
+3,ADM-C039,Centro,0,0
+3,ADM-C040,Centro,0,0
+3,ADM-C041,Centro,0,0
+3,ADM-C042,Centro,0,0
+3,ADM-C043,Centro,0,0
+3,ADM-C044,Centro,0,0
+3,ADM-C045,Centro,0,0
+3,ADM-C046,Centro,0,0
+3,ADM-C047,Centro,0,0
+3,ADM-C048,Centro,0,0
+3,ADM-C049,Centro,0,0
+3,ADM-C050,Centro,0,0
+3,ADM-C051,Centro,0,0
+3,ADM-C052,Centro,0,0
+3,ADM-C053,Centro,0,0
+3,ADM-C054,Centro,0,0
+3,ADM-C055,Centro,0,0
+3,ADM-C056,Centro,0,0
+3,ADM-C057,Centro,0,0
+3,ADM-C058,Centro,0,0
+3,ADM-C059,Centro,0,0
+3,ADM-C060,Centro,0,0
+3,ADM-C061,Centro,0,0
+3,ADM-C062,Centro,0,0
+3,ADM-C063,Centro,0,0
+3,ADM-C064,Centro,0,0
+3,ADM-C065,Centro,0,0
+3,ADM-C066,Centro,0,0
+3,ADM-C067,Centro,0,0
+3,ADM-C068,Centro,0,0
+3,ADM-C069,Centro,0,1
+3,ADM-C070,Centro,0,0
+3,ADM-C071,Centro,0,0
+3,ADM-C072,Centro,0,1
+3,ADM-C073,Centro,1,0
+3,ADM-C074,Centro,0,0
+3,ADM-C075,Centro,0,0
+3,ADM-C076,Centro,0,0
+3,ADM-C077,Centro,1,0
+3,ADM-C078,Centro,0,0
+3,ADM-C079,Centro,0,0
+3,ADM-C080,Centro,0,0
+3,ADM-C081,Centro,0,0
+3,ADM-C082,Centro,0,0
+3,ADM-C083,Centro,0,0
+3,ADM-C084,Centro,0,0
+3,ADM-C085,Centro,0,0
+3,ADM-C086,Centro,0,0
+3,ADM-C087,Centro,0,0
+3,ADM-C088,Centro,0,0
+3,ADM-C089,Centro,0,0
+3,ADM-C090,Centro,0,0
+3,ADM-C091,Centro,0,0
+3,ADM-C092,Centro,0,0
+3,ADM-C093,Centro,0,0
+3,ADM-C094,Centro,0,0
+3,ADM-C095,Centro,0,0
+3,ADM-C096,Centro,0,0
+3,ADM-C097,Centro,0,0
+3,ADM-C098,Centro,0,0
+3,ADM-C099,Centro,0,0
+3,ADM-C100,Centro,0,0
+3,ADM-Z001,Zona Norte,0,0
+3,ADM-Z002,Zona Norte,0,0
+3,ADM-Z003,Zona Norte,0,0
+3,ADM-Z004,Zona Norte,0,0
+3,ADM-Z005,Zona Norte,0,0
+3,ADM-Z006,Zona Norte,0,0
+3,ADM-Z007,Zona Norte,0,0
+3,ADM-Z008,Zona Norte,0,0
+3,ADM-Z009,Zona Norte,0,0
+3,ADM-Z010,Zona Norte,0,1
+3,ADM-Z011,Zona Norte,0,0
+3,ADM-Z012,Zona Norte,1,0
+3,ADM-Z013,Zona Norte,0,0
+3,ADM-Z014,Zona Norte,0,0
+3,ADM-Z015,Zona Norte,0,1
+3,ADM-Z016,Zona Norte,0,0
+3,ADM-Z017,Zona Norte,0,0
+3,ADM-Z018,Zona Norte,0,0
+3,ADM-Z019,Zona Norte,0,0
+3,ADM-Z020,Zona Norte,0,0
+3,ADM-Z021,Zona Norte,1,0
+3,ADM-Z022,Zona Norte,0,0
+3,ADM-Z023,Zona Norte,0,0
+3,ADM-Z024,Zona Norte,0,0
+3,ADM-Z025,Zona Norte,0,0
+3,ADM-Z026,Zona Norte,1,0
+3,ADM-Z027,Zona Norte,0,1
+3,ADM-Z028,Zona Norte,0,0
+3,ADM-Z029,Zona Norte,0,0
+3,ADM-Z030,Zona Norte,0,1
+3,ADM-Z031,Zona Norte,0,0
+3,ADM-Z032,Zona Norte,0,0
+3,ADM-Z033,Zona Norte,0,0
+3,ADM-Z034,Zona Norte,0,0
+3,ADM-Z035,Zona Norte,0,0
+3,ADM-Z036,Zona Norte,0,0
+3,ADM-Z037,Zona Norte,0,0
+3,ADM-Z038,Zona Norte,1,0
+3,ADM-Z039,Zona Norte,1,0
+3,ADM-Z040,Zona Norte,0,0
+3,ADM-Z041,Zona Norte,0,0
+3,ADM-Z042,Zona Norte,0,0
+3,ADM-Z043,Zona Norte,0,0
+3,ADM-Z044,Zona Norte,0,0
+3,ADM-Z045,Zona Norte,0,0
+3,ADM-Z046,Zona Norte,0,0
+3,ADM-Z047,Zona Norte,0,0
+3,ADM-Z048,Zona Norte,0,1
+3,ADM-Z049,Zona Norte,0,0
+3,ADM-Z050,Zona Norte,0,0
+3,ADM-Z051,Zona Norte,0,0
+3,ADM-Z052,Zona Norte,0,0
+3,ADM-Z053,Zona Norte,0,0
+3,ADM-Z054,Zona Norte,0,0
+3,ADM-Z055,Zona Norte,0,0
+3,ADM-Z056,Zona Norte,0,0
+3,ADM-Z057,Zona Norte,0,0
+3,ADM-Z058,Zona Norte,0,0
+3,ADM-Z059,Zona Norte,0,0
+3,ADM-Z060,Zona Norte,0,0
+3,ADM-Z061,Zona Norte,0,0
+3,ADM-Z062,Zona Norte,0,0
+3,ADM-Z063,Zona Norte,0,0
+3,ADM-Z064,Zona Norte,0,0
+3,ADM-Z065,Zona Norte,0,0
+3,ADM-Z066,Zona Norte,0,0
+3,ADM-Z067,Zona Norte,0,0
+3,ADM-Z068,Zona Norte,0,0
+3,ADM-Z069,Zona Norte,0,0
+3,ADM-Z070,Zona Norte,0,0
+3,ADM-Z071,Zona Norte,0,0
+3,ADM-Z072,Zona Norte,0,0
+3,ADM-Z073,Zona Norte,0,0
+3,ADM-Z074,Zona Norte,0,0
+3,ADM-Z075,Zona Norte,0,0
+3,ADM-Z076,Zona Norte,0,0
+3,ADM-Z077,Zona Norte,0,0
+3,ADM-Z078,Zona Norte,0,0
+3,ADM-Z079,Zona Norte,0,0
+3,ADM-Z080,Zona Norte,0,0
+3,ADM-Z081,Zona Norte,0,0
+3,ADM-Z082,Zona Norte,0,0
+3,ADM-Z083,Zona Norte,0,0
+3,ADM-Z084,Zona Norte,0,0
+3,ADM-Z085,Zona Norte,0,0
+3,ADM-Z086,Zona Norte,0,0
+3,ADM-Z087,Zona Norte,0,0
+3,ADM-Z088,Zona Norte,0,0
+3,ADM-Z089,Zona Norte,0,0
+3,ADM-Z090,Zona Norte,0,0
+3,ADM-Z091,Zona Norte,0,0
+3,ADM-Z092,Zona Norte,0,0
+3,ADM-Z093,Zona Norte,0,0
+3,ADM-Z094,Zona Norte,0,0
+3,ADM-Z095,Zona Norte,0,0
+3,ADM-Z096,Zona Norte,0,0
+3,ADM-Z097,Zona Norte,0,0
+3,ADM-Z098,Zona Norte,0,0
+3,ADM-Z099,Zona Norte,0,0
+3,ADM-Z100,Zona Norte,0,0
+3,ADM-Z001,Zona Sul,0,0
+3,ADM-Z002,Zona Sul,0,0
+3,ADM-Z003,Zona Sul,0,0
+3,ADM-Z004,Zona Sul,0,0
+3,ADM-Z005,Zona Sul,0,0
+3,ADM-Z006,Zona Sul,0,0
+3,ADM-Z007,Zona Sul,0,0
+3,ADM-Z008,Zona Sul,0,0
+3,ADM-Z009,Zona Sul,0,0
+3,ADM-Z010,Zona Sul,0,0
+3,ADM-Z011,Zona Sul,0,0
+3,ADM-Z012,Zona Sul,0,0
+3,ADM-Z013,Zona Sul,0,0
+3,ADM-Z014,Zona Sul,0,0
+3,ADM-Z015,Zona Sul,0,0
+3,ADM-Z016,Zona Sul,0,0
+3,ADM-Z017,Zona Sul,0,0
+3,ADM-Z018,Zona Sul,0,0
+3,ADM-Z019,Zona Sul,0,0
+3,ADM-Z020,Zona Sul,0,0
+3,ADM-Z021,Zona Sul,0,0
+3,ADM-Z022,Zona Sul,0,0
+3,ADM-Z023,Zona Sul,0,0
+3,ADM-Z024,Zona Sul,0,0
+3,ADM-Z025,Zona Sul,1,0
+3,ADM-Z026,Zona Sul,0,0
+3,ADM-Z027,Zona Sul,0,0
+3,ADM-Z028,Zona Sul,0,0
+3,ADM-Z029,Zona Sul,0,0
+3,ADM-Z030,Zona Sul,0,0
+3,ADM-Z031,Zona Sul,0,0
+3,ADM-Z032,Zona Sul,0,1
+3,ADM-Z033,Zona Sul,0,0
+3,ADM-Z034,Zona Sul,0,0
+3,ADM-Z035,Zona Sul,0,0
+3,ADM-Z036,Zona Sul,0,0
+3,ADM-Z037,Zona Sul,0,1
+3,ADM-Z038,Zona Sul,0,0
+3,ADM-Z039,Zona Sul,0,0
+3,ADM-Z040,Zona Sul,0,0
+3,ADM-Z041,Zona Sul,0,0
+3,ADM-Z042,Zona Sul,0,0
+3,ADM-Z043,Zona Sul,0,0
+3,ADM-Z044,Zona Sul,1,0
+3,ADM-Z045,Zona Sul,0,0
+3,ADM-Z046,Zona Sul,0,0
+3,ADM-Z047,Zona Sul,0,0
+3,ADM-Z048,Zona Sul,0,0
+3,ADM-Z049,Zona Sul,0,0
+3,ADM-Z050,Zona Sul,0,0
+3,ADM-Z051,Zona Sul,0,0
+3,ADM-Z052,Zona Sul,0,0
+3,ADM-Z053,Zona Sul,0,0
+3,ADM-Z054,Zona Sul,0,0
+3,ADM-Z055,Zona Sul,0,0
+3,ADM-Z056,Zona Sul,0,0
+3,ADM-Z057,Zona Sul,0,0
+3,ADM-Z058,Zona Sul,0,0
+3,ADM-Z059,Zona Sul,0,0
+3,ADM-Z060,Zona Sul,0,0
+3,ADM-Z061,Zona Sul,0,0
+3,ADM-Z062,Zona Sul,0,0
+3,ADM-Z063,Zona Sul,0,0
+3,ADM-Z064,Zona Sul,0,0
+3,ADM-Z065,Zona Sul,0,0
+3,ADM-Z066,Zona Sul,0,0
+3,ADM-Z067,Zona Sul,0,0
+3,ADM-Z068,Zona Sul,0,0
+3,ADM-Z069,Zona Sul,0,0
+3,ADM-Z070,Zona Sul,0,0
+3,ADM-Z071,Zona Sul,0,0
+3,ADM-Z072,Zona Sul,0,0
+3,ADM-Z073,Zona Sul,0,0
+3,ADM-Z074,Zona Sul,0,0
+3,ADM-Z075,Zona Sul,0,0
+3,ADM-Z076,Zona Sul,0,0
+3,ADM-Z077,Zona Sul,0,0
+3,ADM-Z078,Zona Sul,0,0
+3,ADM-Z079,Zona Sul,0,0
+3,ADM-Z080,Zona Sul,1,0
+3,ADM-Z081,Zona Sul,0,0
+3,ADM-Z082,Zona Sul,0,0
+3,ADM-Z083,Zona Sul,0,0
+3,ADM-Z084,Zona Sul,0,0
+3,ADM-Z085,Zona Sul,0,0
+3,ADM-Z086,Zona Sul,0,0
+3,ADM-Z087,Zona Sul,1,0
+3,ADM-Z088,Zona Sul,1,0
+3,ADM-Z089,Zona Sul,0,0
+3,ADM-Z090,Zona Sul,0,0
+3,ADM-Z091,Zona Sul,0,0
+3,ADM-Z092,Zona Sul,0,0
+3,ADM-Z093,Zona Sul,0,1
+3,ADM-Z094,Zona Sul,0,0
+3,ADM-Z095,Zona Sul,0,0
+3,ADM-Z096,Zona Sul,0,0
+3,ADM-Z097,Zona Sul,0,0
+3,ADM-Z098,Zona Sul,0,0
+3,ADM-Z099,Zona Sul,0,0
+3,ADM-Z100,Zona Sul,0,0
+4,ADM-C001,Centro,0,1
+4,ADM-C002,Centro,0,0
+4,ADM-C003,Centro,0,0
+4,ADM-C004,Centro,0,0
+4,ADM-C005,Centro,0,0
+4,ADM-C006,Centro,0,0
+4,ADM-C007,Centro,0,0
+4,ADM-C008,Centro,0,0
+4,ADM-C009,Centro,0,0
+4,ADM-C010,Centro,1,0
+4,ADM-C011,Centro,0,0
+4,ADM-C012,Centro,1,0
+4,ADM-C013,Centro,1,0
+4,ADM-C014,Centro,0,0
+4,ADM-C015,Centro,1,0
+4,ADM-C016,Centro,0,0
+4,ADM-C017,Centro,0,0
+4,ADM-C018,Centro,0,0
+4,ADM-C019,Centro,0,0
+4,ADM-C020,Centro,0,0
+4,ADM-C021,Centro,0,1
+4,ADM-C022,Centro,0,0
+4,ADM-C023,Centro,0,0
+4,ADM-C024,Centro,0,0
+4,ADM-C025,Centro,0,0
+4,ADM-C026,Centro,0,0
+4,ADM-C027,Centro,0,0
+4,ADM-C028,Centro,0,0
+4,ADM-C029,Centro,0,0
+4,ADM-C030,Centro,0,0
+4,ADM-C031,Centro,0,0
+4,ADM-C032,Centro,0,0
+4,ADM-C033,Centro,0,0
+4,ADM-C034,Centro,0,0
+4,ADM-C035,Centro,0,0
+4,ADM-C036,Centro,0,0
+4,ADM-C037,Centro,0,0
+4,ADM-C038,Centro,0,0
+4,ADM-C039,Centro,0,0
+4,ADM-C040,Centro,0,0
+4,ADM-C041,Centro,0,0
+4,ADM-C042,Centro,0,0
+4,ADM-C043,Centro,0,0
+4,ADM-C044,Centro,0,0
+4,ADM-C045,Centro,0,1
+4,ADM-C046,Centro,0,0
+4,ADM-C047,Centro,0,0
+4,ADM-C048,Centro,0,0
+4,ADM-C049,Centro,0,0
+4,ADM-C050,Centro,0,0
+4,ADM-C051,Centro,0,0
+4,ADM-C052,Centro,0,0
+4,ADM-C053,Centro,0,0
+4,ADM-C054,Centro,0,0
+4,ADM-C055,Centro,0,0
+4,ADM-C056,Centro,0,0
+4,ADM-C057,Centro,0,0
+4,ADM-C058,Centro,1,0
+4,ADM-C059,Centro,0,0
+4,ADM-C060,Centro,0,0
+4,ADM-C061,Centro,0,0
+4,ADM-C062,Centro,0,0
+4,ADM-C063,Centro,0,0
+4,ADM-C064,Centro,0,0
+4,ADM-C065,Centro,0,0
+4,ADM-C066,Centro,0,0
+4,ADM-C067,Centro,0,0
+4,ADM-C068,Centro,0,0
+4,ADM-C069,Centro,0,0
+4,ADM-C070,Centro,0,0
+4,ADM-C071,Centro,0,1
+4,ADM-C072,Centro,0,0
+4,ADM-C073,Centro,0,0
+4,ADM-C074,Centro,0,0
+4,ADM-C075,Centro,0,0
+4,ADM-C076,Centro,0,0
+4,ADM-C077,Centro,0,0
+4,ADM-C078,Centro,0,0
+4,ADM-C079,Centro,0,0
+4,ADM-C080,Centro,0,0
+4,ADM-C081,Centro,0,0
+4,ADM-C082,Centro,0,0
+4,ADM-C083,Centro,0,0
+4,ADM-C084,Centro,0,0
+4,ADM-C085,Centro,0,0
+4,ADM-C086,Centro,0,0
+4,ADM-C087,Centro,0,0
+4,ADM-C088,Centro,0,0
+4,ADM-C089,Centro,0,0
+4,ADM-C090,Centro,0,0
+4,ADM-C091,Centro,0,0
+4,ADM-C092,Centro,0,0
+4,ADM-C093,Centro,0,0
+4,ADM-C094,Centro,0,0
+4,ADM-C095,Centro,0,0
+4,ADM-C096,Centro,0,0
+4,ADM-C097,Centro,0,0
+4,ADM-C098,Centro,0,0
+4,ADM-C099,Centro,0,0
+4,ADM-C100,Centro,0,1
+4,ADM-Z001,Zona Norte,0,0
+4,ADM-Z002,Zona Norte,0,0
+4,ADM-Z003,Zona Norte,0,0
+4,ADM-Z004,Zona Norte,0,0
+4,ADM-Z005,Zona Norte,0,0
+4,ADM-Z006,Zona Norte,0,0
+4,ADM-Z007,Zona Norte,0,0
+4,ADM-Z008,Zona Norte,0,0
+4,ADM-Z009,Zona Norte,0,0
+4,ADM-Z010,Zona Norte,0,0
+4,ADM-Z011,Zona Norte,0,0
+4,ADM-Z012,Zona Norte,0,0
+4,ADM-Z013,Zona Norte,0,0
+4,ADM-Z014,Zona Norte,0,1
+4,ADM-Z015,Zona Norte,0,0
+4,ADM-Z016,Zona Norte,0,0
+4,ADM-Z017,Zona Norte,0,0
+4,ADM-Z018,Zona Norte,0,0
+4,ADM-Z019,Zona Norte,0,0
+4,ADM-Z020,Zona Norte,0,0
+4,ADM-Z021,Zona Norte,0,0
+4,ADM-Z022,Zona Norte,0,0
+4,ADM-Z023,Zona Norte,0,0
+4,ADM-Z024,Zona Norte,0,0
+4,ADM-Z025,Zona Norte,1,0
+4,ADM-Z026,Zona Norte,0,0
+4,ADM-Z027,Zona Norte,0,0
+4,ADM-Z028,Zona Norte,1,0
+4,ADM-Z029,Zona Norte,0,0
+4,ADM-Z030,Zona Norte,0,0
+4,ADM-Z031,Zona Norte,0,0
+4,ADM-Z032,Zona Norte,0,0
+4,ADM-Z033,Zona Norte,0,0
+4,ADM-Z034,Zona Norte,0,0
+4,ADM-Z035,Zona Norte,0,0
+4,ADM-Z036,Zona Norte,0,0
+4,ADM-Z037,Zona Norte,0,1
+4,ADM-Z038,Zona Norte,0,0
+4,ADM-Z039,Zona Norte,0,0
+4,ADM-Z040,Zona Norte,0,0
+4,ADM-Z041,Zona Norte,1,0
+4,ADM-Z042,Zona Norte,1,0
+4,ADM-Z043,Zona Norte,1,0
+4,ADM-Z044,Zona Norte,0,0
+4,ADM-Z045,Zona Norte,0,0
+4,ADM-Z046,Zona Norte,1,0
+4,ADM-Z047,Zona Norte,0,0
+4,ADM-Z048,Zona Norte,0,0
+4,ADM-Z049,Zona Norte,0,0
+4,ADM-Z050,Zona Norte,0,0
+4,ADM-Z051,Zona Norte,1,0
+4,ADM-Z052,Zona Norte,0,0
+4,ADM-Z053,Zona Norte,0,0
+4,ADM-Z054,Zona Norte,0,0
+4,ADM-Z055,Zona Norte,0,0
+4,ADM-Z056,Zona Norte,0,0
+4,ADM-Z057,Zona Norte,0,0
+4,ADM-Z058,Zona Norte,0,0
+4,ADM-Z059,Zona Norte,0,0
+4,ADM-Z060,Zona Norte,0,0
+4,ADM-Z061,Zona Norte,0,0
+4,ADM-Z062,Zona Norte,0,0
+4,ADM-Z063,Zona Norte,0,0
+4,ADM-Z064,Zona Norte,0,0
+4,ADM-Z065,Zona Norte,0,0
+4,ADM-Z066,Zona Norte,1,0
+4,ADM-Z067,Zona Norte,0,0
+4,ADM-Z068,Zona Norte,0,0
+4,ADM-Z069,Zona Norte,0,0
+4,ADM-Z070,Zona Norte,0,0
+4,ADM-Z071,Zona Norte,1,0
+4,ADM-Z072,Zona Norte,0,0
+4,ADM-Z073,Zona Norte,0,0
+4,ADM-Z074,Zona Norte,1,0
+4,ADM-Z075,Zona Norte,0,0
+4,ADM-Z076,Zona Norte,0,0
+4,ADM-Z077,Zona Norte,0,0
+4,ADM-Z078,Zona Norte,1,0
+4,ADM-Z079,Zona Norte,0,0
+4,ADM-Z080,Zona Norte,0,0
+4,ADM-Z081,Zona Norte,0,0
+4,ADM-Z082,Zona Norte,1,0
+4,ADM-Z083,Zona Norte,1,0
+4,ADM-Z084,Zona Norte,0,0
+4,ADM-Z085,Zona Norte,0,0
+4,ADM-Z086,Zona Norte,0,0
+4,ADM-Z087,Zona Norte,0,0
+4,ADM-Z088,Zona Norte,0,0
+4,ADM-Z089,Zona Norte,0,0
+4,ADM-Z090,Zona Norte,0,0
+4,ADM-Z091,Zona Norte,0,0
+4,ADM-Z092,Zona Norte,0,0
+4,ADM-Z093,Zona Norte,0,0
+4,ADM-Z094,Zona Norte,0,0
+4,ADM-Z095,Zona Norte,0,0
+4,ADM-Z096,Zona Norte,0,0
+4,ADM-Z097,Zona Norte,0,0
+4,ADM-Z098,Zona Norte,0,0
+4,ADM-Z099,Zona Norte,0,0
+4,ADM-Z100,Zona Norte,0,0
+4,ADM-Z001,Zona Sul,0,0
+4,ADM-Z002,Zona Sul,0,1
+4,ADM-Z003,Zona Sul,0,0
+4,ADM-Z004,Zona Sul,0,0
+4,ADM-Z005,Zona Sul,0,0
+4,ADM-Z006,Zona Sul,0,0
+4,ADM-Z007,Zona Sul,0,0
+4,ADM-Z008,Zona Sul,0,0
+4,ADM-Z009,Zona Sul,0,0
+4,ADM-Z010,Zona Sul,0,0
+4,ADM-Z011,Zona Sul,0,0
+4,ADM-Z012,Zona Sul,0,0
+4,ADM-Z013,Zona Sul,1,0
+4,ADM-Z014,Zona Sul,0,0
+4,ADM-Z015,Zona Sul,0,0
+4,ADM-Z016,Zona Sul,0,0
+4,ADM-Z017,Zona Sul,1,0
+4,ADM-Z018,Zona Sul,0,0
+4,ADM-Z019,Zona Sul,0,0
+4,ADM-Z020,Zona Sul,0,0
+4,ADM-Z021,Zona Sul,0,0
+4,ADM-Z022,Zona Sul,0,0
+4,ADM-Z023,Zona Sul,0,0
+4,ADM-Z024,Zona Sul,0,0
+4,ADM-Z025,Zona Sul,1,0
+4,ADM-Z026,Zona Sul,0,0
+4,ADM-Z027,Zona Sul,0,0
+4,ADM-Z028,Zona Sul,0,0
+4,ADM-Z029,Zona Sul,0,0
+4,ADM-Z030,Zona Sul,0,0
+4,ADM-Z031,Zona Sul,0,0
+4,ADM-Z032,Zona Sul,0,0
+4,ADM-Z033,Zona Sul,0,0
+4,ADM-Z034,Zona Sul,0,0
+4,ADM-Z035,Zona Sul,0,0
+4,ADM-Z036,Zona Sul,0,0
+4,ADM-Z037,Zona Sul,0,0
+4,ADM-Z038,Zona Sul,0,0
+4,ADM-Z039,Zona Sul,0,0
+4,ADM-Z040,Zona Sul,0,0
+4,ADM-Z041,Zona Sul,0,1
+4,ADM-Z042,Zona Sul,0,1
+4,ADM-Z043,Zona Sul,0,0
+4,ADM-Z044,Zona Sul,0,0
+4,ADM-Z045,Zona Sul,0,0
+4,ADM-Z046,Zona Sul,0,0
+4,ADM-Z047,Zona Sul,0,0
+4,ADM-Z048,Zona Sul,0,0
+4,ADM-Z049,Zona Sul,0,1
+4,ADM-Z050,Zona Sul,0,0
+4,ADM-Z051,Zona Sul,0,0
+4,ADM-Z052,Zona Sul,0,0
+4,ADM-Z053,Zona Sul,0,0
+4,ADM-Z054,Zona Sul,0,0
+4,ADM-Z055,Zona Sul,0,0
+4,ADM-Z056,Zona Sul,0,0
+4,ADM-Z057,Zona Sul,0,0
+4,ADM-Z058,Zona Sul,0,0
+4,ADM-Z059,Zona Sul,0,0
+4,ADM-Z060,Zona Sul,0,0
+4,ADM-Z061,Zona Sul,0,0
+4,ADM-Z062,Zona Sul,0,0
+4,ADM-Z063,Zona Sul,0,0
+4,ADM-Z064,Zona Sul,0,0
+4,ADM-Z065,Zona Sul,0,0
+4,ADM-Z066,Zona Sul,0,0
+4,ADM-Z067,Zona Sul,0,0
+4,ADM-Z068,Zona Sul,0,0
+4,ADM-Z069,Zona Sul,1,0
+4,ADM-Z070,Zona Sul,0,0
+4,ADM-Z071,Zona Sul,0,0
+4,ADM-Z072,Zona Sul,0,0
+4,ADM-Z073,Zona Sul,0,0
+4,ADM-Z074,Zona Sul,0,0
+4,ADM-Z075,Zona Sul,0,0
+4,ADM-Z076,Zona Sul,0,0
+4,ADM-Z077,Zona Sul,0,0
+4,ADM-Z078,Zona Sul,0,0
+4,ADM-Z079,Zona Sul,1,0
+4,ADM-Z080,Zona Sul,0,0
+4,ADM-Z081,Zona Sul,0,1
+4,ADM-Z082,Zona Sul,0,0
+4,ADM-Z083,Zona Sul,0,0
+4,ADM-Z084,Zona Sul,0,0
+4,ADM-Z085,Zona Sul,0,0
+4,ADM-Z086,Zona Sul,0,0
+4,ADM-Z087,Zona Sul,0,0
+4,ADM-Z088,Zona Sul,0,0
+4,ADM-Z089,Zona Sul,0,0
+4,ADM-Z090,Zona Sul,0,0
+4,ADM-Z091,Zona Sul,0,0
+4,ADM-Z092,Zona Sul,0,0
+4,ADM-Z093,Zona Sul,0,0
+4,ADM-Z094,Zona Sul,0,0
+4,ADM-Z095,Zona Sul,0,0
+4,ADM-Z096,Zona Sul,1,0
+4,ADM-Z097,Zona Sul,0,0
+4,ADM-Z098,Zona Sul,0,0
+4,ADM-Z099,Zona Sul,0,0
+4,ADM-Z100,Zona Sul,0,0
+5,ADM-C001,Centro,0,0
+5,ADM-C002,Centro,0,0
+5,ADM-C003,Centro,0,0
+5,ADM-C004,Centro,0,0
+5,ADM-C005,Centro,0,0
+5,ADM-C006,Centro,0,0
+5,ADM-C007,Centro,0,0
+5,ADM-C008,Centro,0,0
+5,ADM-C009,Centro,0,0
+5,ADM-C010,Centro,1,0
+5,ADM-C011,Centro,0,0
+5,ADM-C012,Centro,1,0
+5,ADM-C013,Centro,0,0
+5,ADM-C014,Centro,0,0
+5,ADM-C015,Centro,0,0
+5,ADM-C016,Centro,0,0
+5,ADM-C017,Centro,0,0
+5,ADM-C018,Centro,0,0
+5,ADM-C019,Centro,0,0
+5,ADM-C020,Centro,0,0
+5,ADM-C021,Centro,0,0
+5,ADM-C022,Centro,0,0
+5,ADM-C023,Centro,0,0
+5,ADM-C024,Centro,0,1
+5,ADM-C025,Centro,0,0
+5,ADM-C026,Centro,0,0
+5,ADM-C027,Centro,0,0
+5,ADM-C028,Centro,0,0
+5,ADM-C029,Centro,0,0
+5,ADM-C030,Centro,0,0
+5,ADM-C031,Centro,0,0
+5,ADM-C032,Centro,0,0
+5,ADM-C033,Centro,0,0
+5,ADM-C034,Centro,0,0
+5,ADM-C035,Centro,1,0
+5,ADM-C036,Centro,0,0
+5,ADM-C037,Centro,0,0
+5,ADM-C038,Centro,0,0
+5,ADM-C039,Centro,0,0
+5,ADM-C040,Centro,0,0
+5,ADM-C041,Centro,0,0
+5,ADM-C042,Centro,0,0
+5,ADM-C043,Centro,0,0
+5,ADM-C044,Centro,0,0
+5,ADM-C045,Centro,0,0
+5,ADM-C046,Centro,0,0
+5,ADM-C047,Centro,0,0
+5,ADM-C048,Centro,0,0
+5,ADM-C049,Centro,0,0
+5,ADM-C050,Centro,0,0
+5,ADM-C051,Centro,0,0
+5,ADM-C052,Centro,1,0
+5,ADM-C053,Centro,0,0
+5,ADM-C054,Centro,0,0
+5,ADM-C055,Centro,0,0
+5,ADM-C056,Centro,0,0
+5,ADM-C057,Centro,0,0
+5,ADM-C058,Centro,0,0
+5,ADM-C059,Centro,0,0
+5,ADM-C060,Centro,0,0
+5,ADM-C061,Centro,0,0
+5,ADM-C062,Centro,0,0
+5,ADM-C063,Centro,0,0
+5,ADM-C064,Centro,0,0
+5,ADM-C065,Centro,0,0
+5,ADM-C066,Centro,0,0
+5,ADM-C067,Centro,0,1
+5,ADM-C068,Centro,0,0
+5,ADM-C069,Centro,0,0
+5,ADM-C070,Centro,0,0
+5,ADM-C071,Centro,0,0
+5,ADM-C072,Centro,0,0
+5,ADM-C073,Centro,0,0
+5,ADM-C074,Centro,0,0
+5,ADM-C075,Centro,0,0
+5,ADM-C076,Centro,0,1
+5,ADM-C077,Centro,0,0
+5,ADM-C078,Centro,0,0
+5,ADM-C079,Centro,0,0
+5,ADM-C080,Centro,0,0
+5,ADM-C081,Centro,1,0
+5,ADM-C082,Centro,0,0
+5,ADM-C083,Centro,0,0
+5,ADM-C084,Centro,0,0
+5,ADM-C085,Centro,0,0
+5,ADM-C086,Centro,0,0
+5,ADM-C087,Centro,0,0
+5,ADM-C088,Centro,0,0
+5,ADM-C089,Centro,0,0
+5,ADM-C090,Centro,0,0
+5,ADM-C091,Centro,0,0
+5,ADM-C092,Centro,0,0
+5,ADM-C093,Centro,0,0
+5,ADM-C094,Centro,0,0
+5,ADM-C095,Centro,0,0
+5,ADM-C096,Centro,0,0
+5,ADM-C097,Centro,0,0
+5,ADM-C098,Centro,0,0
+5,ADM-C099,Centro,0,0
+5,ADM-C100,Centro,0,0
+5,ADM-Z001,Zona Norte,0,0
+5,ADM-Z002,Zona Norte,0,0
+5,ADM-Z003,Zona Norte,0,0
+5,ADM-Z004,Zona Norte,0,0
+5,ADM-Z005,Zona Norte,0,0
+5,ADM-Z006,Zona Norte,0,0
+5,ADM-Z007,Zona Norte,0,0
+5,ADM-Z008,Zona Norte,0,0
+5,ADM-Z009,Zona Norte,0,0
+5,ADM-Z010,Zona Norte,0,0
+5,ADM-Z011,Zona Norte,0,0
+5,ADM-Z012,Zona Norte,0,0
+5,ADM-Z013,Zona Norte,0,0
+5,ADM-Z014,Zona Norte,0,0
+5,ADM-Z015,Zona Norte,0,0
+5,ADM-Z016,Zona Norte,0,0
+5,ADM-Z017,Zona Norte,0,0
+5,ADM-Z018,Zona Norte,0,0
+5,ADM-Z019,Zona Norte,0,0
+5,ADM-Z020,Zona Norte,1,0
+5,ADM-Z021,Zona Norte,0,0
+5,ADM-Z022,Zona Norte,0,0
+5,ADM-Z023,Zona Norte,0,0
+5,ADM-Z024,Zona Norte,0,0
+5,ADM-Z025,Zona Norte,0,0
+5,ADM-Z026,Zona Norte,0,0
+5,ADM-Z027,Zona Norte,0,0
+5,ADM-Z028,Zona Norte,0,0
+5,ADM-Z029,Zona Norte,0,0
+5,ADM-Z030,Zona Norte,0,0
+5,ADM-Z031,Zona Norte,0,0
+5,ADM-Z032,Zona Norte,0,1
+5,ADM-Z033,Zona Norte,0,0
+5,ADM-Z034,Zona Norte,0,1
+5,ADM-Z035,Zona Norte,0,0
+5,ADM-Z036,Zona Norte,0,0
+5,ADM-Z037,Zona Norte,0,0
+5,ADM-Z038,Zona Norte,1,0
+5,ADM-Z039,Zona Norte,0,0
+5,ADM-Z040,Zona Norte,0,0
+5,ADM-Z041,Zona Norte,0,0
+5,ADM-Z042,Zona Norte,0,0
+5,ADM-Z043,Zona Norte,0,0
+5,ADM-Z044,Zona Norte,0,0
+5,ADM-Z045,Zona Norte,0,0
+5,ADM-Z046,Zona Norte,0,0
+5,ADM-Z047,Zona Norte,1,0
+5,ADM-Z048,Zona Norte,1,0
+5,ADM-Z049,Zona Norte,0,0
+5,ADM-Z050,Zona Norte,0,0
+5,ADM-Z051,Zona Norte,0,0
+5,ADM-Z052,Zona Norte,0,0
+5,ADM-Z053,Zona Norte,0,0
+5,ADM-Z054,Zona Norte,0,0
+5,ADM-Z055,Zona Norte,0,0
+5,ADM-Z056,Zona Norte,0,1
+5,ADM-Z057,Zona Norte,0,0
+5,ADM-Z058,Zona Norte,0,0
+5,ADM-Z059,Zona Norte,0,0
+5,ADM-Z060,Zona Norte,0,0
+5,ADM-Z061,Zona Norte,0,0
+5,ADM-Z062,Zona Norte,0,0
+5,ADM-Z063,Zona Norte,0,0
+5,ADM-Z064,Zona Norte,0,0
+5,ADM-Z065,Zona Norte,0,0
+5,ADM-Z066,Zona Norte,0,0
+5,ADM-Z067,Zona Norte,0,0
+5,ADM-Z068,Zona Norte,0,0
+5,ADM-Z069,Zona Norte,0,0
+5,ADM-Z070,Zona Norte,0,0
+5,ADM-Z071,Zona Norte,0,0
+5,ADM-Z072,Zona Norte,0,0
+5,ADM-Z073,Zona Norte,0,0
+5,ADM-Z074,Zona Norte,0,0
+5,ADM-Z075,Zona Norte,0,0
+5,ADM-Z076,Zona Norte,0,0
+5,ADM-Z077,Zona Norte,0,0
+5,ADM-Z078,Zona Norte,0,0
+5,ADM-Z079,Zona Norte,0,0
+5,ADM-Z080,Zona Norte,0,0
+5,ADM-Z081,Zona Norte,0,0
+5,ADM-Z082,Zona Norte,0,0
+5,ADM-Z083,Zona Norte,0,0
+5,ADM-Z084,Zona Norte,0,0
+5,ADM-Z085,Zona Norte,0,0
+5,ADM-Z086,Zona Norte,1,0
+5,ADM-Z087,Zona Norte,0,0
+5,ADM-Z088,Zona Norte,0,0
+5,ADM-Z089,Zona Norte,0,1
+5,ADM-Z090,Zona Norte,0,0
+5,ADM-Z091,Zona Norte,0,0
+5,ADM-Z092,Zona Norte,0,0
+5,ADM-Z093,Zona Norte,0,0
+5,ADM-Z094,Zona Norte,0,0
+5,ADM-Z095,Zona Norte,0,1
+5,ADM-Z096,Zona Norte,0,0
+5,ADM-Z097,Zona Norte,0,0
+5,ADM-Z098,Zona Norte,0,0
+5,ADM-Z099,Zona Norte,0,0
+5,ADM-Z100,Zona Norte,0,0
+5,ADM-Z001,Zona Sul,0,0
+5,ADM-Z002,Zona Sul,0,0
+5,ADM-Z003,Zona Sul,0,0
+5,ADM-Z004,Zona Sul,0,0
+5,ADM-Z005,Zona Sul,0,0
+5,ADM-Z006,Zona Sul,0,0
+5,ADM-Z007,Zona Sul,0,0
+5,ADM-Z008,Zona Sul,0,0
+5,ADM-Z009,Zona Sul,0,0
+5,ADM-Z010,Zona Sul,0,0
+5,ADM-Z011,Zona Sul,0,0
+5,ADM-Z012,Zona Sul,1,0
+5,ADM-Z013,Zona Sul,0,0
+5,ADM-Z014,Zona Sul,1,0
+5,ADM-Z015,Zona Sul,0,0
+5,ADM-Z016,Zona Sul,0,0
+5,ADM-Z017,Zona Sul,0,0
+5,ADM-Z018,Zona Sul,0,0
+5,ADM-Z019,Zona Sul,0,0
+5,ADM-Z020,Zona Sul,0,0
+5,ADM-Z021,Zona Sul,0,0
+5,ADM-Z022,Zona Sul,0,0
+5,ADM-Z023,Zona Sul,0,0
+5,ADM-Z024,Zona Sul,0,0
+5,ADM-Z025,Zona Sul,0,0
+5,ADM-Z026,Zona Sul,0,0
+5,ADM-Z027,Zona Sul,0,0
+5,ADM-Z028,Zona Sul,0,0
+5,ADM-Z029,Zona Sul,0,0
+5,ADM-Z030,Zona Sul,0,0
+5,ADM-Z031,Zona Sul,0,0
+5,ADM-Z032,Zona Sul,0,0
+5,ADM-Z033,Zona Sul,0,0
+5,ADM-Z034,Zona Sul,1,0
+5,ADM-Z035,Zona Sul,0,0
+5,ADM-Z036,Zona Sul,0,0
+5,ADM-Z037,Zona Sul,0,0
+5,ADM-Z038,Zona Sul,0,0
+5,ADM-Z039,Zona Sul,0,0
+5,ADM-Z040,Zona Sul,0,0
+5,ADM-Z041,Zona Sul,0,1
+5,ADM-Z042,Zona Sul,0,0
+5,ADM-Z043,Zona Sul,0,0
+5,ADM-Z044,Zona Sul,0,0
+5,ADM-Z045,Zona Sul,0,0
+5,ADM-Z046,Zona Sul,0,0
+5,ADM-Z047,Zona Sul,0,0
+5,ADM-Z048,Zona Sul,0,0
+5,ADM-Z049,Zona Sul,0,1
+5,ADM-Z050,Zona Sul,0,0
+5,ADM-Z051,Zona Sul,1,0
+5,ADM-Z052,Zona Sul,0,0
+5,ADM-Z053,Zona Sul,0,1
+5,ADM-Z054,Zona Sul,0,0
+5,ADM-Z055,Zona Sul,0,0
+5,ADM-Z056,Zona Sul,0,0
+5,ADM-Z057,Zona Sul,0,0
+5,ADM-Z058,Zona Sul,0,0
+5,ADM-Z059,Zona Sul,0,0
+5,ADM-Z060,Zona Sul,0,0
+5,ADM-Z061,Zona Sul,0,0
+5,ADM-Z062,Zona Sul,0,0
+5,ADM-Z063,Zona Sul,0,0
+5,ADM-Z064,Zona Sul,0,0
+5,ADM-Z065,Zona Sul,0,0
+5,ADM-Z066,Zona Sul,0,0
+5,ADM-Z067,Zona Sul,0,0
+5,ADM-Z068,Zona Sul,0,0
+5,ADM-Z069,Zona Sul,0,0
+5,ADM-Z070,Zona Sul,0,0
+5,ADM-Z071,Zona Sul,0,0
+5,ADM-Z072,Zona Sul,0,0
+5,ADM-Z073,Zona Sul,0,0
+5,ADM-Z074,Zona Sul,0,0
+5,ADM-Z075,Zona Sul,0,0
+5,ADM-Z076,Zona Sul,0,0
+5,ADM-Z077,Zona Sul,0,0
+5,ADM-Z078,Zona Sul,0,0
+5,ADM-Z079,Zona Sul,0,0
+5,ADM-Z080,Zona Sul,0,0
+5,ADM-Z081,Zona Sul,0,0
+5,ADM-Z082,Zona Sul,0,0
+5,ADM-Z083,Zona Sul,0,0
+5,ADM-Z084,Zona Sul,0,0
+5,ADM-Z085,Zona Sul,0,0
+5,ADM-Z086,Zona Sul,0,0
+5,ADM-Z087,Zona Sul,0,0
+5,ADM-Z088,Zona Sul,0,0
+5,ADM-Z089,Zona Sul,0,0
+5,ADM-Z090,Zona Sul,0,0
+5,ADM-Z091,Zona Sul,1,0
+5,ADM-Z092,Zona Sul,0,0
+5,ADM-Z093,Zona Sul,0,0
+5,ADM-Z094,Zona Sul,1,0
+5,ADM-Z095,Zona Sul,0,0
+5,ADM-Z096,Zona Sul,0,0
+5,ADM-Z097,Zona Sul,0,0
+5,ADM-Z098,Zona Sul,0,0
+5,ADM-Z099,Zona Sul,0,1
+5,ADM-Z100,Zona Sul,0,0
+6,ADM-C001,Centro,0,0
+6,ADM-C002,Centro,0,0
+6,ADM-C003,Centro,0,0
+6,ADM-C004,Centro,0,0
+6,ADM-C005,Centro,1,0
+6,ADM-C006,Centro,0,0
+6,ADM-C007,Centro,0,0
+6,ADM-C008,Centro,0,0
+6,ADM-C009,Centro,0,1
+6,ADM-C010,Centro,0,0
+6,ADM-C011,Centro,0,0
+6,ADM-C012,Centro,0,0
+6,ADM-C013,Centro,1,0
+6,ADM-C014,Centro,0,0
+6,ADM-C015,Centro,0,0
+6,ADM-C016,Centro,1,0
+6,ADM-C017,Centro,0,0
+6,ADM-C018,Centro,0,0
+6,ADM-C019,Centro,0,0
+6,ADM-C020,Centro,0,0
+6,ADM-C021,Centro,0,0
+6,ADM-C022,Centro,0,0
+6,ADM-C023,Centro,0,0
+6,ADM-C024,Centro,0,0
+6,ADM-C025,Centro,0,0
+6,ADM-C026,Centro,0,0
+6,ADM-C027,Centro,0,0
+6,ADM-C028,Centro,0,0
+6,ADM-C029,Centro,0,0
+6,ADM-C030,Centro,0,0
+6,ADM-C031,Centro,0,0
+6,ADM-C032,Centro,0,0
+6,ADM-C033,Centro,0,0
+6,ADM-C034,Centro,0,0
+6,ADM-C035,Centro,0,0
+6,ADM-C036,Centro,0,0
+6,ADM-C037,Centro,0,0
+6,ADM-C038,Centro,0,0
+6,ADM-C039,Centro,0,0
+6,ADM-C040,Centro,0,0
+6,ADM-C041,Centro,0,0
+6,ADM-C042,Centro,0,0
+6,ADM-C043,Centro,0,0
+6,ADM-C044,Centro,0,0
+6,ADM-C045,Centro,0,0
+6,ADM-C046,Centro,0,0
+6,ADM-C047,Centro,0,0
+6,ADM-C048,Centro,0,0
+6,ADM-C049,Centro,0,0
+6,ADM-C050,Centro,0,0
+6,ADM-C051,Centro,0,0
+6,ADM-C052,Centro,0,0
+6,ADM-C053,Centro,1,0
+6,ADM-C054,Centro,0,0
+6,ADM-C055,Centro,0,0
+6,ADM-C056,Centro,0,0
+6,ADM-C057,Centro,0,0
+6,ADM-C058,Centro,0,0
+6,ADM-C059,Centro,0,0
+6,ADM-C060,Centro,0,0
+6,ADM-C061,Centro,0,1
+6,ADM-C062,Centro,0,0
+6,ADM-C063,Centro,0,0
+6,ADM-C064,Centro,0,0
+6,ADM-C065,Centro,0,0
+6,ADM-C066,Centro,0,0
+6,ADM-C067,Centro,0,0
+6,ADM-C068,Centro,0,0
+6,ADM-C069,Centro,0,0
+6,ADM-C070,Centro,0,0
+6,ADM-C071,Centro,0,0
+6,ADM-C072,Centro,0,0
+6,ADM-C073,Centro,0,0
+6,ADM-C074,Centro,0,0
+6,ADM-C075,Centro,0,0
+6,ADM-C076,Centro,0,0
+6,ADM-C077,Centro,0,0
+6,ADM-C078,Centro,0,0
+6,ADM-C079,Centro,0,0
+6,ADM-C080,Centro,0,0
+6,ADM-C081,Centro,0,0
+6,ADM-C082,Centro,0,0
+6,ADM-C083,Centro,0,0
+6,ADM-C084,Centro,0,0
+6,ADM-C085,Centro,0,0
+6,ADM-C086,Centro,0,0
+6,ADM-C087,Centro,0,1
+6,ADM-C088,Centro,0,0
+6,ADM-C089,Centro,0,0
+6,ADM-C090,Centro,0,0
+6,ADM-C091,Centro,0,0
+6,ADM-C092,Centro,0,1
+6,ADM-C093,Centro,0,0
+6,ADM-C094,Centro,0,0
+6,ADM-C095,Centro,0,0
+6,ADM-C096,Centro,0,0
+6,ADM-C097,Centro,0,0
+6,ADM-C098,Centro,0,0
+6,ADM-C099,Centro,0,0
+6,ADM-C100,Centro,0,0
+6,ADM-Z001,Zona Norte,0,0
+6,ADM-Z002,Zona Norte,0,0
+6,ADM-Z003,Zona Norte,0,0
+6,ADM-Z004,Zona Norte,0,0
+6,ADM-Z005,Zona Norte,0,1
+6,ADM-Z006,Zona Norte,0,0
+6,ADM-Z007,Zona Norte,1,0
+6,ADM-Z008,Zona Norte,0,0
+6,ADM-Z009,Zona Norte,0,0
+6,ADM-Z010,Zona Norte,0,0
+6,ADM-Z011,Zona Norte,0,0
+6,ADM-Z012,Zona Norte,0,0
+6,ADM-Z013,Zona Norte,0,0
+6,ADM-Z014,Zona Norte,0,0
+6,ADM-Z015,Zona Norte,0,0
+6,ADM-Z016,Zona Norte,0,0
+6,ADM-Z017,Zona Norte,0,0
+6,ADM-Z018,Zona Norte,0,0
+6,ADM-Z019,Zona Norte,0,0
+6,ADM-Z020,Zona Norte,0,0
+6,ADM-Z021,Zona Norte,0,0
+6,ADM-Z022,Zona Norte,0,0
+6,ADM-Z023,Zona Norte,0,0
+6,ADM-Z024,Zona Norte,0,1
+6,ADM-Z025,Zona Norte,0,0
+6,ADM-Z026,Zona Norte,0,0
+6,ADM-Z027,Zona Norte,0,1
+6,ADM-Z028,Zona Norte,0,0
+6,ADM-Z029,Zona Norte,0,0
+6,ADM-Z030,Zona Norte,0,0
+6,ADM-Z031,Zona Norte,0,0
+6,ADM-Z032,Zona Norte,0,0
+6,ADM-Z033,Zona Norte,0,0
+6,ADM-Z034,Zona Norte,0,0
+6,ADM-Z035,Zona Norte,0,0
+6,ADM-Z036,Zona Norte,0,0
+6,ADM-Z037,Zona Norte,0,0
+6,ADM-Z038,Zona Norte,0,0
+6,ADM-Z039,Zona Norte,0,0
+6,ADM-Z040,Zona Norte,0,0
+6,ADM-Z041,Zona Norte,0,0
+6,ADM-Z042,Zona Norte,0,0
+6,ADM-Z043,Zona Norte,0,0
+6,ADM-Z044,Zona Norte,0,0
+6,ADM-Z045,Zona Norte,0,0
+6,ADM-Z046,Zona Norte,0,0
+6,ADM-Z047,Zona Norte,0,0
+6,ADM-Z048,Zona Norte,0,0
+6,ADM-Z049,Zona Norte,0,0
+6,ADM-Z050,Zona Norte,0,0
+6,ADM-Z051,Zona Norte,0,0
+6,ADM-Z052,Zona Norte,0,0
+6,ADM-Z053,Zona Norte,0,0
+6,ADM-Z054,Zona Norte,0,0
+6,ADM-Z055,Zona Norte,0,0
+6,ADM-Z056,Zona Norte,0,0
+6,ADM-Z057,Zona Norte,0,0
+6,ADM-Z058,Zona Norte,0,0
+6,ADM-Z059,Zona Norte,0,0
+6,ADM-Z060,Zona Norte,0,0
+6,ADM-Z061,Zona Norte,0,0
+6,ADM-Z062,Zona Norte,0,0
+6,ADM-Z063,Zona Norte,0,0
+6,ADM-Z064,Zona Norte,0,0
+6,ADM-Z065,Zona Norte,0,0
+6,ADM-Z066,Zona Norte,0,0
+6,ADM-Z067,Zona Norte,1,0
+6,ADM-Z068,Zona Norte,0,0
+6,ADM-Z069,Zona Norte,0,0
+6,ADM-Z070,Zona Norte,0,0
+6,ADM-Z071,Zona Norte,0,0
+6,ADM-Z072,Zona Norte,0,0
+6,ADM-Z073,Zona Norte,0,0
+6,ADM-Z074,Zona Norte,0,0
+6,ADM-Z075,Zona Norte,0,0
+6,ADM-Z076,Zona Norte,0,0
+6,ADM-Z077,Zona Norte,0,0
+6,ADM-Z078,Zona Norte,0,0
+6,ADM-Z079,Zona Norte,0,0
+6,ADM-Z080,Zona Norte,1,0
+6,ADM-Z081,Zona Norte,0,0
+6,ADM-Z082,Zona Norte,0,0
+6,ADM-Z083,Zona Norte,0,0
+6,ADM-Z084,Zona Norte,0,1
+6,ADM-Z085,Zona Norte,1,0
+6,ADM-Z086,Zona Norte,0,0
+6,ADM-Z087,Zona Norte,0,0
+6,ADM-Z088,Zona Norte,0,0
+6,ADM-Z089,Zona Norte,0,0
+6,ADM-Z090,Zona Norte,0,0
+6,ADM-Z091,Zona Norte,0,0
+6,ADM-Z092,Zona Norte,0,0
+6,ADM-Z093,Zona Norte,0,0
+6,ADM-Z094,Zona Norte,0,0
+6,ADM-Z095,Zona Norte,0,0
+6,ADM-Z096,Zona Norte,0,0
+6,ADM-Z097,Zona Norte,0,0
+6,ADM-Z098,Zona Norte,0,0
+6,ADM-Z099,Zona Norte,0,0
+6,ADM-Z100,Zona Norte,0,0
+6,ADM-Z001,Zona Sul,0,0
+6,ADM-Z002,Zona Sul,0,0
+6,ADM-Z003,Zona Sul,0,0
+6,ADM-Z004,Zona Sul,0,0
+6,ADM-Z005,Zona Sul,0,0
+6,ADM-Z006,Zona Sul,0,0
+6,ADM-Z007,Zona Sul,0,0
+6,ADM-Z008,Zona Sul,0,0
+6,ADM-Z009,Zona Sul,0,1
+6,ADM-Z010,Zona Sul,0,0
+6,ADM-Z011,Zona Sul,0,0
+6,ADM-Z012,Zona Sul,0,0
+6,ADM-Z013,Zona Sul,0,0
+6,ADM-Z014,Zona Sul,0,0
+6,ADM-Z015,Zona Sul,0,0
+6,ADM-Z016,Zona Sul,0,0
+6,ADM-Z017,Zona Sul,0,0
+6,ADM-Z018,Zona Sul,0,0
+6,ADM-Z019,Zona Sul,0,0
+6,ADM-Z020,Zona Sul,1,0
+6,ADM-Z021,Zona Sul,0,0
+6,ADM-Z022,Zona Sul,0,0
+6,ADM-Z023,Zona Sul,0,1
+6,ADM-Z024,Zona Sul,0,0
+6,ADM-Z025,Zona Sul,0,0
+6,ADM-Z026,Zona Sul,0,0
+6,ADM-Z027,Zona Sul,0,0
+6,ADM-Z028,Zona Sul,0,0
+6,ADM-Z029,Zona Sul,0,0
+6,ADM-Z030,Zona Sul,0,0
+6,ADM-Z031,Zona Sul,1,0
+6,ADM-Z032,Zona Sul,0,0
+6,ADM-Z033,Zona Sul,0,0
+6,ADM-Z034,Zona Sul,0,0
+6,ADM-Z035,Zona Sul,0,0
+6,ADM-Z036,Zona Sul,0,0
+6,ADM-Z037,Zona Sul,0,0
+6,ADM-Z038,Zona Sul,0,0
+6,ADM-Z039,Zona Sul,0,0
+6,ADM-Z040,Zona Sul,0,0
+6,ADM-Z041,Zona Sul,0,0
+6,ADM-Z042,Zona Sul,0,0
+6,ADM-Z043,Zona Sul,0,0
+6,ADM-Z044,Zona Sul,0,0
+6,ADM-Z045,Zona Sul,0,0
+6,ADM-Z046,Zona Sul,0,0
+6,ADM-Z047,Zona Sul,0,0
+6,ADM-Z048,Zona Sul,0,0
+6,ADM-Z049,Zona Sul,0,0
+6,ADM-Z050,Zona Sul,0,0
+6,ADM-Z051,Zona Sul,0,0
+6,ADM-Z052,Zona Sul,0,0
+6,ADM-Z053,Zona Sul,0,0
+6,ADM-Z054,Zona Sul,0,0
+6,ADM-Z055,Zona Sul,0,0
+6,ADM-Z056,Zona Sul,0,0
+6,ADM-Z057,Zona Sul,0,0
+6,ADM-Z058,Zona Sul,0,0
+6,ADM-Z059,Zona Sul,0,0
+6,ADM-Z060,Zona Sul,0,0
+6,ADM-Z061,Zona Sul,0,0
+6,ADM-Z062,Zona Sul,0,0
+6,ADM-Z063,Zona Sul,0,0
+6,ADM-Z064,Zona Sul,0,0
+6,ADM-Z065,Zona Sul,0,0
+6,ADM-Z066,Zona Sul,0,0
+6,ADM-Z067,Zona Sul,0,0
+6,ADM-Z068,Zona Sul,0,0
+6,ADM-Z069,Zona Sul,0,0
+6,ADM-Z070,Zona Sul,0,0
+6,ADM-Z071,Zona Sul,0,0
+6,ADM-Z072,Zona Sul,0,1
+6,ADM-Z073,Zona Sul,0,0
+6,ADM-Z074,Zona Sul,0,0
+6,ADM-Z075,Zona Sul,0,0
+6,ADM-Z076,Zona Sul,0,0
+6,ADM-Z077,Zona Sul,1,0
+6,ADM-Z078,Zona Sul,0,0
+6,ADM-Z079,Zona Sul,0,0
+6,ADM-Z080,Zona Sul,0,0
+6,ADM-Z081,Zona Sul,0,0
+6,ADM-Z082,Zona Sul,0,0
+6,ADM-Z083,Zona Sul,0,0
+6,ADM-Z084,Zona Sul,0,0
+6,ADM-Z085,Zona Sul,0,0
+6,ADM-Z086,Zona Sul,0,0
+6,ADM-Z087,Zona Sul,0,0
+6,ADM-Z088,Zona Sul,0,0
+6,ADM-Z089,Zona Sul,0,0
+6,ADM-Z090,Zona Sul,0,0
+6,ADM-Z091,Zona Sul,0,0
+6,ADM-Z092,Zona Sul,0,0
+6,ADM-Z093,Zona Sul,0,0
+6,ADM-Z094,Zona Sul,0,0
+6,ADM-Z095,Zona Sul,1,0
+6,ADM-Z096,Zona Sul,0,0
+6,ADM-Z097,Zona Sul,0,0
+6,ADM-Z098,Zona Sul,0,0
+6,ADM-Z099,Zona Sul,1,0
+6,ADM-Z100,Zona Sul,0,0
+7,ADM-C001,Centro,0,0
+7,ADM-C002,Centro,0,0
+7,ADM-C003,Centro,0,0
+7,ADM-C004,Centro,0,0
+7,ADM-C005,Centro,0,0
+7,ADM-C006,Centro,0,0
+7,ADM-C007,Centro,0,0
+7,ADM-C008,Centro,0,0
+7,ADM-C009,Centro,0,0
+7,ADM-C010,Centro,0,0
+7,ADM-C011,Centro,0,0
+7,ADM-C012,Centro,0,0
+7,ADM-C013,Centro,0,0
+7,ADM-C014,Centro,0,0
+7,ADM-C015,Centro,0,1
+7,ADM-C016,Centro,0,0
+7,ADM-C017,Centro,0,0
+7,ADM-C018,Centro,0,0
+7,ADM-C019,Centro,0,0
+7,ADM-C020,Centro,0,0
+7,ADM-C021,Centro,0,0
+7,ADM-C022,Centro,0,0
+7,ADM-C023,Centro,0,0
+7,ADM-C024,Centro,0,0
+7,ADM-C025,Centro,0,0
+7,ADM-C026,Centro,0,0
+7,ADM-C027,Centro,0,0
+7,ADM-C028,Centro,0,0
+7,ADM-C029,Centro,0,0
+7,ADM-C030,Centro,0,0
+7,ADM-C031,Centro,0,0
+7,ADM-C032,Centro,0,0
+7,ADM-C033,Centro,0,0
+7,ADM-C034,Centro,0,0
+7,ADM-C035,Centro,0,0
+7,ADM-C036,Centro,0,0
+7,ADM-C037,Centro,0,0
+7,ADM-C038,Centro,1,0
+7,ADM-C039,Centro,0,0
+7,ADM-C040,Centro,0,0
+7,ADM-C041,Centro,0,0
+7,ADM-C042,Centro,0,0
+7,ADM-C043,Centro,0,0
+7,ADM-C044,Centro,0,0
+7,ADM-C045,Centro,0,0
+7,ADM-C046,Centro,0,0
+7,ADM-C047,Centro,0,0
+7,ADM-C048,Centro,0,0
+7,ADM-C049,Centro,0,0
+7,ADM-C050,Centro,0,0
+7,ADM-C051,Centro,0,0
+7,ADM-C052,Centro,0,0
+7,ADM-C053,Centro,0,0
+7,ADM-C054,Centro,0,0
+7,ADM-C055,Centro,0,0
+7,ADM-C056,Centro,0,0
+7,ADM-C057,Centro,0,0
+7,ADM-C058,Centro,0,0
+7,ADM-C059,Centro,0,0
+7,ADM-C060,Centro,0,0
+7,ADM-C061,Centro,0,0
+7,ADM-C062,Centro,0,0
+7,ADM-C063,Centro,0,0
+7,ADM-C064,Centro,0,0
+7,ADM-C065,Centro,0,0
+7,ADM-C066,Centro,0,0
+7,ADM-C067,Centro,0,0
+7,ADM-C068,Centro,0,0
+7,ADM-C069,Centro,0,0
+7,ADM-C070,Centro,0,0
+7,ADM-C071,Centro,0,1
+7,ADM-C072,Centro,0,1
+7,ADM-C073,Centro,0,0
+7,ADM-C074,Centro,0,0
+7,ADM-C075,Centro,0,0
+7,ADM-C076,Centro,0,0
+7,ADM-C077,Centro,0,0
+7,ADM-C078,Centro,0,0
+7,ADM-C079,Centro,0,1
+7,ADM-C080,Centro,0,0
+7,ADM-C081,Centro,0,0
+7,ADM-C082,Centro,0,0
+7,ADM-C083,Centro,0,0
+7,ADM-C084,Centro,1,0
+7,ADM-C085,Centro,1,0
+7,ADM-C086,Centro,0,0
+7,ADM-C087,Centro,0,0
+7,ADM-C088,Centro,0,0
+7,ADM-C089,Centro,0,0
+7,ADM-C090,Centro,0,0
+7,ADM-C091,Centro,0,0
+7,ADM-C092,Centro,0,0
+7,ADM-C093,Centro,0,0
+7,ADM-C094,Centro,1,0
+7,ADM-C095,Centro,0,0
+7,ADM-C096,Centro,0,0
+7,ADM-C097,Centro,0,0
+7,ADM-C098,Centro,0,0
+7,ADM-C099,Centro,1,0
+7,ADM-C100,Centro,0,0
+7,ADM-Z001,Zona Norte,0,0
+7,ADM-Z002,Zona Norte,0,0
+7,ADM-Z003,Zona Norte,0,0
+7,ADM-Z004,Zona Norte,0,0
+7,ADM-Z005,Zona Norte,0,0
+7,ADM-Z006,Zona Norte,0,0
+7,ADM-Z007,Zona Norte,0,0
+7,ADM-Z008,Zona Norte,0,0
+7,ADM-Z009,Zona Norte,0,0
+7,ADM-Z010,Zona Norte,0,0
+7,ADM-Z011,Zona Norte,0,0
+7,ADM-Z012,Zona Norte,0,0
+7,ADM-Z013,Zona Norte,0,0
+7,ADM-Z014,Zona Norte,0,0
+7,ADM-Z015,Zona Norte,0,0
+7,ADM-Z016,Zona Norte,0,0
+7,ADM-Z017,Zona Norte,0,0
+7,ADM-Z018,Zona Norte,0,0
+7,ADM-Z019,Zona Norte,0,0
+7,ADM-Z020,Zona Norte,0,0
+7,ADM-Z021,Zona Norte,0,0
+7,ADM-Z022,Zona Norte,0,0
+7,ADM-Z023,Zona Norte,0,0
+7,ADM-Z024,Zona Norte,0,0
+7,ADM-Z025,Zona Norte,0,0
+7,ADM-Z026,Zona Norte,0,0
+7,ADM-Z027,Zona Norte,0,0
+7,ADM-Z028,Zona Norte,0,0
+7,ADM-Z029,Zona Norte,0,0
+7,ADM-Z030,Zona Norte,0,0
+7,ADM-Z031,Zona Norte,0,0
+7,ADM-Z032,Zona Norte,0,0
+7,ADM-Z033,Zona Norte,0,0
+7,ADM-Z034,Zona Norte,0,0
+7,ADM-Z035,Zona Norte,0,0
+7,ADM-Z036,Zona Norte,0,0
+7,ADM-Z037,Zona Norte,0,0
+7,ADM-Z038,Zona Norte,0,0
+7,ADM-Z039,Zona Norte,0,0
+7,ADM-Z040,Zona Norte,0,0
+7,ADM-Z041,Zona Norte,0,0
+7,ADM-Z042,Zona Norte,1,0
+7,ADM-Z043,Zona Norte,0,0
+7,ADM-Z044,Zona Norte,0,0
+7,ADM-Z045,Zona Norte,0,0
+7,ADM-Z046,Zona Norte,0,0
+7,ADM-Z047,Zona Norte,0,0
+7,ADM-Z048,Zona Norte,0,0
+7,ADM-Z049,Zona Norte,0,0
+7,ADM-Z050,Zona Norte,0,0
+7,ADM-Z051,Zona Norte,0,0
+7,ADM-Z052,Zona Norte,0,0
+7,ADM-Z053,Zona Norte,0,0
+7,ADM-Z054,Zona Norte,1,0
+7,ADM-Z055,Zona Norte,0,0
+7,ADM-Z056,Zona Norte,0,0
+7,ADM-Z057,Zona Norte,0,0
+7,ADM-Z058,Zona Norte,0,0
+7,ADM-Z059,Zona Norte,0,0
+7,ADM-Z060,Zona Norte,1,0
+7,ADM-Z061,Zona Norte,0,0
+7,ADM-Z062,Zona Norte,0,0
+7,ADM-Z063,Zona Norte,0,0
+7,ADM-Z064,Zona Norte,0,0
+7,ADM-Z065,Zona Norte,0,1
+7,ADM-Z066,Zona Norte,0,0
+7,ADM-Z067,Zona Norte,0,0
+7,ADM-Z068,Zona Norte,0,0
+7,ADM-Z069,Zona Norte,0,1
+7,ADM-Z070,Zona Norte,0,0
+7,ADM-Z071,Zona Norte,0,0
+7,ADM-Z072,Zona Norte,0,0
+7,ADM-Z073,Zona Norte,0,0
+7,ADM-Z074,Zona Norte,0,0
+7,ADM-Z075,Zona Norte,0,0
+7,ADM-Z076,Zona Norte,0,0
+7,ADM-Z077,Zona Norte,0,0
+7,ADM-Z078,Zona Norte,0,0
+7,ADM-Z079,Zona Norte,0,0
+7,ADM-Z080,Zona Norte,0,0
+7,ADM-Z081,Zona Norte,0,0
+7,ADM-Z082,Zona Norte,0,1
+7,ADM-Z083,Zona Norte,0,0
+7,ADM-Z084,Zona Norte,0,0
+7,ADM-Z085,Zona Norte,0,0
+7,ADM-Z086,Zona Norte,0,0
+7,ADM-Z087,Zona Norte,0,0
+7,ADM-Z088,Zona Norte,0,0
+7,ADM-Z089,Zona Norte,0,0
+7,ADM-Z090,Zona Norte,0,0
+7,ADM-Z091,Zona Norte,1,0
+7,ADM-Z092,Zona Norte,0,0
+7,ADM-Z093,Zona Norte,0,0
+7,ADM-Z094,Zona Norte,0,0
+7,ADM-Z095,Zona Norte,0,0
+7,ADM-Z096,Zona Norte,0,0
+7,ADM-Z097,Zona Norte,0,0
+7,ADM-Z098,Zona Norte,1,0
+7,ADM-Z099,Zona Norte,0,0
+7,ADM-Z100,Zona Norte,0,0
+7,ADM-Z001,Zona Sul,0,0
+7,ADM-Z002,Zona Sul,0,0
+7,ADM-Z003,Zona Sul,0,0
+7,ADM-Z004,Zona Sul,1,0
+7,ADM-Z005,Zona Sul,0,0
+7,ADM-Z006,Zona Sul,0,0
+7,ADM-Z007,Zona Sul,0,0
+7,ADM-Z008,Zona Sul,0,0
+7,ADM-Z009,Zona Sul,0,0
+7,ADM-Z010,Zona Sul,0,0
+7,ADM-Z011,Zona Sul,0,0
+7,ADM-Z012,Zona Sul,0,0
+7,ADM-Z013,Zona Sul,0,0
+7,ADM-Z014,Zona Sul,0,0
+7,ADM-Z015,Zona Sul,0,0
+7,ADM-Z016,Zona Sul,0,0
+7,ADM-Z017,Zona Sul,0,0
+7,ADM-Z018,Zona Sul,0,0
+7,ADM-Z019,Zona Sul,0,0
+7,ADM-Z020,Zona Sul,0,0
+7,ADM-Z021,Zona Sul,0,0
+7,ADM-Z022,Zona Sul,0,0
+7,ADM-Z023,Zona Sul,1,0
+7,ADM-Z024,Zona Sul,0,0
+7,ADM-Z025,Zona Sul,0,0
+7,ADM-Z026,Zona Sul,0,0
+7,ADM-Z027,Zona Sul,0,1
+7,ADM-Z028,Zona Sul,0,0
+7,ADM-Z029,Zona Sul,0,0
+7,ADM-Z030,Zona Sul,0,0
+7,ADM-Z031,Zona Sul,0,0
+7,ADM-Z032,Zona Sul,0,0
+7,ADM-Z033,Zona Sul,0,0
+7,ADM-Z034,Zona Sul,0,0
+7,ADM-Z035,Zona Sul,0,0
+7,ADM-Z036,Zona Sul,0,0
+7,ADM-Z037,Zona Sul,0,0
+7,ADM-Z038,Zona Sul,0,0
+7,ADM-Z039,Zona Sul,0,0
+7,ADM-Z040,Zona Sul,0,0
+7,ADM-Z041,Zona Sul,1,0
+7,ADM-Z042,Zona Sul,0,1
+7,ADM-Z043,Zona Sul,0,0
+7,ADM-Z044,Zona Sul,0,0
+7,ADM-Z045,Zona Sul,0,0
+7,ADM-Z046,Zona Sul,0,0
+7,ADM-Z047,Zona Sul,0,0
+7,ADM-Z048,Zona Sul,0,0
+7,ADM-Z049,Zona Sul,0,0
+7,ADM-Z050,Zona Sul,0,0
+7,ADM-Z051,Zona Sul,0,0
+7,ADM-Z052,Zona Sul,0,0
+7,ADM-Z053,Zona Sul,0,0
+7,ADM-Z054,Zona Sul,0,0
+7,ADM-Z055,Zona Sul,0,0
+7,ADM-Z056,Zona Sul,0,0
+7,ADM-Z057,Zona Sul,0,0
+7,ADM-Z058,Zona Sul,0,0
+7,ADM-Z059,Zona Sul,0,0
+7,ADM-Z060,Zona Sul,0,0
+7,ADM-Z061,Zona Sul,0,0
+7,ADM-Z062,Zona Sul,0,0
+7,ADM-Z063,Zona Sul,0,0
+7,ADM-Z064,Zona Sul,0,0
+7,ADM-Z065,Zona Sul,0,0
+7,ADM-Z066,Zona Sul,0,0
+7,ADM-Z067,Zona Sul,0,0
+7,ADM-Z068,Zona Sul,0,0
+7,ADM-Z069,Zona Sul,0,0
+7,ADM-Z070,Zona Sul,0,0
+7,ADM-Z071,Zona Sul,0,0
+7,ADM-Z072,Zona Sul,0,0
+7,ADM-Z073,Zona Sul,0,0
+7,ADM-Z074,Zona Sul,0,0
+7,ADM-Z075,Zona Sul,0,0
+7,ADM-Z076,Zona Sul,0,0
+7,ADM-Z077,Zona Sul,0,0
+7,ADM-Z078,Zona Sul,0,0
+7,ADM-Z079,Zona Sul,0,0
+7,ADM-Z080,Zona Sul,0,1
+7,ADM-Z081,Zona Sul,0,0
+7,ADM-Z082,Zona Sul,0,0
+7,ADM-Z083,Zona Sul,0,0
+7,ADM-Z084,Zona Sul,0,0
+7,ADM-Z085,Zona Sul,0,0
+7,ADM-Z086,Zona Sul,0,0
+7,ADM-Z087,Zona Sul,0,0
+7,ADM-Z088,Zona Sul,0,0
+7,ADM-Z089,Zona Sul,0,0
+7,ADM-Z090,Zona Sul,0,0
+7,ADM-Z091,Zona Sul,0,0
+7,ADM-Z092,Zona Sul,0,1
+7,ADM-Z093,Zona Sul,0,0
+7,ADM-Z094,Zona Sul,0,0
+7,ADM-Z095,Zona Sul,0,0
+7,ADM-Z096,Zona Sul,0,0
+7,ADM-Z097,Zona Sul,0,0
+7,ADM-Z098,Zona Sul,0,0
+7,ADM-Z099,Zona Sul,0,0
+7,ADM-Z100,Zona Sul,0,0
+8,ADM-C001,Centro,0,0
+8,ADM-C002,Centro,0,0
+8,ADM-C003,Centro,0,0
+8,ADM-C004,Centro,0,0
+8,ADM-C005,Centro,0,0
+8,ADM-C006,Centro,0,0
+8,ADM-C007,Centro,0,0
+8,ADM-C008,Centro,0,0
+8,ADM-C009,Centro,0,0
+8,ADM-C010,Centro,0,0
+8,ADM-C011,Centro,0,0
+8,ADM-C012,Centro,0,0
+8,ADM-C013,Centro,0,0
+8,ADM-C014,Centro,0,0
+8,ADM-C015,Centro,0,0
+8,ADM-C016,Centro,0,0
+8,ADM-C017,Centro,0,0
+8,ADM-C018,Centro,0,0
+8,ADM-C019,Centro,0,0
+8,ADM-C020,Centro,0,0
+8,ADM-C021,Centro,0,0
+8,ADM-C022,Centro,0,0
+8,ADM-C023,Centro,0,0
+8,ADM-C024,Centro,0,0
+8,ADM-C025,Centro,0,0
+8,ADM-C026,Centro,0,0
+8,ADM-C027,Centro,0,0
+8,ADM-C028,Centro,0,0
+8,ADM-C029,Centro,0,0
+8,ADM-C030,Centro,1,0
+8,ADM-C031,Centro,0,0
+8,ADM-C032,Centro,0,0
+8,ADM-C033,Centro,0,0
+8,ADM-C034,Centro,0,0
+8,ADM-C035,Centro,0,0
+8,ADM-C036,Centro,0,0
+8,ADM-C037,Centro,1,0
+8,ADM-C038,Centro,0,0
+8,ADM-C039,Centro,0,0
+8,ADM-C040,Centro,0,0
+8,ADM-C041,Centro,0,0
+8,ADM-C042,Centro,0,0
+8,ADM-C043,Centro,0,0
+8,ADM-C044,Centro,0,0
+8,ADM-C045,Centro,0,0
+8,ADM-C046,Centro,0,0
+8,ADM-C047,Centro,0,0
+8,ADM-C048,Centro,0,0
+8,ADM-C049,Centro,0,0
+8,ADM-C050,Centro,0,0
+8,ADM-C051,Centro,0,1
+8,ADM-C052,Centro,0,0
+8,ADM-C053,Centro,0,0
+8,ADM-C054,Centro,0,0
+8,ADM-C055,Centro,0,0
+8,ADM-C056,Centro,0,0
+8,ADM-C057,Centro,0,0
+8,ADM-C058,Centro,0,0
+8,ADM-C059,Centro,0,0
+8,ADM-C060,Centro,0,0
+8,ADM-C061,Centro,0,0
+8,ADM-C062,Centro,0,0
+8,ADM-C063,Centro,0,0
+8,ADM-C064,Centro,0,0
+8,ADM-C065,Centro,0,0
+8,ADM-C066,Centro,0,0
+8,ADM-C067,Centro,0,0
+8,ADM-C068,Centro,0,0
+8,ADM-C069,Centro,0,0
+8,ADM-C070,Centro,0,0
+8,ADM-C071,Centro,0,0
+8,ADM-C072,Centro,0,0
+8,ADM-C073,Centro,0,0
+8,ADM-C074,Centro,0,0
+8,ADM-C075,Centro,0,0
+8,ADM-C076,Centro,0,0
+8,ADM-C077,Centro,0,0
+8,ADM-C078,Centro,0,0
+8,ADM-C079,Centro,0,0
+8,ADM-C080,Centro,0,0
+8,ADM-C081,Centro,0,0
+8,ADM-C082,Centro,0,1
+8,ADM-C083,Centro,0,0
+8,ADM-C084,Centro,1,0
+8,ADM-C085,Centro,0,0
+8,ADM-C086,Centro,0,0
+8,ADM-C087,Centro,0,0
+8,ADM-C088,Centro,0,0
+8,ADM-C089,Centro,0,0
+8,ADM-C090,Centro,0,0
+8,ADM-C091,Centro,0,0
+8,ADM-C092,Centro,0,0
+8,ADM-C093,Centro,0,0
+8,ADM-C094,Centro,0,0
+8,ADM-C095,Centro,0,0
+8,ADM-C096,Centro,1,0
+8,ADM-C097,Centro,0,0
+8,ADM-C098,Centro,0,0
+8,ADM-C099,Centro,0,0
+8,ADM-C100,Centro,0,0
+8,ADM-Z001,Zona Norte,1,0
+8,ADM-Z002,Zona Norte,0,0
+8,ADM-Z003,Zona Norte,0,0
+8,ADM-Z004,Zona Norte,0,0
+8,ADM-Z005,Zona Norte,0,0
+8,ADM-Z006,Zona Norte,0,0
+8,ADM-Z007,Zona Norte,0,0
+8,ADM-Z008,Zona Norte,0,0
+8,ADM-Z009,Zona Norte,0,0
+8,ADM-Z010,Zona Norte,0,0
+8,ADM-Z011,Zona Norte,0,0
+8,ADM-Z012,Zona Norte,0,0
+8,ADM-Z013,Zona Norte,0,0
+8,ADM-Z014,Zona Norte,0,0
+8,ADM-Z015,Zona Norte,0,0
+8,ADM-Z016,Zona Norte,0,0
+8,ADM-Z017,Zona Norte,0,0
+8,ADM-Z018,Zona Norte,0,0
+8,ADM-Z019,Zona Norte,0,0
+8,ADM-Z020,Zona Norte,0,0
+8,ADM-Z021,Zona Norte,0,0
+8,ADM-Z022,Zona Norte,0,0
+8,ADM-Z023,Zona Norte,0,0
+8,ADM-Z024,Zona Norte,0,0
+8,ADM-Z025,Zona Norte,0,0
+8,ADM-Z026,Zona Norte,0,0
+8,ADM-Z027,Zona Norte,0,0
+8,ADM-Z028,Zona Norte,0,0
+8,ADM-Z029,Zona Norte,0,0
+8,ADM-Z030,Zona Norte,0,0
+8,ADM-Z031,Zona Norte,0,0
+8,ADM-Z032,Zona Norte,0,0
+8,ADM-Z033,Zona Norte,0,0
+8,ADM-Z034,Zona Norte,0,1
+8,ADM-Z035,Zona Norte,0,0
+8,ADM-Z036,Zona Norte,0,0
+8,ADM-Z037,Zona Norte,0,0
+8,ADM-Z038,Zona Norte,0,0
+8,ADM-Z039,Zona Norte,0,0
+8,ADM-Z040,Zona Norte,0,0
+8,ADM-Z041,Zona Norte,0,0
+8,ADM-Z042,Zona Norte,0,0
+8,ADM-Z043,Zona Norte,0,0
+8,ADM-Z044,Zona Norte,0,0
+8,ADM-Z045,Zona Norte,1,0
+8,ADM-Z046,Zona Norte,0,1
+8,ADM-Z047,Zona Norte,0,0
+8,ADM-Z048,Zona Norte,0,0
+8,ADM-Z049,Zona Norte,0,0
+8,ADM-Z050,Zona Norte,0,0
+8,ADM-Z051,Zona Norte,0,0
+8,ADM-Z052,Zona Norte,0,0
+8,ADM-Z053,Zona Norte,0,0
+8,ADM-Z054,Zona Norte,1,0
+8,ADM-Z055,Zona Norte,0,0
+8,ADM-Z056,Zona Norte,0,0
+8,ADM-Z057,Zona Norte,1,0
+8,ADM-Z058,Zona Norte,0,0
+8,ADM-Z059,Zona Norte,0,0
+8,ADM-Z060,Zona Norte,0,0
+8,ADM-Z061,Zona Norte,0,0
+8,ADM-Z062,Zona Norte,0,0
+8,ADM-Z063,Zona Norte,0,0
+8,ADM-Z064,Zona Norte,0,0
+8,ADM-Z065,Zona Norte,0,0
+8,ADM-Z066,Zona Norte,1,0
+8,ADM-Z067,Zona Norte,0,0
+8,ADM-Z068,Zona Norte,0,0
+8,ADM-Z069,Zona Norte,0,0
+8,ADM-Z070,Zona Norte,0,0
+8,ADM-Z071,Zona Norte,0,0
+8,ADM-Z072,Zona Norte,0,0
+8,ADM-Z073,Zona Norte,0,0
+8,ADM-Z074,Zona Norte,0,0
+8,ADM-Z075,Zona Norte,0,0
+8,ADM-Z076,Zona Norte,0,0
+8,ADM-Z077,Zona Norte,0,0
+8,ADM-Z078,Zona Norte,0,0
+8,ADM-Z079,Zona Norte,0,0
+8,ADM-Z080,Zona Norte,0,1
+8,ADM-Z081,Zona Norte,0,0
+8,ADM-Z082,Zona Norte,0,0
+8,ADM-Z083,Zona Norte,0,0
+8,ADM-Z084,Zona Norte,0,0
+8,ADM-Z085,Zona Norte,0,0
+8,ADM-Z086,Zona Norte,0,0
+8,ADM-Z087,Zona Norte,0,0
+8,ADM-Z088,Zona Norte,0,0
+8,ADM-Z089,Zona Norte,0,0
+8,ADM-Z090,Zona Norte,0,0
+8,ADM-Z091,Zona Norte,0,0
+8,ADM-Z092,Zona Norte,0,0
+8,ADM-Z093,Zona Norte,0,0
+8,ADM-Z094,Zona Norte,0,1
+8,ADM-Z095,Zona Norte,0,0
+8,ADM-Z096,Zona Norte,0,0
+8,ADM-Z097,Zona Norte,0,0
+8,ADM-Z098,Zona Norte,0,0
+8,ADM-Z099,Zona Norte,0,0
+8,ADM-Z100,Zona Norte,0,0
+8,ADM-Z001,Zona Sul,0,0
+8,ADM-Z002,Zona Sul,0,0
+8,ADM-Z003,Zona Sul,1,0
+8,ADM-Z004,Zona Sul,0,0
+8,ADM-Z005,Zona Sul,0,0
+8,ADM-Z006,Zona Sul,0,0
+8,ADM-Z007,Zona Sul,0,0
+8,ADM-Z008,Zona Sul,0,0
+8,ADM-Z009,Zona Sul,0,0
+8,ADM-Z010,Zona Sul,0,0
+8,ADM-Z011,Zona Sul,0,0
+8,ADM-Z012,Zona Sul,0,0
+8,ADM-Z013,Zona Sul,0,0
+8,ADM-Z014,Zona Sul,0,0
+8,ADM-Z015,Zona Sul,0,1
+8,ADM-Z016,Zona Sul,0,0
+8,ADM-Z017,Zona Sul,0,0
+8,ADM-Z018,Zona Sul,0,1
+8,ADM-Z019,Zona Sul,0,0
+8,ADM-Z020,Zona Sul,0,0
+8,ADM-Z021,Zona Sul,0,0
+8,ADM-Z022,Zona Sul,0,0
+8,ADM-Z023,Zona Sul,0,0
+8,ADM-Z024,Zona Sul,1,0
+8,ADM-Z025,Zona Sul,0,0
+8,ADM-Z026,Zona Sul,0,0
+8,ADM-Z027,Zona Sul,0,0
+8,ADM-Z028,Zona Sul,0,0
+8,ADM-Z029,Zona Sul,0,0
+8,ADM-Z030,Zona Sul,0,0
+8,ADM-Z031,Zona Sul,0,0
+8,ADM-Z032,Zona Sul,0,0
+8,ADM-Z033,Zona Sul,0,0
+8,ADM-Z034,Zona Sul,0,0
+8,ADM-Z035,Zona Sul,0,0
+8,ADM-Z036,Zona Sul,0,0
+8,ADM-Z037,Zona Sul,0,0
+8,ADM-Z038,Zona Sul,0,0
+8,ADM-Z039,Zona Sul,0,1
+8,ADM-Z040,Zona Sul,0,0
+8,ADM-Z041,Zona Sul,0,0
+8,ADM-Z042,Zona Sul,0,0
+8,ADM-Z043,Zona Sul,0,0
+8,ADM-Z044,Zona Sul,0,0
+8,ADM-Z045,Zona Sul,0,0
+8,ADM-Z046,Zona Sul,0,0
+8,ADM-Z047,Zona Sul,0,0
+8,ADM-Z048,Zona Sul,0,0
+8,ADM-Z049,Zona Sul,0,0
+8,ADM-Z050,Zona Sul,0,0
+8,ADM-Z051,Zona Sul,0,0
+8,ADM-Z052,Zona Sul,0,0
+8,ADM-Z053,Zona Sul,0,0
+8,ADM-Z054,Zona Sul,0,0
+8,ADM-Z055,Zona Sul,0,0
+8,ADM-Z056,Zona Sul,0,0
+8,ADM-Z057,Zona Sul,0,0
+8,ADM-Z058,Zona Sul,0,0
+8,ADM-Z059,Zona Sul,0,0
+8,ADM-Z060,Zona Sul,0,0
+8,ADM-Z061,Zona Sul,0,0
+8,ADM-Z062,Zona Sul,0,0
+8,ADM-Z063,Zona Sul,0,0
+8,ADM-Z064,Zona Sul,0,0
+8,ADM-Z065,Zona Sul,0,0
+8,ADM-Z066,Zona Sul,0,0
+8,ADM-Z067,Zona Sul,0,0
+8,ADM-Z068,Zona Sul,0,0
+8,ADM-Z069,Zona Sul,0,0
+8,ADM-Z070,Zona Sul,0,0
+8,ADM-Z071,Zona Sul,0,0
+8,ADM-Z072,Zona Sul,0,0
+8,ADM-Z073,Zona Sul,0,0
+8,ADM-Z074,Zona Sul,0,0
+8,ADM-Z075,Zona Sul,0,0
+8,ADM-Z076,Zona Sul,0,0
+8,ADM-Z077,Zona Sul,0,0
+8,ADM-Z078,Zona Sul,0,0
+8,ADM-Z079,Zona Sul,0,0
+8,ADM-Z080,Zona Sul,0,0
+8,ADM-Z081,Zona Sul,0,0
+8,ADM-Z082,Zona Sul,0,0
+8,ADM-Z083,Zona Sul,0,0
+8,ADM-Z084,Zona Sul,0,0
+8,ADM-Z085,Zona Sul,0,0
+8,ADM-Z086,Zona Sul,0,0
+8,ADM-Z087,Zona Sul,0,0
+8,ADM-Z088,Zona Sul,0,0
+8,ADM-Z089,Zona Sul,0,0
+8,ADM-Z090,Zona Sul,0,0
+8,ADM-Z091,Zona Sul,1,0
+8,ADM-Z092,Zona Sul,0,0
+8,ADM-Z093,Zona Sul,0,0
+8,ADM-Z094,Zona Sul,0,0
+8,ADM-Z095,Zona Sul,0,0
+8,ADM-Z096,Zona Sul,0,0
+8,ADM-Z097,Zona Sul,0,0
+8,ADM-Z098,Zona Sul,1,0
+8,ADM-Z099,Zona Sul,0,0
+8,ADM-Z100,Zona Sul,0,0
+9,ADM-C001,Centro,0,0
+9,ADM-C002,Centro,0,0
+9,ADM-C003,Centro,0,0
+9,ADM-C004,Centro,0,0
+9,ADM-C005,Centro,1,0
+9,ADM-C006,Centro,0,0
+9,ADM-C007,Centro,0,0
+9,ADM-C008,Centro,0,0
+9,ADM-C009,Centro,0,0
+9,ADM-C010,Centro,0,0
+9,ADM-C011,Centro,0,0
+9,ADM-C012,Centro,0,0
+9,ADM-C013,Centro,0,0
+9,ADM-C014,Centro,0,0
+9,ADM-C015,Centro,0,0
+9,ADM-C016,Centro,0,0
+9,ADM-C017,Centro,0,1
+9,ADM-C018,Centro,0,0
+9,ADM-C019,Centro,0,0
+9,ADM-C020,Centro,0,0
+9,ADM-C021,Centro,0,0
+9,ADM-C022,Centro,0,0
+9,ADM-C023,Centro,0,0
+9,ADM-C024,Centro,0,0
+9,ADM-C025,Centro,0,0
+9,ADM-C026,Centro,0,0
+9,ADM-C027,Centro,0,0
+9,ADM-C028,Centro,0,0
+9,ADM-C029,Centro,0,0
+9,ADM-C030,Centro,0,0
+9,ADM-C031,Centro,0,0
+9,ADM-C032,Centro,0,0
+9,ADM-C033,Centro,0,0
+9,ADM-C034,Centro,0,0
+9,ADM-C035,Centro,0,0
+9,ADM-C036,Centro,0,0
+9,ADM-C037,Centro,0,0
+9,ADM-C038,Centro,0,0
+9,ADM-C039,Centro,0,0
+9,ADM-C040,Centro,0,0
+9,ADM-C041,Centro,0,0
+9,ADM-C042,Centro,0,0
+9,ADM-C043,Centro,0,0
+9,ADM-C044,Centro,0,0
+9,ADM-C045,Centro,0,0
+9,ADM-C046,Centro,0,0
+9,ADM-C047,Centro,0,0
+9,ADM-C048,Centro,0,0
+9,ADM-C049,Centro,0,0
+9,ADM-C050,Centro,0,0
+9,ADM-C051,Centro,0,0
+9,ADM-C052,Centro,0,0
+9,ADM-C053,Centro,0,0
+9,ADM-C054,Centro,0,0
+9,ADM-C055,Centro,0,0
+9,ADM-C056,Centro,0,0
+9,ADM-C057,Centro,0,0
+9,ADM-C058,Centro,0,0
+9,ADM-C059,Centro,0,0
+9,ADM-C060,Centro,0,1
+9,ADM-C061,Centro,0,0
+9,ADM-C062,Centro,0,0
+9,ADM-C063,Centro,0,0
+9,ADM-C064,Centro,0,0
+9,ADM-C065,Centro,0,0
+9,ADM-C066,Centro,0,0
+9,ADM-C067,Centro,0,0
+9,ADM-C068,Centro,0,0
+9,ADM-C069,Centro,0,0
+9,ADM-C070,Centro,0,0
+9,ADM-C071,Centro,0,0
+9,ADM-C072,Centro,0,0
+9,ADM-C073,Centro,0,1
+9,ADM-C074,Centro,0,0
+9,ADM-C075,Centro,0,0
+9,ADM-C076,Centro,0,0
+9,ADM-C077,Centro,0,0
+9,ADM-C078,Centro,0,0
+9,ADM-C079,Centro,0,0
+9,ADM-C080,Centro,1,0
+9,ADM-C081,Centro,0,0
+9,ADM-C082,Centro,0,0
+9,ADM-C083,Centro,0,0
+9,ADM-C084,Centro,0,0
+9,ADM-C085,Centro,0,0
+9,ADM-C086,Centro,0,0
+9,ADM-C087,Centro,0,0
+9,ADM-C088,Centro,0,0
+9,ADM-C089,Centro,0,0
+9,ADM-C090,Centro,0,0
+9,ADM-C091,Centro,0,0
+9,ADM-C092,Centro,1,0
+9,ADM-C093,Centro,0,0
+9,ADM-C094,Centro,0,0
+9,ADM-C095,Centro,0,0
+9,ADM-C096,Centro,0,0
+9,ADM-C097,Centro,1,0
+9,ADM-C098,Centro,0,0
+9,ADM-C099,Centro,0,0
+9,ADM-C100,Centro,0,0
+9,ADM-Z001,Zona Norte,0,0
+9,ADM-Z002,Zona Norte,0,0
+9,ADM-Z003,Zona Norte,0,0
+9,ADM-Z004,Zona Norte,0,0
+9,ADM-Z005,Zona Norte,0,0
+9,ADM-Z006,Zona Norte,0,0
+9,ADM-Z007,Zona Norte,0,0
+9,ADM-Z008,Zona Norte,0,0
+9,ADM-Z009,Zona Norte,0,0
+9,ADM-Z010,Zona Norte,0,0
+9,ADM-Z011,Zona Norte,0,0
+9,ADM-Z012,Zona Norte,0,0
+9,ADM-Z013,Zona Norte,1,0
+9,ADM-Z014,Zona Norte,0,1
+9,ADM-Z015,Zona Norte,0,0
+9,ADM-Z016,Zona Norte,0,0
+9,ADM-Z017,Zona Norte,1,0
+9,ADM-Z018,Zona Norte,0,0
+9,ADM-Z019,Zona Norte,0,0
+9,ADM-Z020,Zona Norte,0,0
+9,ADM-Z021,Zona Norte,0,0
+9,ADM-Z022,Zona Norte,0,1
+9,ADM-Z023,Zona Norte,0,0
+9,ADM-Z024,Zona Norte,0,0
+9,ADM-Z025,Zona Norte,0,0
+9,ADM-Z026,Zona Norte,0,0
+9,ADM-Z027,Zona Norte,0,0
+9,ADM-Z028,Zona Norte,0,0
+9,ADM-Z029,Zona Norte,0,0
+9,ADM-Z030,Zona Norte,0,0
+9,ADM-Z031,Zona Norte,0,0
+9,ADM-Z032,Zona Norte,0,0
+9,ADM-Z033,Zona Norte,0,0
+9,ADM-Z034,Zona Norte,0,0
+9,ADM-Z035,Zona Norte,0,1
+9,ADM-Z036,Zona Norte,0,0
+9,ADM-Z037,Zona Norte,0,0
+9,ADM-Z038,Zona Norte,0,0
+9,ADM-Z039,Zona Norte,0,0
+9,ADM-Z040,Zona Norte,0,1
+9,ADM-Z041,Zona Norte,0,0
+9,ADM-Z042,Zona Norte,0,0
+9,ADM-Z043,Zona Norte,0,0
+9,ADM-Z044,Zona Norte,0,0
+9,ADM-Z045,Zona Norte,0,0
+9,ADM-Z046,Zona Norte,1,0
+9,ADM-Z047,Zona Norte,1,0
+9,ADM-Z048,Zona Norte,0,0
+9,ADM-Z049,Zona Norte,0,0
+9,ADM-Z050,Zona Norte,0,0
+9,ADM-Z051,Zona Norte,0,0
+9,ADM-Z052,Zona Norte,0,0
+9,ADM-Z053,Zona Norte,0,0
+9,ADM-Z054,Zona Norte,0,0
+9,ADM-Z055,Zona Norte,0,0
+9,ADM-Z056,Zona Norte,0,0
+9,ADM-Z057,Zona Norte,0,0
+9,ADM-Z058,Zona Norte,0,0
+9,ADM-Z059,Zona Norte,0,0
+9,ADM-Z060,Zona Norte,0,0
+9,ADM-Z061,Zona Norte,0,0
+9,ADM-Z062,Zona Norte,0,0
+9,ADM-Z063,Zona Norte,0,0
+9,ADM-Z064,Zona Norte,0,0
+9,ADM-Z065,Zona Norte,0,0
+9,ADM-Z066,Zona Norte,0,0
+9,ADM-Z067,Zona Norte,0,0
+9,ADM-Z068,Zona Norte,0,0
+9,ADM-Z069,Zona Norte,0,0
+9,ADM-Z070,Zona Norte,0,0
+9,ADM-Z071,Zona Norte,0,0
+9,ADM-Z072,Zona Norte,0,0
+9,ADM-Z073,Zona Norte,0,0
+9,ADM-Z074,Zona Norte,0,0
+9,ADM-Z075,Zona Norte,0,0
+9,ADM-Z076,Zona Norte,0,0
+9,ADM-Z077,Zona Norte,0,0
+9,ADM-Z078,Zona Norte,0,0
+9,ADM-Z079,Zona Norte,0,0
+9,ADM-Z080,Zona Norte,0,0
+9,ADM-Z081,Zona Norte,0,0
+9,ADM-Z082,Zona Norte,0,0
+9,ADM-Z083,Zona Norte,0,0
+9,ADM-Z084,Zona Norte,0,0
+9,ADM-Z085,Zona Norte,0,0
+9,ADM-Z086,Zona Norte,0,0
+9,ADM-Z087,Zona Norte,0,0
+9,ADM-Z088,Zona Norte,0,0
+9,ADM-Z089,Zona Norte,0,0
+9,ADM-Z090,Zona Norte,0,0
+9,ADM-Z091,Zona Norte,0,0
+9,ADM-Z092,Zona Norte,0,0
+9,ADM-Z093,Zona Norte,0,0
+9,ADM-Z094,Zona Norte,0,0
+9,ADM-Z095,Zona Norte,0,0
+9,ADM-Z096,Zona Norte,0,0
+9,ADM-Z097,Zona Norte,0,0
+9,ADM-Z098,Zona Norte,0,0
+9,ADM-Z099,Zona Norte,0,1
+9,ADM-Z100,Zona Norte,0,0
+9,ADM-Z001,Zona Sul,0,0
+9,ADM-Z002,Zona Sul,0,0
+9,ADM-Z003,Zona Sul,0,0
+9,ADM-Z004,Zona Sul,0,0
+9,ADM-Z005,Zona Sul,0,0
+9,ADM-Z006,Zona Sul,0,0
+9,ADM-Z007,Zona Sul,0,0
+9,ADM-Z008,Zona Sul,1,0
+9,ADM-Z009,Zona Sul,0,0
+9,ADM-Z010,Zona Sul,0,0
+9,ADM-Z011,Zona Sul,0,0
+9,ADM-Z012,Zona Sul,0,0
+9,ADM-Z013,Zona Sul,0,0
+9,ADM-Z014,Zona Sul,0,0
+9,ADM-Z015,Zona Sul,0,0
+9,ADM-Z016,Zona Sul,0,0
+9,ADM-Z017,Zona Sul,0,0
+9,ADM-Z018,Zona Sul,1,0
+9,ADM-Z019,Zona Sul,0,0
+9,ADM-Z020,Zona Sul,0,0
+9,ADM-Z021,Zona Sul,0,0
+9,ADM-Z022,Zona Sul,1,0
+9,ADM-Z023,Zona Sul,0,0
+9,ADM-Z024,Zona Sul,0,0
+9,ADM-Z025,Zona Sul,0,1
+9,ADM-Z026,Zona Sul,0,0
+9,ADM-Z027,Zona Sul,0,0
+9,ADM-Z028,Zona Sul,0,0
+9,ADM-Z029,Zona Sul,0,0
+9,ADM-Z030,Zona Sul,0,0
+9,ADM-Z031,Zona Sul,0,0
+9,ADM-Z032,Zona Sul,0,0
+9,ADM-Z033,Zona Sul,0,0
+9,ADM-Z034,Zona Sul,0,0
+9,ADM-Z035,Zona Sul,0,0
+9,ADM-Z036,Zona Sul,0,0
+9,ADM-Z037,Zona Sul,0,0
+9,ADM-Z038,Zona Sul,0,0
+9,ADM-Z039,Zona Sul,0,0
+9,ADM-Z040,Zona Sul,0,0
+9,ADM-Z041,Zona Sul,0,0
+9,ADM-Z042,Zona Sul,0,0
+9,ADM-Z043,Zona Sul,0,0
+9,ADM-Z044,Zona Sul,0,0
+9,ADM-Z045,Zona Sul,0,0
+9,ADM-Z046,Zona Sul,0,0
+9,ADM-Z047,Zona Sul,0,0
+9,ADM-Z048,Zona Sul,1,0
+9,ADM-Z049,Zona Sul,0,0
+9,ADM-Z050,Zona Sul,0,0
+9,ADM-Z051,Zona Sul,0,0
+9,ADM-Z052,Zona Sul,0,0
+9,ADM-Z053,Zona Sul,0,0
+9,ADM-Z054,Zona Sul,0,0
+9,ADM-Z055,Zona Sul,0,0
+9,ADM-Z056,Zona Sul,0,0
+9,ADM-Z057,Zona Sul,0,0
+9,ADM-Z058,Zona Sul,0,0
+9,ADM-Z059,Zona Sul,0,0
+9,ADM-Z060,Zona Sul,0,0
+9,ADM-Z061,Zona Sul,0,0
+9,ADM-Z062,Zona Sul,0,0
+9,ADM-Z063,Zona Sul,0,0
+9,ADM-Z064,Zona Sul,0,0
+9,ADM-Z065,Zona Sul,0,0
+9,ADM-Z066,Zona Sul,0,0
+9,ADM-Z067,Zona Sul,0,0
+9,ADM-Z068,Zona Sul,0,0
+9,ADM-Z069,Zona Sul,0,0
+9,ADM-Z070,Zona Sul,0,0
+9,ADM-Z071,Zona Sul,0,0
+9,ADM-Z072,Zona Sul,0,0
+9,ADM-Z073,Zona Sul,0,0
+9,ADM-Z074,Zona Sul,0,0
+9,ADM-Z075,Zona Sul,0,0
+9,ADM-Z076,Zona Sul,0,0
+9,ADM-Z077,Zona Sul,0,0
+9,ADM-Z078,Zona Sul,1,0
+9,ADM-Z079,Zona Sul,0,0
+9,ADM-Z080,Zona Sul,0,0
+9,ADM-Z081,Zona Sul,0,0
+9,ADM-Z082,Zona Sul,0,0
+9,ADM-Z083,Zona Sul,0,0
+9,ADM-Z084,Zona Sul,0,0
+9,ADM-Z085,Zona Sul,0,0
+9,ADM-Z086,Zona Sul,0,0
+9,ADM-Z087,Zona Sul,1,0
+9,ADM-Z088,Zona Sul,0,0
+9,ADM-Z089,Zona Sul,0,0
+9,ADM-Z090,Zona Sul,0,0
+9,ADM-Z091,Zona Sul,0,0
+9,ADM-Z092,Zona Sul,0,0
+9,ADM-Z093,Zona Sul,0,1
+9,ADM-Z094,Zona Sul,0,0
+9,ADM-Z095,Zona Sul,0,0
+9,ADM-Z096,Zona Sul,0,0
+9,ADM-Z097,Zona Sul,0,0
+9,ADM-Z098,Zona Sul,0,0
+9,ADM-Z099,Zona Sul,0,1
+9,ADM-Z100,Zona Sul,0,0
+10,ADM-C001,Centro,0,0
+10,ADM-C002,Centro,0,0
+10,ADM-C003,Centro,0,0
+10,ADM-C004,Centro,0,0
+10,ADM-C005,Centro,0,0
+10,ADM-C006,Centro,0,0
+10,ADM-C007,Centro,1,0
+10,ADM-C008,Centro,0,0
+10,ADM-C009,Centro,0,0
+10,ADM-C010,Centro,0,0
+10,ADM-C011,Centro,0,0
+10,ADM-C012,Centro,0,0
+10,ADM-C013,Centro,0,0
+10,ADM-C014,Centro,0,0
+10,ADM-C015,Centro,0,0
+10,ADM-C016,Centro,0,0
+10,ADM-C017,Centro,0,0
+10,ADM-C018,Centro,0,0
+10,ADM-C019,Centro,0,1
+10,ADM-C020,Centro,0,0
+10,ADM-C021,Centro,0,0
+10,ADM-C022,Centro,0,0
+10,ADM-C023,Centro,0,0
+10,ADM-C024,Centro,0,0
+10,ADM-C025,Centro,0,0
+10,ADM-C026,Centro,0,0
+10,ADM-C027,Centro,0,0
+10,ADM-C028,Centro,0,0
+10,ADM-C029,Centro,0,0
+10,ADM-C030,Centro,0,0
+10,ADM-C031,Centro,0,0
+10,ADM-C032,Centro,0,0
+10,ADM-C033,Centro,0,0
+10,ADM-C034,Centro,0,0
+10,ADM-C035,Centro,0,0
+10,ADM-C036,Centro,0,0
+10,ADM-C037,Centro,0,0
+10,ADM-C038,Centro,0,0
+10,ADM-C039,Centro,0,0
+10,ADM-C040,Centro,0,0
+10,ADM-C041,Centro,0,1
+10,ADM-C042,Centro,0,0
+10,ADM-C043,Centro,0,0
+10,ADM-C044,Centro,0,0
+10,ADM-C045,Centro,0,0
+10,ADM-C046,Centro,1,0
+10,ADM-C047,Centro,1,0
+10,ADM-C048,Centro,0,0
+10,ADM-C049,Centro,0,0
+10,ADM-C050,Centro,0,0
+10,ADM-C051,Centro,0,0
+10,ADM-C052,Centro,0,0
+10,ADM-C053,Centro,0,0
+10,ADM-C054,Centro,1,0
+10,ADM-C055,Centro,0,1
+10,ADM-C056,Centro,0,0
+10,ADM-C057,Centro,0,0
+10,ADM-C058,Centro,1,0
+10,ADM-C059,Centro,0,0
+10,ADM-C060,Centro,0,0
+10,ADM-C061,Centro,0,0
+10,ADM-C062,Centro,0,0
+10,ADM-C063,Centro,0,0
+10,ADM-C064,Centro,0,0
+10,ADM-C065,Centro,0,0
+10,ADM-C066,Centro,0,0
+10,ADM-C067,Centro,0,0
+10,ADM-C068,Centro,0,0
+10,ADM-C069,Centro,0,0
+10,ADM-C070,Centro,0,0
+10,ADM-C071,Centro,0,0
+10,ADM-C072,Centro,0,0
+10,ADM-C073,Centro,0,1
+10,ADM-C074,Centro,0,0
+10,ADM-C075,Centro,0,0
+10,ADM-C076,Centro,0,0
+10,ADM-C077,Centro,0,0
+10,ADM-C078,Centro,0,1
+10,ADM-C079,Centro,0,0
+10,ADM-C080,Centro,0,0
+10,ADM-C081,Centro,0,0
+10,ADM-C082,Centro,0,0
+10,ADM-C083,Centro,0,0
+10,ADM-C084,Centro,0,0
+10,ADM-C085,Centro,0,0
+10,ADM-C086,Centro,0,0
+10,ADM-C087,Centro,0,0
+10,ADM-C088,Centro,0,0
+10,ADM-C089,Centro,0,0
+10,ADM-C090,Centro,0,0
+10,ADM-C091,Centro,0,0
+10,ADM-C092,Centro,0,0
+10,ADM-C093,Centro,0,0
+10,ADM-C094,Centro,0,0
+10,ADM-C095,Centro,0,0
+10,ADM-C096,Centro,0,0
+10,ADM-C097,Centro,0,0
+10,ADM-C098,Centro,0,0
+10,ADM-C099,Centro,0,0
+10,ADM-C100,Centro,0,0
+10,ADM-Z001,Zona Norte,0,0
+10,ADM-Z002,Zona Norte,0,0
+10,ADM-Z003,Zona Norte,0,0
+10,ADM-Z004,Zona Norte,0,0
+10,ADM-Z005,Zona Norte,0,0
+10,ADM-Z006,Zona Norte,0,0
+10,ADM-Z007,Zona Norte,0,0
+10,ADM-Z008,Zona Norte,0,0
+10,ADM-Z009,Zona Norte,0,0
+10,ADM-Z010,Zona Norte,0,1
+10,ADM-Z011,Zona Norte,0,0
+10,ADM-Z012,Zona Norte,0,0
+10,ADM-Z013,Zona Norte,0,0
+10,ADM-Z014,Zona Norte,0,0
+10,ADM-Z015,Zona Norte,0,0
+10,ADM-Z016,Zona Norte,0,1
+10,ADM-Z017,Zona Norte,0,0
+10,ADM-Z018,Zona Norte,0,0
+10,ADM-Z019,Zona Norte,0,0
+10,ADM-Z020,Zona Norte,0,0
+10,ADM-Z021,Zona Norte,1,0
+10,ADM-Z022,Zona Norte,1,0
+10,ADM-Z023,Zona Norte,0,0
+10,ADM-Z024,Zona Norte,0,0
+10,ADM-Z025,Zona Norte,0,0
+10,ADM-Z026,Zona Norte,0,0
+10,ADM-Z027,Zona Norte,0,0
+10,ADM-Z028,Zona Norte,0,1
+10,ADM-Z029,Zona Norte,0,0
+10,ADM-Z030,Zona Norte,0,0
+10,ADM-Z031,Zona Norte,0,0
+10,ADM-Z032,Zona Norte,0,0
+10,ADM-Z033,Zona Norte,0,0
+10,ADM-Z034,Zona Norte,0,0
+10,ADM-Z035,Zona Norte,0,0
+10,ADM-Z036,Zona Norte,0,0
+10,ADM-Z037,Zona Norte,0,0
+10,ADM-Z038,Zona Norte,0,0
+10,ADM-Z039,Zona Norte,0,0
+10,ADM-Z040,Zona Norte,0,0
+10,ADM-Z041,Zona Norte,0,0
+10,ADM-Z042,Zona Norte,0,0
+10,ADM-Z043,Zona Norte,0,0
+10,ADM-Z044,Zona Norte,0,0
+10,ADM-Z045,Zona Norte,0,0
+10,ADM-Z046,Zona Norte,0,0
+10,ADM-Z047,Zona Norte,0,0
+10,ADM-Z048,Zona Norte,0,0
+10,ADM-Z049,Zona Norte,0,0
+10,ADM-Z050,Zona Norte,0,0
+10,ADM-Z051,Zona Norte,0,0
+10,ADM-Z052,Zona Norte,0,0
+10,ADM-Z053,Zona Norte,0,0
+10,ADM-Z054,Zona Norte,0,0
+10,ADM-Z055,Zona Norte,0,0
+10,ADM-Z056,Zona Norte,0,0
+10,ADM-Z057,Zona Norte,0,0
+10,ADM-Z058,Zona Norte,0,0
+10,ADM-Z059,Zona Norte,0,0
+10,ADM-Z060,Zona Norte,0,0
+10,ADM-Z061,Zona Norte,0,0
+10,ADM-Z062,Zona Norte,1,0
+10,ADM-Z063,Zona Norte,0,1
+10,ADM-Z064,Zona Norte,0,0
+10,ADM-Z065,Zona Norte,0,0
+10,ADM-Z066,Zona Norte,0,0
+10,ADM-Z067,Zona Norte,0,0
+10,ADM-Z068,Zona Norte,0,0
+10,ADM-Z069,Zona Norte,0,0
+10,ADM-Z070,Zona Norte,0,0
+10,ADM-Z071,Zona Norte,0,0
+10,ADM-Z072,Zona Norte,0,0
+10,ADM-Z073,Zona Norte,0,0
+10,ADM-Z074,Zona Norte,0,0
+10,ADM-Z075,Zona Norte,1,0
+10,ADM-Z076,Zona Norte,0,0
+10,ADM-Z077,Zona Norte,0,0
+10,ADM-Z078,Zona Norte,0,0
+10,ADM-Z079,Zona Norte,0,0
+10,ADM-Z080,Zona Norte,0,0
+10,ADM-Z081,Zona Norte,0,0
+10,ADM-Z082,Zona Norte,0,0
+10,ADM-Z083,Zona Norte,0,0
+10,ADM-Z084,Zona Norte,0,0
+10,ADM-Z085,Zona Norte,0,0
+10,ADM-Z086,Zona Norte,0,0
+10,ADM-Z087,Zona Norte,0,0
+10,ADM-Z088,Zona Norte,0,0
+10,ADM-Z089,Zona Norte,0,0
+10,ADM-Z090,Zona Norte,0,0
+10,ADM-Z091,Zona Norte,0,0
+10,ADM-Z092,Zona Norte,0,0
+10,ADM-Z093,Zona Norte,1,0
+10,ADM-Z094,Zona Norte,0,0
+10,ADM-Z095,Zona Norte,0,0
+10,ADM-Z096,Zona Norte,0,0
+10,ADM-Z097,Zona Norte,0,0
+10,ADM-Z098,Zona Norte,0,0
+10,ADM-Z099,Zona Norte,0,0
+10,ADM-Z100,Zona Norte,0,0
+10,ADM-Z001,Zona Sul,0,0
+10,ADM-Z002,Zona Sul,0,0
+10,ADM-Z003,Zona Sul,0,0
+10,ADM-Z004,Zona Sul,0,0
+10,ADM-Z005,Zona Sul,0,0
+10,ADM-Z006,Zona Sul,0,0
+10,ADM-Z007,Zona Sul,0,0
+10,ADM-Z008,Zona Sul,0,0
+10,ADM-Z009,Zona Sul,0,0
+10,ADM-Z010,Zona Sul,0,0
+10,ADM-Z011,Zona Sul,0,0
+10,ADM-Z012,Zona Sul,0,0
+10,ADM-Z013,Zona Sul,0,0
+10,ADM-Z014,Zona Sul,0,0
+10,ADM-Z015,Zona Sul,0,0
+10,ADM-Z016,Zona Sul,0,0
+10,ADM-Z017,Zona Sul,0,0
+10,ADM-Z018,Zona Sul,0,0
+10,ADM-Z019,Zona Sul,0,0
+10,ADM-Z020,Zona Sul,0,0
+10,ADM-Z021,Zona Sul,0,0
+10,ADM-Z022,Zona Sul,0,0
+10,ADM-Z023,Zona Sul,0,0
+10,ADM-Z024,Zona Sul,0,0
+10,ADM-Z025,Zona Sul,0,0
+10,ADM-Z026,Zona Sul,0,0
+10,ADM-Z027,Zona Sul,0,0
+10,ADM-Z028,Zona Sul,0,0
+10,ADM-Z029,Zona Sul,0,0
+10,ADM-Z030,Zona Sul,0,0
+10,ADM-Z031,Zona Sul,0,0
+10,ADM-Z032,Zona Sul,0,0
+10,ADM-Z033,Zona Sul,0,0
+10,ADM-Z034,Zona Sul,0,0
+10,ADM-Z035,Zona Sul,0,0
+10,ADM-Z036,Zona Sul,1,0
+10,ADM-Z037,Zona Sul,0,0
+10,ADM-Z038,Zona Sul,0,0
+10,ADM-Z039,Zona Sul,0,0
+10,ADM-Z040,Zona Sul,0,0
+10,ADM-Z041,Zona Sul,0,0
+10,ADM-Z042,Zona Sul,0,0
+10,ADM-Z043,Zona Sul,0,0
+10,ADM-Z044,Zona Sul,0,0
+10,ADM-Z045,Zona Sul,0,0
+10,ADM-Z046,Zona Sul,0,0
+10,ADM-Z047,Zona Sul,0,0
+10,ADM-Z048,Zona Sul,0,0
+10,ADM-Z049,Zona Sul,0,0
+10,ADM-Z050,Zona Sul,0,0
+10,ADM-Z051,Zona Sul,0,0
+10,ADM-Z052,Zona Sul,0,0
+10,ADM-Z053,Zona Sul,0,0
+10,ADM-Z054,Zona Sul,0,0
+10,ADM-Z055,Zona Sul,0,1
+10,ADM-Z056,Zona Sul,0,0
+10,ADM-Z057,Zona Sul,0,0
+10,ADM-Z058,Zona Sul,0,0
+10,ADM-Z059,Zona Sul,0,0
+10,ADM-Z060,Zona Sul,0,0
+10,ADM-Z061,Zona Sul,1,0
+10,ADM-Z062,Zona Sul,0,0
+10,ADM-Z063,Zona Sul,0,0
+10,ADM-Z064,Zona Sul,0,0
+10,ADM-Z065,Zona Sul,0,0
+10,ADM-Z066,Zona Sul,0,0
+10,ADM-Z067,Zona Sul,0,0
+10,ADM-Z068,Zona Sul,0,0
+10,ADM-Z069,Zona Sul,0,0
+10,ADM-Z070,Zona Sul,0,0
+10,ADM-Z071,Zona Sul,0,0
+10,ADM-Z072,Zona Sul,0,0
+10,ADM-Z073,Zona Sul,0,0
+10,ADM-Z074,Zona Sul,0,0
+10,ADM-Z075,Zona Sul,0,0
+10,ADM-Z076,Zona Sul,0,0
+10,ADM-Z077,Zona Sul,0,0
+10,ADM-Z078,Zona Sul,0,0
+10,ADM-Z079,Zona Sul,0,0
+10,ADM-Z080,Zona Sul,0,0
+10,ADM-Z081,Zona Sul,0,0
+10,ADM-Z082,Zona Sul,0,0
+10,ADM-Z083,Zona Sul,0,0
+10,ADM-Z084,Zona Sul,1,0
+10,ADM-Z085,Zona Sul,0,0
+10,ADM-Z086,Zona Sul,0,0
+10,ADM-Z087,Zona Sul,0,0
+10,ADM-Z088,Zona Sul,0,0
+10,ADM-Z089,Zona Sul,0,0
+10,ADM-Z090,Zona Sul,0,0
+10,ADM-Z091,Zona Sul,0,1
+10,ADM-Z092,Zona Sul,0,0
+10,ADM-Z093,Zona Sul,0,0
+10,ADM-Z094,Zona Sul,0,0
+10,ADM-Z095,Zona Sul,0,0
+10,ADM-Z096,Zona Sul,1,0
+10,ADM-Z097,Zona Sul,0,0
+10,ADM-Z098,Zona Sul,0,0
+10,ADM-Z099,Zona Sul,0,0
+10,ADM-Z100,Zona Sul,0,0
+11,ADM-C001,Centro,0,0
+11,ADM-C002,Centro,0,0
+11,ADM-C003,Centro,0,0
+11,ADM-C004,Centro,1,0
+11,ADM-C005,Centro,0,0
+11,ADM-C006,Centro,0,0
+11,ADM-C007,Centro,0,0
+11,ADM-C008,Centro,0,0
+11,ADM-C009,Centro,0,0
+11,ADM-C010,Centro,0,0
+11,ADM-C011,Centro,0,0
+11,ADM-C012,Centro,1,0
+11,ADM-C013,Centro,0,0
+11,ADM-C014,Centro,0,1
+11,ADM-C015,Centro,0,0
+11,ADM-C016,Centro,1,0
+11,ADM-C017,Centro,0,0
+11,ADM-C018,Centro,0,0
+11,ADM-C019,Centro,0,0
+11,ADM-C020,Centro,0,0
+11,ADM-C021,Centro,0,0
+11,ADM-C022,Centro,0,0
+11,ADM-C023,Centro,0,0
+11,ADM-C024,Centro,0,0
+11,ADM-C025,Centro,0,0
+11,ADM-C026,Centro,0,0
+11,ADM-C027,Centro,0,0
+11,ADM-C028,Centro,0,0
+11,ADM-C029,Centro,0,0
+11,ADM-C030,Centro,0,0
+11,ADM-C031,Centro,0,0
+11,ADM-C032,Centro,0,0
+11,ADM-C033,Centro,0,0
+11,ADM-C034,Centro,0,0
+11,ADM-C035,Centro,0,1
+11,ADM-C036,Centro,0,0
+11,ADM-C037,Centro,0,0
+11,ADM-C038,Centro,0,0
+11,ADM-C039,Centro,0,0
+11,ADM-C040,Centro,0,0
+11,ADM-C041,Centro,0,0
+11,ADM-C042,Centro,0,0
+11,ADM-C043,Centro,0,0
+11,ADM-C044,Centro,0,0
+11,ADM-C045,Centro,0,0
+11,ADM-C046,Centro,0,0
+11,ADM-C047,Centro,0,0
+11,ADM-C048,Centro,0,0
+11,ADM-C049,Centro,0,0
+11,ADM-C050,Centro,0,0
+11,ADM-C051,Centro,0,0
+11,ADM-C052,Centro,0,0
+11,ADM-C053,Centro,0,0
+11,ADM-C054,Centro,0,0
+11,ADM-C055,Centro,0,0
+11,ADM-C056,Centro,0,0
+11,ADM-C057,Centro,0,0
+11,ADM-C058,Centro,0,0
+11,ADM-C059,Centro,0,0
+11,ADM-C060,Centro,0,0
+11,ADM-C061,Centro,0,0
+11,ADM-C062,Centro,0,0
+11,ADM-C063,Centro,0,0
+11,ADM-C064,Centro,0,0
+11,ADM-C065,Centro,0,0
+11,ADM-C066,Centro,0,0
+11,ADM-C067,Centro,0,0
+11,ADM-C068,Centro,0,0
+11,ADM-C069,Centro,0,0
+11,ADM-C070,Centro,0,0
+11,ADM-C071,Centro,0,0
+11,ADM-C072,Centro,0,0
+11,ADM-C073,Centro,0,0
+11,ADM-C074,Centro,0,0
+11,ADM-C075,Centro,0,0
+11,ADM-C076,Centro,0,0
+11,ADM-C077,Centro,0,0
+11,ADM-C078,Centro,0,0
+11,ADM-C079,Centro,1,0
+11,ADM-C080,Centro,0,0
+11,ADM-C081,Centro,0,0
+11,ADM-C082,Centro,0,0
+11,ADM-C083,Centro,0,0
+11,ADM-C084,Centro,0,1
+11,ADM-C085,Centro,0,0
+11,ADM-C086,Centro,0,0
+11,ADM-C087,Centro,0,0
+11,ADM-C088,Centro,0,0
+11,ADM-C089,Centro,0,0
+11,ADM-C090,Centro,0,0
+11,ADM-C091,Centro,0,0
+11,ADM-C092,Centro,0,0
+11,ADM-C093,Centro,0,0
+11,ADM-C094,Centro,0,0
+11,ADM-C095,Centro,0,0
+11,ADM-C096,Centro,0,0
+11,ADM-C097,Centro,1,0
+11,ADM-C098,Centro,0,0
+11,ADM-C099,Centro,0,0
+11,ADM-C100,Centro,0,0
+11,ADM-Z001,Zona Norte,0,0
+11,ADM-Z002,Zona Norte,0,0
+11,ADM-Z003,Zona Norte,0,0
+11,ADM-Z004,Zona Norte,0,1
+11,ADM-Z005,Zona Norte,0,0
+11,ADM-Z006,Zona Norte,0,0
+11,ADM-Z007,Zona Norte,0,0
+11,ADM-Z008,Zona Norte,0,0
+11,ADM-Z009,Zona Norte,0,0
+11,ADM-Z010,Zona Norte,0,0
+11,ADM-Z011,Zona Norte,0,0
+11,ADM-Z012,Zona Norte,0,0
+11,ADM-Z013,Zona Norte,0,0
+11,ADM-Z014,Zona Norte,0,0
+11,ADM-Z015,Zona Norte,0,0
+11,ADM-Z016,Zona Norte,0,0
+11,ADM-Z017,Zona Norte,0,0
+11,ADM-Z018,Zona Norte,0,0
+11,ADM-Z019,Zona Norte,0,0
+11,ADM-Z020,Zona Norte,0,0
+11,ADM-Z021,Zona Norte,0,0
+11,ADM-Z022,Zona Norte,0,0
+11,ADM-Z023,Zona Norte,0,0
+11,ADM-Z024,Zona Norte,0,0
+11,ADM-Z025,Zona Norte,0,0
+11,ADM-Z026,Zona Norte,0,0
+11,ADM-Z027,Zona Norte,0,0
+11,ADM-Z028,Zona Norte,0,0
+11,ADM-Z029,Zona Norte,0,1
+11,ADM-Z030,Zona Norte,0,0
+11,ADM-Z031,Zona Norte,0,0
+11,ADM-Z032,Zona Norte,0,0
+11,ADM-Z033,Zona Norte,0,0
+11,ADM-Z034,Zona Norte,1,0
+11,ADM-Z035,Zona Norte,0,0
+11,ADM-Z036,Zona Norte,0,0
+11,ADM-Z037,Zona Norte,0,0
+11,ADM-Z038,Zona Norte,0,0
+11,ADM-Z039,Zona Norte,0,0
+11,ADM-Z040,Zona Norte,0,1
+11,ADM-Z041,Zona Norte,0,0
+11,ADM-Z042,Zona Norte,0,0
+11,ADM-Z043,Zona Norte,0,0
+11,ADM-Z044,Zona Norte,0,0
+11,ADM-Z045,Zona Norte,0,0
+11,ADM-Z046,Zona Norte,0,0
+11,ADM-Z047,Zona Norte,0,0
+11,ADM-Z048,Zona Norte,0,0
+11,ADM-Z049,Zona Norte,0,0
+11,ADM-Z050,Zona Norte,0,0
+11,ADM-Z051,Zona Norte,0,0
+11,ADM-Z052,Zona Norte,0,0
+11,ADM-Z053,Zona Norte,0,0
+11,ADM-Z054,Zona Norte,0,0
+11,ADM-Z055,Zona Norte,0,0
+11,ADM-Z056,Zona Norte,1,0
+11,ADM-Z057,Zona Norte,0,0
+11,ADM-Z058,Zona Norte,0,0
+11,ADM-Z059,Zona Norte,0,1
+11,ADM-Z060,Zona Norte,0,0
+11,ADM-Z061,Zona Norte,0,0
+11,ADM-Z062,Zona Norte,0,0
+11,ADM-Z063,Zona Norte,0,0
+11,ADM-Z064,Zona Norte,0,0
+11,ADM-Z065,Zona Norte,0,0
+11,ADM-Z066,Zona Norte,0,0
+11,ADM-Z067,Zona Norte,0,0
+11,ADM-Z068,Zona Norte,0,0
+11,ADM-Z069,Zona Norte,0,0
+11,ADM-Z070,Zona Norte,0,0
+11,ADM-Z071,Zona Norte,0,0
+11,ADM-Z072,Zona Norte,0,0
+11,ADM-Z073,Zona Norte,0,0
+11,ADM-Z074,Zona Norte,0,0
+11,ADM-Z075,Zona Norte,1,0
+11,ADM-Z076,Zona Norte,0,0
+11,ADM-Z077,Zona Norte,0,0
+11,ADM-Z078,Zona Norte,1,0
+11,ADM-Z079,Zona Norte,0,0
+11,ADM-Z080,Zona Norte,0,0
+11,ADM-Z081,Zona Norte,0,0
+11,ADM-Z082,Zona Norte,0,0
+11,ADM-Z083,Zona Norte,0,0
+11,ADM-Z084,Zona Norte,1,0
+11,ADM-Z085,Zona Norte,0,0
+11,ADM-Z086,Zona Norte,0,0
+11,ADM-Z087,Zona Norte,0,0
+11,ADM-Z088,Zona Norte,0,0
+11,ADM-Z089,Zona Norte,0,0
+11,ADM-Z090,Zona Norte,0,0
+11,ADM-Z091,Zona Norte,0,0
+11,ADM-Z092,Zona Norte,0,0
+11,ADM-Z093,Zona Norte,0,0
+11,ADM-Z094,Zona Norte,0,0
+11,ADM-Z095,Zona Norte,0,0
+11,ADM-Z096,Zona Norte,0,0
+11,ADM-Z097,Zona Norte,0,0
+11,ADM-Z098,Zona Norte,0,0
+11,ADM-Z099,Zona Norte,0,0
+11,ADM-Z100,Zona Norte,0,0
+11,ADM-Z001,Zona Sul,0,0
+11,ADM-Z002,Zona Sul,1,0
+11,ADM-Z003,Zona Sul,0,0
+11,ADM-Z004,Zona Sul,0,0
+11,ADM-Z005,Zona Sul,0,0
+11,ADM-Z006,Zona Sul,0,0
+11,ADM-Z007,Zona Sul,0,0
+11,ADM-Z008,Zona Sul,0,0
+11,ADM-Z009,Zona Sul,0,0
+11,ADM-Z010,Zona Sul,0,0
+11,ADM-Z011,Zona Sul,0,0
+11,ADM-Z012,Zona Sul,0,0
+11,ADM-Z013,Zona Sul,0,0
+11,ADM-Z014,Zona Sul,0,0
+11,ADM-Z015,Zona Sul,0,0
+11,ADM-Z016,Zona Sul,0,0
+11,ADM-Z017,Zona Sul,0,0
+11,ADM-Z018,Zona Sul,0,0
+11,ADM-Z019,Zona Sul,0,0
+11,ADM-Z020,Zona Sul,0,1
+11,ADM-Z021,Zona Sul,0,0
+11,ADM-Z022,Zona Sul,0,0
+11,ADM-Z023,Zona Sul,0,0
+11,ADM-Z024,Zona Sul,0,0
+11,ADM-Z025,Zona Sul,0,0
+11,ADM-Z026,Zona Sul,0,0
+11,ADM-Z027,Zona Sul,0,0
+11,ADM-Z028,Zona Sul,0,0
+11,ADM-Z029,Zona Sul,0,0
+11,ADM-Z030,Zona Sul,0,0
+11,ADM-Z031,Zona Sul,0,0
+11,ADM-Z032,Zona Sul,0,0
+11,ADM-Z033,Zona Sul,0,0
+11,ADM-Z034,Zona Sul,0,0
+11,ADM-Z035,Zona Sul,0,0
+11,ADM-Z036,Zona Sul,0,0
+11,ADM-Z037,Zona Sul,0,0
+11,ADM-Z038,Zona Sul,0,0
+11,ADM-Z039,Zona Sul,0,0
+11,ADM-Z040,Zona Sul,0,0
+11,ADM-Z041,Zona Sul,0,0
+11,ADM-Z042,Zona Sul,0,0
+11,ADM-Z043,Zona Sul,0,0
+11,ADM-Z044,Zona Sul,0,0
+11,ADM-Z045,Zona Sul,0,0
+11,ADM-Z046,Zona Sul,0,0
+11,ADM-Z047,Zona Sul,0,0
+11,ADM-Z048,Zona Sul,0,0
+11,ADM-Z049,Zona Sul,0,0
+11,ADM-Z050,Zona Sul,0,0
+11,ADM-Z051,Zona Sul,0,0
+11,ADM-Z052,Zona Sul,0,0
+11,ADM-Z053,Zona Sul,0,0
+11,ADM-Z054,Zona Sul,0,0
+11,ADM-Z055,Zona Sul,0,0
+11,ADM-Z056,Zona Sul,0,0
+11,ADM-Z057,Zona Sul,0,0
+11,ADM-Z058,Zona Sul,0,0
+11,ADM-Z059,Zona Sul,0,0
+11,ADM-Z060,Zona Sul,0,0
+11,ADM-Z061,Zona Sul,0,1
+11,ADM-Z062,Zona Sul,0,0
+11,ADM-Z063,Zona Sul,0,0
+11,ADM-Z064,Zona Sul,0,0
+11,ADM-Z065,Zona Sul,0,0
+11,ADM-Z066,Zona Sul,0,0
+11,ADM-Z067,Zona Sul,0,0
+11,ADM-Z068,Zona Sul,0,0
+11,ADM-Z069,Zona Sul,0,0
+11,ADM-Z070,Zona Sul,0,0
+11,ADM-Z071,Zona Sul,0,0
+11,ADM-Z072,Zona Sul,1,0
+11,ADM-Z073,Zona Sul,1,0
+11,ADM-Z074,Zona Sul,0,0
+11,ADM-Z075,Zona Sul,0,0
+11,ADM-Z076,Zona Sul,0,0
+11,ADM-Z077,Zona Sul,0,0
+11,ADM-Z078,Zona Sul,0,0
+11,ADM-Z079,Zona Sul,0,0
+11,ADM-Z080,Zona Sul,1,0
+11,ADM-Z081,Zona Sul,0,0
+11,ADM-Z082,Zona Sul,0,1
+11,ADM-Z083,Zona Sul,0,0
+11,ADM-Z084,Zona Sul,0,0
+11,ADM-Z085,Zona Sul,0,0
+11,ADM-Z086,Zona Sul,1,0
+11,ADM-Z087,Zona Sul,0,0
+11,ADM-Z088,Zona Sul,0,0
+11,ADM-Z089,Zona Sul,0,0
+11,ADM-Z090,Zona Sul,0,0
+11,ADM-Z091,Zona Sul,0,0
+11,ADM-Z092,Zona Sul,0,0
+11,ADM-Z093,Zona Sul,0,0
+11,ADM-Z094,Zona Sul,0,0
+11,ADM-Z095,Zona Sul,0,1
+11,ADM-Z096,Zona Sul,0,0
+11,ADM-Z097,Zona Sul,0,0
+11,ADM-Z098,Zona Sul,0,0
+11,ADM-Z099,Zona Sul,0,0
+11,ADM-Z100,Zona Sul,0,0
+12,ADM-C001,Centro,1,0
+12,ADM-C002,Centro,0,1
+12,ADM-C003,Centro,0,0
+12,ADM-C004,Centro,0,0
+12,ADM-C005,Centro,0,0
+12,ADM-C006,Centro,0,0
+12,ADM-C007,Centro,0,0
+12,ADM-C008,Centro,0,0
+12,ADM-C009,Centro,0,0
+12,ADM-C010,Centro,0,0
+12,ADM-C011,Centro,0,0
+12,ADM-C012,Centro,0,0
+12,ADM-C013,Centro,0,0
+12,ADM-C014,Centro,1,0
+12,ADM-C015,Centro,0,0
+12,ADM-C016,Centro,0,0
+12,ADM-C017,Centro,0,0
+12,ADM-C018,Centro,0,0
+12,ADM-C019,Centro,0,0
+12,ADM-C020,Centro,0,0
+12,ADM-C021,Centro,0,0
+12,ADM-C022,Centro,0,0
+12,ADM-C023,Centro,0,0
+12,ADM-C024,Centro,0,0
+12,ADM-C025,Centro,0,0
+12,ADM-C026,Centro,0,0
+12,ADM-C027,Centro,0,0
+12,ADM-C028,Centro,0,0
+12,ADM-C029,Centro,0,0
+12,ADM-C030,Centro,0,0
+12,ADM-C031,Centro,0,0
+12,ADM-C032,Centro,0,0
+12,ADM-C033,Centro,0,0
+12,ADM-C034,Centro,0,0
+12,ADM-C035,Centro,0,0
+12,ADM-C036,Centro,0,0
+12,ADM-C037,Centro,0,0
+12,ADM-C038,Centro,0,0
+12,ADM-C039,Centro,0,0
+12,ADM-C040,Centro,0,0
+12,ADM-C041,Centro,0,1
+12,ADM-C042,Centro,0,0
+12,ADM-C043,Centro,0,0
+12,ADM-C044,Centro,0,0
+12,ADM-C045,Centro,0,0
+12,ADM-C046,Centro,0,0
+12,ADM-C047,Centro,0,0
+12,ADM-C048,Centro,0,0
+12,ADM-C049,Centro,0,0
+12,ADM-C050,Centro,0,0
+12,ADM-C051,Centro,0,0
+12,ADM-C052,Centro,0,0
+12,ADM-C053,Centro,0,0
+12,ADM-C054,Centro,0,0
+12,ADM-C055,Centro,0,0
+12,ADM-C056,Centro,0,0
+12,ADM-C057,Centro,0,0
+12,ADM-C058,Centro,0,0
+12,ADM-C059,Centro,0,0
+12,ADM-C060,Centro,0,0
+12,ADM-C061,Centro,0,0
+12,ADM-C062,Centro,0,0
+12,ADM-C063,Centro,0,0
+12,ADM-C064,Centro,0,0
+12,ADM-C065,Centro,0,0
+12,ADM-C066,Centro,0,0
+12,ADM-C067,Centro,0,0
+12,ADM-C068,Centro,0,0
+12,ADM-C069,Centro,0,0
+12,ADM-C070,Centro,0,1
+12,ADM-C071,Centro,0,0
+12,ADM-C072,Centro,0,0
+12,ADM-C073,Centro,0,0
+12,ADM-C074,Centro,0,0
+12,ADM-C075,Centro,1,0
+12,ADM-C076,Centro,0,0
+12,ADM-C077,Centro,0,0
+12,ADM-C078,Centro,0,0
+12,ADM-C079,Centro,0,0
+12,ADM-C080,Centro,0,0
+12,ADM-C081,Centro,0,0
+12,ADM-C082,Centro,0,0
+12,ADM-C083,Centro,0,0
+12,ADM-C084,Centro,0,0
+12,ADM-C085,Centro,0,0
+12,ADM-C086,Centro,0,0
+12,ADM-C087,Centro,0,0
+12,ADM-C088,Centro,0,0
+12,ADM-C089,Centro,0,0
+12,ADM-C090,Centro,0,0
+12,ADM-C091,Centro,0,0
+12,ADM-C092,Centro,0,0
+12,ADM-C093,Centro,0,0
+12,ADM-C094,Centro,0,0
+12,ADM-C095,Centro,0,0
+12,ADM-C096,Centro,0,0
+12,ADM-C097,Centro,0,0
+12,ADM-C098,Centro,0,1
+12,ADM-C099,Centro,0,0
+12,ADM-C100,Centro,0,0
+12,ADM-Z001,Zona Norte,1,0
+12,ADM-Z002,Zona Norte,0,0
+12,ADM-Z003,Zona Norte,0,0
+12,ADM-Z004,Zona Norte,0,0
+12,ADM-Z005,Zona Norte,0,0
+12,ADM-Z006,Zona Norte,0,0
+12,ADM-Z007,Zona Norte,0,0
+12,ADM-Z008,Zona Norte,0,0
+12,ADM-Z009,Zona Norte,0,0
+12,ADM-Z010,Zona Norte,0,1
+12,ADM-Z011,Zona Norte,0,0
+12,ADM-Z012,Zona Norte,0,0
+12,ADM-Z013,Zona Norte,0,0
+12,ADM-Z014,Zona Norte,0,0
+12,ADM-Z015,Zona Norte,0,0
+12,ADM-Z016,Zona Norte,0,0
+12,ADM-Z017,Zona Norte,0,0
+12,ADM-Z018,Zona Norte,0,0
+12,ADM-Z019,Zona Norte,0,0
+12,ADM-Z020,Zona Norte,0,0
+12,ADM-Z021,Zona Norte,0,0
+12,ADM-Z022,Zona Norte,0,0
+12,ADM-Z023,Zona Norte,0,0
+12,ADM-Z024,Zona Norte,0,0
+12,ADM-Z025,Zona Norte,0,0
+12,ADM-Z026,Zona Norte,0,1
+12,ADM-Z027,Zona Norte,0,0
+12,ADM-Z028,Zona Norte,0,0
+12,ADM-Z029,Zona Norte,0,0
+12,ADM-Z030,Zona Norte,0,0
+12,ADM-Z031,Zona Norte,0,0
+12,ADM-Z032,Zona Norte,0,0
+12,ADM-Z033,Zona Norte,0,0
+12,ADM-Z034,Zona Norte,0,0
+12,ADM-Z035,Zona Norte,0,0
+12,ADM-Z036,Zona Norte,0,0
+12,ADM-Z037,Zona Norte,0,0
+12,ADM-Z038,Zona Norte,0,0
+12,ADM-Z039,Zona Norte,0,1
+12,ADM-Z040,Zona Norte,0,0
+12,ADM-Z041,Zona Norte,0,0
+12,ADM-Z042,Zona Norte,0,0
+12,ADM-Z043,Zona Norte,0,0
+12,ADM-Z044,Zona Norte,0,0
+12,ADM-Z045,Zona Norte,0,0
+12,ADM-Z046,Zona Norte,0,0
+12,ADM-Z047,Zona Norte,0,0
+12,ADM-Z048,Zona Norte,0,0
+12,ADM-Z049,Zona Norte,0,0
+12,ADM-Z050,Zona Norte,0,1
+12,ADM-Z051,Zona Norte,0,1
+12,ADM-Z052,Zona Norte,0,0
+12,ADM-Z053,Zona Norte,0,0
+12,ADM-Z054,Zona Norte,0,0
+12,ADM-Z055,Zona Norte,0,0
+12,ADM-Z056,Zona Norte,0,0
+12,ADM-Z057,Zona Norte,0,0
+12,ADM-Z058,Zona Norte,0,0
+12,ADM-Z059,Zona Norte,0,0
+12,ADM-Z060,Zona Norte,0,0
+12,ADM-Z061,Zona Norte,0,0
+12,ADM-Z062,Zona Norte,0,0
+12,ADM-Z063,Zona Norte,0,0
+12,ADM-Z064,Zona Norte,0,0
+12,ADM-Z065,Zona Norte,0,0
+12,ADM-Z066,Zona Norte,0,0
+12,ADM-Z067,Zona Norte,0,0
+12,ADM-Z068,Zona Norte,0,0
+12,ADM-Z069,Zona Norte,0,0
+12,ADM-Z070,Zona Norte,0,0
+12,ADM-Z071,Zona Norte,0,0
+12,ADM-Z072,Zona Norte,0,0
+12,ADM-Z073,Zona Norte,0,0
+12,ADM-Z074,Zona Norte,0,0
+12,ADM-Z075,Zona Norte,0,0
+12,ADM-Z076,Zona Norte,1,0
+12,ADM-Z077,Zona Norte,0,0
+12,ADM-Z078,Zona Norte,0,0
+12,ADM-Z079,Zona Norte,0,0
+12,ADM-Z080,Zona Norte,0,0
+12,ADM-Z081,Zona Norte,0,0
+12,ADM-Z082,Zona Norte,0,0
+12,ADM-Z083,Zona Norte,0,0
+12,ADM-Z084,Zona Norte,0,0
+12,ADM-Z085,Zona Norte,0,0
+12,ADM-Z086,Zona Norte,1,0
+12,ADM-Z087,Zona Norte,0,0
+12,ADM-Z088,Zona Norte,0,0
+12,ADM-Z089,Zona Norte,0,0
+12,ADM-Z090,Zona Norte,0,0
+12,ADM-Z091,Zona Norte,0,0
+12,ADM-Z092,Zona Norte,0,0
+12,ADM-Z093,Zona Norte,0,0
+12,ADM-Z094,Zona Norte,0,0
+12,ADM-Z095,Zona Norte,0,0
+12,ADM-Z096,Zona Norte,0,0
+12,ADM-Z097,Zona Norte,0,0
+12,ADM-Z098,Zona Norte,0,0
+12,ADM-Z099,Zona Norte,1,0
+12,ADM-Z100,Zona Norte,0,0
+12,ADM-Z001,Zona Sul,0,0
+12,ADM-Z002,Zona Sul,0,1
+12,ADM-Z003,Zona Sul,0,0
+12,ADM-Z004,Zona Sul,0,0
+12,ADM-Z005,Zona Sul,0,0
+12,ADM-Z006,Zona Sul,0,0
+12,ADM-Z007,Zona Sul,0,0
+12,ADM-Z008,Zona Sul,0,0
+12,ADM-Z009,Zona Sul,0,0
+12,ADM-Z010,Zona Sul,0,0
+12,ADM-Z011,Zona Sul,0,0
+12,ADM-Z012,Zona Sul,0,0
+12,ADM-Z013,Zona Sul,0,0
+12,ADM-Z014,Zona Sul,0,0
+12,ADM-Z015,Zona Sul,0,0
+12,ADM-Z016,Zona Sul,0,0
+12,ADM-Z017,Zona Sul,0,0
+12,ADM-Z018,Zona Sul,0,0
+12,ADM-Z019,Zona Sul,0,0
+12,ADM-Z020,Zona Sul,1,0
+12,ADM-Z021,Zona Sul,0,0
+12,ADM-Z022,Zona Sul,0,0
+12,ADM-Z023,Zona Sul,0,0
+12,ADM-Z024,Zona Sul,0,0
+12,ADM-Z025,Zona Sul,0,0
+12,ADM-Z026,Zona Sul,0,0
+12,ADM-Z027,Zona Sul,0,0
+12,ADM-Z028,Zona Sul,0,0
+12,ADM-Z029,Zona Sul,0,0
+12,ADM-Z030,Zona Sul,0,0
+12,ADM-Z031,Zona Sul,0,0
+12,ADM-Z032,Zona Sul,0,0
+12,ADM-Z033,Zona Sul,0,0
+12,ADM-Z034,Zona Sul,0,0
+12,ADM-Z035,Zona Sul,0,0
+12,ADM-Z036,Zona Sul,0,0
+12,ADM-Z037,Zona Sul,0,0
+12,ADM-Z038,Zona Sul,0,0
+12,ADM-Z039,Zona Sul,0,0
+12,ADM-Z040,Zona Sul,0,0
+12,ADM-Z041,Zona Sul,0,0
+12,ADM-Z042,Zona Sul,0,0
+12,ADM-Z043,Zona Sul,0,0
+12,ADM-Z044,Zona Sul,0,0
+12,ADM-Z045,Zona Sul,0,0
+12,ADM-Z046,Zona Sul,0,0
+12,ADM-Z047,Zona Sul,0,0
+12,ADM-Z048,Zona Sul,0,0
+12,ADM-Z049,Zona Sul,0,0
+12,ADM-Z050,Zona Sul,1,0
+12,ADM-Z051,Zona Sul,0,0
+12,ADM-Z052,Zona Sul,0,0
+12,ADM-Z053,Zona Sul,0,0
+12,ADM-Z054,Zona Sul,0,0
+12,ADM-Z055,Zona Sul,0,0
+12,ADM-Z056,Zona Sul,0,0
+12,ADM-Z057,Zona Sul,0,0
+12,ADM-Z058,Zona Sul,0,0
+12,ADM-Z059,Zona Sul,0,0
+12,ADM-Z060,Zona Sul,0,0
+12,ADM-Z061,Zona Sul,0,0
+12,ADM-Z062,Zona Sul,0,0
+12,ADM-Z063,Zona Sul,0,0
+12,ADM-Z064,Zona Sul,0,0
+12,ADM-Z065,Zona Sul,0,0
+12,ADM-Z066,Zona Sul,0,0
+12,ADM-Z067,Zona Sul,0,0
+12,ADM-Z068,Zona Sul,0,0
+12,ADM-Z069,Zona Sul,0,0
+12,ADM-Z070,Zona Sul,0,0
+12,ADM-Z071,Zona Sul,0,0
+12,ADM-Z072,Zona Sul,0,1
+12,ADM-Z073,Zona Sul,0,0
+12,ADM-Z074,Zona Sul,0,0
+12,ADM-Z075,Zona Sul,0,1
+12,ADM-Z076,Zona Sul,0,0
+12,ADM-Z077,Zona Sul,1,0
+12,ADM-Z078,Zona Sul,1,0
+12,ADM-Z079,Zona Sul,0,0
+12,ADM-Z080,Zona Sul,0,0
+12,ADM-Z081,Zona Sul,1,0
+12,ADM-Z082,Zona Sul,0,0
+12,ADM-Z083,Zona Sul,0,0
+12,ADM-Z084,Zona Sul,0,0
+12,ADM-Z085,Zona Sul,0,0
+12,ADM-Z086,Zona Sul,0,0
+12,ADM-Z087,Zona Sul,0,0
+12,ADM-Z088,Zona Sul,0,0
+12,ADM-Z089,Zona Sul,0,0
+12,ADM-Z090,Zona Sul,0,1
+12,ADM-Z091,Zona Sul,0,0
+12,ADM-Z092,Zona Sul,0,0
+12,ADM-Z093,Zona Sul,0,0
+12,ADM-Z094,Zona Sul,0,1
+12,ADM-Z095,Zona Sul,0,0
+12,ADM-Z096,Zona Sul,0,0
+12,ADM-Z097,Zona Sul,0,0
+12,ADM-Z098,Zona Sul,0,0
+12,ADM-Z099,Zona Sul,0,0
+12,ADM-Z100,Zona Sul,0,0

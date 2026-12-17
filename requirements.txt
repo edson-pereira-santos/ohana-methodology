@@ -1,0 +1,4 @@
+matplotlib>=3.7
+# para rodar os testes e abrir o notebook localmente:
+# pytest
+# jupyter

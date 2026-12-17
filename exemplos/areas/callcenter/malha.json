@@ -1,0 +1,213 @@
+{
+  "titulo": "Callcenter",
+  "descricao": "Um callcenter com 15 atendentes em 3 turnos, cerca de 650 ligações por mês. A malha junta os indicadores clássicos da área (nível de serviço, abandono, tempo médio de atendimento, resolução no primeiro contato, satisfação) e se abre por turno e, onde o dado é de cada pessoa, por atendente.",
+  "periodos": [
+    "jan",
+    "fev",
+    "mar",
+    "abr",
+    "mai",
+    "jun",
+    "jul",
+    "ago",
+    "set",
+    "out",
+    "nov",
+    "dez"
+  ],
+  "coluna_periodo": "mes",
+  "tabelas": {
+    "ligacoes": {
+      "id": "ligacao",
+      "descricao": "Uma linha por ligação: turno, atendente, assunto, se foi abandonada na fila, se foi atendida em 20 segundos, duração, se resolveu, se o cliente ligou de novo em 7 dias e se ficou satisfeito."
+    },
+    "escala": {
+      "id": "atendente",
+      "descricao": "Uma linha por atendente por mês, com a aderência à escala."
+    },
+    "monitorias": {
+      "id": "atendente",
+      "descricao": "Uma linha por atendente por mês: a monitoria de qualidade foi aprovada?"
+    }
+  },
+  "arvore": {
+    "nome": "Qualidade do atendimento",
+    "filhos": [
+      {
+        "nome": "Operação",
+        "filhos": [
+          {
+            "nome": "Acesso",
+            "filhos": [
+              "nivel_servico",
+              "abandono"
+            ]
+          },
+          {
+            "nome": "Eficiência",
+            "filhos": [
+              "tma",
+              "aderencia"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Cliente",
+        "filhos": [
+          {
+            "nome": "Resolução",
+            "filhos": [
+              "fcr",
+              "rechamada"
+            ]
+          },
+          {
+            "nome": "Experiência",
+            "filhos": [
+              "csat",
+              "monitoria"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "indicadores": {
+    "nivel_servico": {
+      "nome": "Nível de serviço",
+      "tipo": "percentual",
+      "vo": 80,
+      "vp": 50,
+      "unidade": "% atendidas em 20 s",
+      "tabela": "ligacoes",
+      "calculo": "percentual",
+      "campo": "atendida_20s",
+      "abrir_por": [
+        "turno"
+      ]
+    },
+    "abandono": {
+      "nome": "Taxa de abandono",
+      "tipo": "percentual",
+      "vo": 3,
+      "vp": 12,
+      "unidade": "% das ligações",
+      "tabela": "ligacoes",
+      "calculo": "percentual",
+      "campo": "abandonada",
+      "abrir_por": [
+        "turno"
+      ]
+    },
+    "tma": {
+      "nome": "Tempo médio de atendimento",
+      "tipo": "numerico",
+      "vo": 5,
+      "vp": 10,
+      "unidade": "minutos",
+      "tabela": "ligacoes",
+      "filtro": {
+        "abandonada": 0
+      },
+      "calculo": "media",
+      "campo": "duracao_min",
+      "abrir_por": [
+        "turno",
+        "atendente"
+      ]
+    },
+    "aderencia": {
+      "nome": "Aderência à escala",
+      "tipo": "percentual",
+      "vo": 95,
+      "vp": 80,
+      "unidade": "% do tempo escalado",
+      "tabela": "escala",
+      "calculo": "media",
+      "campo": "aderencia_pct",
+      "abrir_por": [
+        "turno"
+      ]
+    },
+    "fcr": {
+      "nome": "Resolução no primeiro contato",
+      "tipo": "percentual",
+      "vo": 85,
+      "vp": 60,
+      "unidade": "% das atendidas",
+      "tabela": "ligacoes",
+      "filtro": {
+        "abandonada": 0
+      },
+      "calculo": "percentual",
+      "campo": "resolvida",
+      "abrir_por": [
+        "turno",
+        "atendente"
+      ]
+    },
+    "rechamada": {
+      "nome": "Rechamada em 7 dias",
+      "tipo": "percentual",
+      "vo": 5,
+      "vp": 20,
+      "unidade": "% das atendidas",
+      "tabela": "ligacoes",
+      "filtro": {
+        "abandonada": 0
+      },
+      "calculo": "percentual",
+      "campo": "rechamou_7d",
+      "abrir_por": [
+        "turno"
+      ]
+    },
+    "csat": {
+      "nome": "Satisfação do cliente",
+      "tipo": "percentual",
+      "vo": 90,
+      "vp": 70,
+      "unidade": "% de notas 4 ou 5",
+      "tabela": "ligacoes",
+      "filtro": {
+        "abandonada": 0
+      },
+      "calculo": "percentual",
+      "campo": "satisfeito",
+      "abrir_por": [
+        "turno",
+        "atendente"
+      ]
+    },
+    "monitoria": {
+      "nome": "Monitoria aprovada",
+      "tipo": "situacional",
+      "vo": 1,
+      "vp": 0,
+      "unidade": "monitoria do mês aprovada?",
+      "tabela": "monitorias",
+      "calculo": "todos",
+      "campo": "aprovada",
+      "abrir_por": [
+        "turno",
+        "atendente"
+      ]
+    }
+  },
+  "analisar": [
+    {
+      "periodo": "mai",
+      "titulo": "um atendente sem treinamento",
+      "espera_chegar_em": "Atendente 12",
+      "texto": "A empresa lança uma oferta nova. O Atendente 12, do turno da noite, entrou em abril e não fez o treinamento. As ligações dele sobre a oferta demoram mais, não se resolvem e o cliente liga de novo. É 1 atendente entre 15."
+    },
+    {
+      "periodo": "jun",
+      "titulo": "a fila da noite",
+      "espera_chegar_em": "Noite",
+      "texto": "As rechamadas voltam para a fila do turno da noite, que não dá conta: sobe o abandono, cai o nível de serviço e cai a satisfação."
+    }
+  ],
+  "leitura": "Em maio, a supervisão olharia o turno da noite inteiro, ou faria monitoria de todos. A malha aponta 1 atendente, e as ligações dele no mês mostram o assunto: a oferta nova. A ação é um treinamento, não uma campanha para o turno.\n\nEm junho, o problema já não é de uma pessoa: o turno da noite inteiro sofre com as rechamadas de maio. O `impacto_no_topo` mostra isso: os 2 indicadores que mais pesam, abandono e nível de serviço, são do turno da noite, e a satisfação cai com vários atendentes do turno."
+}

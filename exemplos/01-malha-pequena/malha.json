@@ -1,0 +1,179 @@
+{
+  "titulo": "Malha pequena: uma equipe, um produto, 4 níveis",
+  "descricao": "Exemplo para empresa pequena ou para começar. Uma equipe de 4 pessoas cuida de um produto e acompanha 8 indicadores de mercado (métricas DORA, ISO/IEC 25010 e ITIL) organizados em 4 níveis: 1 indicador geral, 2 de qualidade, 4 grupos e os 8 indicadores. São 15 indicadores, calculados todo mês a partir de 4 tabelas de dados base.",
+  "periodos": [
+    "jan",
+    "fev",
+    "mar",
+    "abr",
+    "mai",
+    "jun",
+    "jul",
+    "ago",
+    "set",
+    "out",
+    "nov",
+    "dez"
+  ],
+  "coluna_periodo": "mes",
+  "tabelas": {
+    "tarefas": {
+      "id": "tarefa",
+      "descricao": "Uma linha por tarefa: responsável, lead time e se passou por revisão de código."
+    },
+    "deploys": {
+      "id": "deploy",
+      "descricao": "Uma linha por deploy, com 1 se falhou em produção."
+    },
+    "incidentes": {
+      "id": "incidente",
+      "descricao": "Uma linha por incidente, com as horas até recuperar."
+    },
+    "chamados": {
+      "id": "chamado",
+      "descricao": "Uma linha por chamado de cliente: SLA cumprido e satisfação (nota 4 ou 5)."
+    }
+  },
+  "arvore": {
+    "nome": "Qualidade geral",
+    "filhos": [
+      {
+        "nome": "Qualidade da entrega",
+        "filhos": [
+          {
+            "nome": "Fluxo",
+            "filhos": [
+              "frequencia_deploy",
+              "lead_time"
+            ]
+          },
+          {
+            "nome": "Produto",
+            "filhos": [
+              "falha_mudancas",
+              "revisao_codigo"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Qualidade do serviço",
+        "filhos": [
+          {
+            "nome": "Estabilidade",
+            "filhos": [
+              "disponibilidade",
+              "recuperacao"
+            ]
+          },
+          {
+            "nome": "Atendimento",
+            "filhos": [
+              "sla",
+              "satisfacao"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "indicadores": {
+    "frequencia_deploy": {
+      "nome": "Frequência de deploy",
+      "tipo": "numerico",
+      "vo": 2.5,
+      "vp": 0.5,
+      "unidade": "deploys por semana",
+      "tabela": "deploys",
+      "calculo": "contagem",
+      "fator": 0.23076923076923078
+    },
+    "lead_time": {
+      "nome": "Lead time",
+      "tipo": "numerico",
+      "vo": 2,
+      "vp": 8,
+      "unidade": "dias por tarefa",
+      "tabela": "tarefas",
+      "calculo": "media",
+      "campo": "lead_time_dias"
+    },
+    "falha_mudancas": {
+      "nome": "Taxa de falha de mudanças",
+      "tipo": "percentual",
+      "vo": 5,
+      "vp": 30,
+      "unidade": "% dos deploys",
+      "tabela": "deploys",
+      "calculo": "percentual",
+      "campo": "falhou"
+    },
+    "revisao_codigo": {
+      "nome": "Revisão de código",
+      "tipo": "situacional",
+      "vo": 1,
+      "vp": 0,
+      "unidade": "todas as tarefas revisadas?",
+      "tabela": "tarefas",
+      "calculo": "todos",
+      "campo": "revisada"
+    },
+    "disponibilidade": {
+      "nome": "Disponibilidade",
+      "tipo": "percentual",
+      "vo": 99.9,
+      "vp": 99.0,
+      "unidade": "% do mês no ar",
+      "tabela": "incidentes",
+      "calculo": "soma",
+      "campo": "horas_para_recuperar",
+      "fator": -0.1388888888888889,
+      "mais": 100
+    },
+    "recuperacao": {
+      "nome": "Tempo de recuperação",
+      "tipo": "numerico",
+      "vo": 1,
+      "vp": 12,
+      "unidade": "horas por incidente",
+      "tabela": "incidentes",
+      "calculo": "media",
+      "campo": "horas_para_recuperar"
+    },
+    "sla": {
+      "nome": "SLA cumprido",
+      "tipo": "percentual",
+      "vo": 95,
+      "vp": 80,
+      "unidade": "% dos chamados",
+      "tabela": "chamados",
+      "calculo": "percentual",
+      "campo": "sla_cumprido"
+    },
+    "satisfacao": {
+      "nome": "Satisfação do cliente",
+      "tipo": "percentual",
+      "vo": 90,
+      "vp": 70,
+      "unidade": "% de notas 4 ou 5",
+      "tabela": "chamados",
+      "calculo": "percentual",
+      "campo": "satisfeito"
+    }
+  },
+  "analisar": [
+    {
+      "periodo": "jun",
+      "titulo": "uma resposta sim/não vira não",
+      "espera_chegar_em": "Revisão de código",
+      "texto": "A pessoa que revisa o código sai de férias sem substituto e 3 das 32 tarefas do mês vão para produção sem revisão. Os outros indicadores ficam perto do normal."
+    },
+    {
+      "periodo": "jul",
+      "titulo": "a consequência",
+      "espera_chegar_em": "Disponibilidade",
+      "texto": "As tarefas sem revisão chegam aos clientes: 3 dos 9 deploys falham, um incidente deixa o sistema 6 horas fora e a satisfação cai."
+    }
+  ],
+  "leitura": "Numa malha de 8 indicadores, cada um pesa 1/8 do topo. Por isso um único sim/não que vira não já aparece no indicador geral, e o `rastrear` chega a ele em 3 passos.\n\nJunho avisa julho: a revisão de código é um indicador de causa, e a taxa de falha, a disponibilidade e a satisfação são de efeito. Quem age em junho evita julho.\n\nO limite da malha pequena: o caminho termina no indicador, não em quem ou onde. Aqui os dados base ainda resolvem, porque a equipe é uma só e a tabela de tarefas mostra quem subiu sem revisão. Com mais equipes e projetos, a malha precisa se abrir até a operação, como na [malha completa](../02-malha-completa/README.md).\n\nEm julho, o tempo de recuperação fica fora do `rastrear`: junho não teve incidente, então não há valor com que comparar (o guia manda registrar como ausente, não estimar). O incidente de 6 horas aparece pela disponibilidade."
+}

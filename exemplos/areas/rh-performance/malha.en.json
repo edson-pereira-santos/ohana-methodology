@@ -1,0 +1,87 @@
+{
+  "titulo": "Team management: performance (HR)",
+  "descricao": "A company with 4 departments, 8 managers and 56 people. The tree brings together people indicators (1:1 meetings, climate, absences, resignations) and performance indicators (goals, training, rework, internal customer rating), and breaks down by department and by manager. People indicators are sensitive: here they stop at the manager and never reach the name of whoever answered the survey.",
+  "tabelas": {
+    "colaboradores": {
+      "descricao": "One row per person per month: department, manager, whether they had a 1:1, whether they answered favorably in the climate survey, days absent, whether they met their goal, training hours and whether they resigned. In the report, rows appear without the person's name and without their answers."
+    },
+    "entregas": {
+      "descricao": "One row per department deliverable, with 1 if it needed rework."
+    },
+    "avaliacoes": {
+      "descricao": "One row per internal customer rating of the department."
+    }
+  },
+  "grupos": {
+    "Saúde e performance das equipes": "Team health and performance",
+    "Pessoas": "People",
+    "Engajamento": "Engagement",
+    "Permanência": "Retention",
+    "Performance": "Performance",
+    "Resultado": "Results",
+    "Qualidade": "Quality"
+  },
+  "indicadores": {
+    "one_a_one": {
+      "nome": "1:1 meetings up to date",
+      "unidade": "everyone on the team had a 1:1 this month?"
+    },
+    "clima": {
+      "nome": "Favorable climate",
+      "unidade": "% of favorable answers"
+    },
+    "absenteismo": {
+      "nome": "Absenteeism",
+      "unidade": "% of working days"
+    },
+    "demissoes": {
+      "nome": "Resignations",
+      "unidade": "people in the month"
+    },
+    "metas": {
+      "nome": "Goals met",
+      "unidade": "% of people"
+    },
+    "treinamento": {
+      "nome": "Training hours",
+      "unidade": "hours per person per month"
+    },
+    "retrabalho": {
+      "nome": "Rework",
+      "unidade": "% of deliverables"
+    },
+    "cliente_interno": {
+      "nome": "Internal customer rating",
+      "unidade": "% satisfied"
+    }
+  },
+  "rotulos": {
+    "area": "department",
+    "gestor": "manager"
+  },
+  "colunas": {
+    "mes": "month",
+    "area": "department",
+    "gestor": "manager",
+    "teve_1a1": "had_1on1",
+    "pediu_demissao": "resigned"
+  },
+  "valores": {
+    "Gestor": "Manager",
+    "Operações": "Operations",
+    "Comercial": "Sales",
+    "Financeiro": "Finance",
+    "Tecnologia": "Technology"
+  },
+  "analisar": [
+    {
+      "titulo": "a manager stops holding 1:1s",
+      "texto": "Manager 05, in Sales, takes on an extra target and cancels the 1:1 meetings with the 7 people on their team. Nothing else changes that month. It is 1 manager out of 8."
+    },
+    {
+      "titulo": "the resignations",
+      "texto": "After 2 months of falling climate and rising absences, 2 people on the team resign and the team's goals drop."
+    }
+  ],
+  "leitura": "In May the only signal is a yes/no: one team's 1:1 meetings did not happen. June's climate, July's absences and August's resignations come later, in that order. Acting in May buys 3 months.\n\nIn the macro dashboard, the People group drops in June and only recovers in September, when the manager resumes the meetings.\n\nPeople indicators call for care: the tree stops at the manager and never reaches whoever answered the climate survey. With small teams, a percentage can identify someone; group them or do not break them down."
+}
